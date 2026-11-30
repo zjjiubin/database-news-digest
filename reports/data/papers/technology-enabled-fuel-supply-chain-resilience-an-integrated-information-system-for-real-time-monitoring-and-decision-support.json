@@ -1,0 +1,23 @@
+{
+  "id": "technology-enabled-fuel-supply-chain-resilience-an-integrated-information-system-for-real-time-monitoring-and-decision-support",
+  "title": "Technology-Enabled Fuel Supply Chain Resilience: An Integrated Information System for Real-Time Monitoring and Decision Support",
+  "authors": [
+    "Mohamed Loutis",
+    "Esma Aïmeur"
+  ],
+  "source": "arXiv cs.DB",
+  "published": "2026-11-19",
+  "categories": [
+    "storage engine"
+  ],
+  "category_titles": [
+    "存储引擎"
+  ],
+  "score": 12,
+  "importance_reason": "有系统实现，有实验评估",
+  "paper_url": "https://arxiv.org/abs/2611.25542v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.25542v2.pdf",
+  "doi": "",
+  "abstract": "This study evaluates and extends the transactional information system described in an earlier fuel logistics study, focusing on data reliability, monitoring, and decision support. An author-led re-evaluation examined available Delphi and SQL code and compared a reconstructed source-derived baseline (R0) with a revised SQL Server system (R1) across twelve evaluation scenarios. Synthetic transactions and public US energy data were used for technical assessment, while organizational processes and supply delays were simulated. R1 improved data integration and reporting accuracy in controlled SQL Server tests and introduced stock-movement records, automated alerts, and recovery controls. On comparable data feeds, integration defect rates decreased from 2.90 to 3.46 percent in R0 to 0.14 to 0.49 percent in R1. For national weekly demand forecasting, selected methods did not significantly outperform the previous-year mean. Process and disruption simulations suggested improvements in manual workload and replenishment delays, although these outcomes depended on modelling assumptions and were not observed in operational settings. The study presents a revised transactional architecture for fuel logistics and distinguishes experimentally measured information-system performance from simulated organizational outcomes. Its findings highlight the potential of traceable inventory records, early exception detection, and recoverable information systems to support supply chain resilience.",
+  "summary_status": "not_generated"
+}

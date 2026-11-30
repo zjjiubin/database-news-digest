@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-26T09:07:33.726880+00:00",
-  "total_papers": 76,
+  "generated_at": "2026-11-30T09:23:47.681662+00:00",
+  "total_papers": 80,
   "source_summary": {
-    "arXiv cs.DB": 34,
+    "arXiv cs.DB": 38,
     "PVLDB": 23,
     "PACMMOD": 19
   },
@@ -23,19 +23,23 @@
         "10-14778-3827998-3828018",
         "10-14778-3827998-3828044",
         "10-1145-3837115",
-        "quarkdb-a-hybrid-database-system-for-quantum-data-management",
         "10-14778-3827998-3828024",
         "10-1145-3837118",
+        "beyond-the-bulk-load-honeymoon-longitudinal-benchmarking-of-learned-indexes-under-sustained-storage-workloads",
         "10-1145-3837121",
+        "redmem-store-characterizing-and-optimizing-storage-engine-for-llm-user-memory-at-production-scale",
         "10-14778-3845598-3845599",
         "revisiting-index-performance-under-high-cache-miss-penalties",
         "10-14778-3827998-3828030",
         "10-14778-3827998-3828066",
+        "technology-enabled-fuel-supply-chain-resilience-an-integrated-information-system-for-real-time-monitoring-and-decision-support",
         "shoonya-zero-socket-in-process-small-language-models-for-graph-databases-with-schema-epoch-kv-caching-live-catalog-logit-masking-and-verifier-advantage-distillation",
         "agent-recovery-gone-wrong-measuring-harm-beyond-duplicate-calls",
         "when-an-ai-agent-makes-a-mistake-in-a-database-what-decides-the-damage",
-        "a-design-space-for-data-agents-insights-from-kdd-cup-2026",
-        "read-boundaries-in-agent-memory-consistency-completeness-and-repair"
+        "cad-from-code-a-programmatic-data-engine-for-cad-synthesis-and-deterministic-evaluation",
+        "nearly-optimal-dynamic-subtree-mode",
+        "reliable-agentic-data-systems-challenges-principles-and-a-research-agenda",
+        "a-design-space-for-data-agents-insights-from-kdd-cup-2026"
       ]
     },
     "query optimization": {
@@ -53,7 +57,6 @@
         "10-14778-3845598-3845602",
         "signalcount-approximate-counts-with-structured-and-semantic-predicates-in-seconds",
         "10-1145-3837116",
-        "quarkdb-a-hybrid-database-system-for-quantum-data-management",
         "10-1145-3837095",
         "10-1145-3837118",
         "10-1145-3837129",
@@ -70,24 +73,24 @@
         "10-1145-3837103",
         "10-1145-3837110",
         "10-1145-3837122",
+        "actis-adaptive-cascade-tuning-for-semantic-filters-with-statistical-guarantees",
         "10-14778-3827998-3828084",
         "10-14778-3827998-3828009",
         "mol-sql-a-controlled-benchmark-for-mixture-of-language-text-to-sql",
         "simq-a-single-graph-based-index-for-multi-vector-query",
         "mind-the-trap-as-llms-guess-the-data-model-grain-aware-guards-against-fan-out-in-text-to-sql-and-its-benchmarks",
         "sjg-a-skyline-joint-graph-for-multi-component-approximate-nearest-neighbor-search",
-        "hyperdbdiag-multi-root-cause-identification-and-operator-level-localization-for-database-performance-anomalies",
+        "falcon-fast-lightweight-and-robust-cascade-for-oracle-efficient-semantic-filtering",
         "data-agents-need-a-map-evolving-demand-driven-knowledge-of-large-collections",
-        "kaleidokv-rearranging-evidence-for-efficient-kv-cache-reuse-in-offline-rag-inference",
+        "from-code-changes-to-slowdowns-an-empirical-study-of-performance-regressions-in-open-source-database-kernels",
         "agent-recovery-gone-wrong-measuring-harm-beyond-duplicate-calls",
+        "toward-relational-vector-databases-with-schema-structured-embeddings",
         "stormguide-fl-stochastic-remote-guidance-for-efficient-mining-of-federated-streaming-data",
-        "tight-width-minimisation-of-self-join-free-quantified-conjunctive-queries",
         "logical-design-tuning-via-workload-aware-e-r-to-relational-mapping",
         "towards-online-adaptive-llm-based-semantic-filtering",
         "gensparql-a-generative-extension-of-sparql-for-incomplete-knowledge-graphs",
         "provably-near-optimal-pq-in-the-extended-zador-model",
         "adaptive-elbow-graph-traversal-for-schema-retrieval-in-text-to-sql",
-        "optimizing-query-decomposition-for-reliable-validation",
         "growing-clusters-lower-the-bar-profile-accretion-in-llm-based-incremental-entity-resolution",
         "compiling-existential-positive-queries-to-bounded-variable-fragments"
       ]
@@ -116,6 +119,7 @@
         "10-14778-3827998-3828062",
         "10-14778-3827998-3828014",
         "living-context-graphs-continual-semantic-learning-for-enterprise-data-reasoning",
+        "falcon-fast-lightweight-and-robust-cascade-for-oracle-efficient-semantic-filtering",
         "10-1145-3837114",
         "decision-columns-as-an-index-interpretable-embeddings-for-explainable-entity-matching-and-search",
         "cache-replacement-in-direct-access-cloud-olap-an-experimental-comparison-and-practical-guidance",
@@ -487,7 +491,7 @@
       "score": 19,
       "importance_reason": "有系统实现，贴近真实场景，关注延迟，涉及连接处理",
       "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
-      "pdf_url": "",
+      "pdf_url": "https://www.vldb.org/pvldb/vol20/p46-kaoudi.pdf",
       "doi": "10.14778/3845598.3845602",
       "abstract": "The proliferation of large language models (LLMs) has accelerated the adoption of agent-based data pipelines. Yet current approaches remain ad hoc, relying on fixed structures, predefined LLMs, and single execution engines, without systematic optimization across heterogeneous data sources and engines. This paper presents NOMA, a query optimization framework for multi-agent data pipelines. We argue that optimizing agentic pipelines is a fundamentally different query optimization problem, with central challenges: (i) a multidimensional search and objective space, where topology, model, and engine choices must be optimized jointly across latency, cost, and accuracy; (ii) a variable pipeline topology; (iii) the co-existence of diverse data models, leaving no common operator algebra; and (iv) the significant cost of executing these pipelines. Our controlled experiment over a real-world 10-agent pipeline reveals extreme variance (153× cost, 5× latency, 25% quality) and that optimal plans are heterogeneous configurations no user would construct manually. Our analysis of real deployments confirms these inefficiencies are systematic. We present NOMA as an integrated optimization loop in which plan generation, cost estimation, runtime refinement, and semantic caching reinforce one another across executions, setting a community-wide research agenda on query optimization for multi-agent systems.",
       "summary_status": "not_generated"
@@ -537,7 +541,7 @@
       "score": 18,
       "importance_reason": "带基准测试，贴近真实场景，关注吞吐",
       "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
-      "pdf_url": "",
+      "pdf_url": "https://www.vldb.org/pvldb/vol20/p53-riedl.pdf",
       "doi": "10.14778/3845598.3845603",
       "abstract": "Intersecting sets of integers is a fundamental operation in search engines and graph analytics. Yet most approaches treat integers as opaque values and compare them one by one, ignoring that every integer set partitions the key space into occupied and empty ranges. PRISM exploits this: it decomposes 64-bit integers into fixed-width prefix segments organized in a trie, where each node uses a bitmap to record which sub-ranges are occupied. Ranges absent from at least one operand are pruned without examining individual elements, fixed-width leaf segments map directly onto SIMD registers, and the structure extends naturally to k -way intersection via simultaneous descent. Morphing-node layouts adjust each node's size by occupancy, reducing memory usage by up to 8× on sparse data while minimally affecting throughput on dense data. We also evaluate PRISM on three real-world case studies: the Star Schema Benchmark, a TPC-H trigram index, and inverted list intersection on ClueWeb09. On all three, PRISM is the fastest method for intersection-heavy workloads, ahead of compressed-bitmap methods and more than an order of magnitude faster than general-purpose ordered and hash-based containers.",
       "summary_status": "not_generated"
@@ -564,32 +568,6 @@
       "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3837116",
       "doi": "10.1145/3837116",
       "abstract": "Recent work suggests that relational database management systems (RDBMSs) can execute quantum circuit simulation by compiling the simulation into SQL workloads (primarily join-and-aggregate tensor contractions). While early results are promising, they largely focus on a narrow set of highly structured circuits and offer limited support for systematic database research, such as query optimization, physical design, and engine-level evaluation across a broad range of circuits. We present InferQ, a database-oriented benchmark for quantum circuit simulation. InferQ generates general, compositional circuits by assembling subcircuits from a set of circuit templates, emits each simulation task as an RDBMS-ready SQL workload, and extracts circuit and query features (static, graph, SQL, and dynamic) for workload characterization. InferQ also releases a large dataset of 202,975 circuits online, with a web-based viewer to support searching, filtering, and downloading circuits and feature records. In experiments across RDBMS engines (PostgreSQL, SQLite, DuckDB, and Umbra) and the widely used Qiskit Aer simulator, we find that RDBMSs achieve better peak memory usage than Qiskit Aer on more than 50% of the circuits generated by InferQ. Moreover, using InferQ features, lightweight machine learning models (linear and tree-based models) can accurately predict when SQL execution is preferable (with accuracy up to 95.6% for runtime and 97.4% for memory), enabling data-centric simulator selection and opening the door to principled optimization of SQL-based quantum circuit simulation.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "quarkdb-a-hybrid-database-system-for-quantum-data-management",
-      "title": "QuarkDB: A Hybrid Database System for Quantum Data Management",
-      "authors": [
-        "Wenrui Zhang",
-        "Yu Wang",
-        "Xiao Zhang"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-11-16",
-      "categories": [
-        "storage engine",
-        "query optimization"
-      ],
-      "category_titles": [
-        "存储引擎",
-        "查询优化"
-      ],
-      "score": 18,
-      "importance_reason": "有系统实现，贴近真实场景，关注延迟",
-      "paper_url": "https://arxiv.org/abs/2611.20807v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.20807v1.pdf",
-      "doi": "",
-      "abstract": "Emerging quantum applications like quantum communication generate large volumes of high-dimensional quantum data, requiring efficient data analysis and storage. However, classical database systems often struggle to meet requirements such as quantum processing or version management. This paper presents QuarkDB designed for efficient quantum data management. QuarkDB establishes a unified object model for relational and quantum data and defines the syntax of Quantum Structured Query Language. To support efficient quantum data management, QuarkDB integrates three key components: (1) a Hybrid Query Engine with cost-based hybrid plan selection over classical and quantum operators, (2) an Execution Engine with a three-level instructions intermediate representation, QuarkDB-IR, to support quantum execution and reduce quantum processing costs, and (3) a Storage Engine supporting quantum data version management, state reconstruction and data reuse. Compared with classical databases such as SQLite and PostgreSQL or quantum databases like Qute, our QuarkDB achieves query-latency speedups ranging from 2.14x to 25.86x speedup under extensive real-world workloads.",
       "summary_status": "not_generated"
     },
     {
@@ -777,6 +755,29 @@
       "summary_status": "not_generated"
     },
     {
+      "id": "beyond-the-bulk-load-honeymoon-longitudinal-benchmarking-of-learned-indexes-under-sustained-storage-workloads",
+      "title": "Beyond the Bulk-Load Honeymoon: Longitudinal Benchmarking of Learned Indexes Under Sustained Storage Workloads",
+      "authors": [
+        "Emmilly Immaculate Namuganga",
+        "Laurent Bindschaedler"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-11-26",
+      "categories": [
+        "storage engine"
+      ],
+      "category_titles": [
+        "存储引擎"
+      ],
+      "score": 17,
+      "importance_reason": "带基准测试，贴近真实场景，关注吞吐，关注延迟",
+      "paper_url": "https://arxiv.org/abs/2611.36532v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36532v1.pdf",
+      "doi": "",
+      "abstract": "Learned indexes are often reported to be much faster than B-trees, but the benchmarks behind those numbers collapse a whole workload into one average throughput value. That average mixes the fast early operations, run just after the model was fitted, with the slower ones that come later. We call the fast early period the bulk-load honeymoon, and a single-shot benchmark cannot separate it from the throughput an index keeps up over time. We propose a longitudinal benchmarking protocol. It runs an index across many batches without ever resetting it, and records throughput, tail latency and memory for every batch. We run nine indexes on four real-world datasets and one synthetic dataset, with three seeds per configuration. On the four real-world datasets LIPP and DILI lose 36 to 45% of their first-batch throughput by the last batch, and ALEX loses 25 to 32%. Sampled P99 read latency grows by up to $2.2\\times$, and memory per stored key grows by up to 78%. This changes which index looks best. On libio the standard GRE benchmark ranks LIPP 13% ahead of ARTunsync, but by the end of our run LIPP is 11% behind it. Of the nine cases where a learned index starts ahead of ARTunsync, five end behind it. The decline continues out to 800M keys and 24 batches, and it also appears with 8 to 32 threads, with updates and deletes, at read-heavy and write-heavy mixes, and at three batch sizes. Comparing runs that end with the same table but bulk-load different amounts shows that for LIPP and DILI the loss comes from inserting keys, not from holding more of them. ALEX barely notices how the keys arrived. Rebuilding every two batches makes LIPP's last batch on libio 66% faster, at a cost of 25 to 106 seconds per rebuild at 200M keys.",
+      "summary_status": "not_generated"
+    },
+    {
       "id": "10-14778-3827998-3828110",
       "title": "Demonstrating TOFFEE: A Learned System for Synthesizing Data Agent Trajectories at Scale",
       "authors": [
@@ -932,6 +933,41 @@
       "summary_status": "not_generated"
     },
     {
+      "id": "redmem-store-characterizing-and-optimizing-storage-engine-for-llm-user-memory-at-production-scale",
+      "title": "RedMem-Store: Characterizing and Optimizing Storage Engine for LLM User Memory at Production Scale",
+      "authors": [
+        "Bing Tian",
+        "Xiao Chen",
+        "Haikun Liu",
+        "Rui Ma",
+        "Yiping Sun",
+        "Jinwei Zhang",
+        "Xiangrui Yang",
+        "Zhuohui Duan",
+        "Lipeng Liang",
+        "Fengjun Zhang",
+        "Yue Chen",
+        "Xiaocheng Zhong",
+        "Zhiyong Wang",
+        "Xiaofei Liao"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-11-26",
+      "categories": [
+        "storage engine"
+      ],
+      "category_titles": [
+        "存储引擎"
+      ],
+      "score": 16,
+      "importance_reason": "有系统实现，带生产环境信号，关注延迟",
+      "paper_url": "https://arxiv.org/abs/2611.35522v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35522v1.pdf",
+      "doi": "",
+      "abstract": "Memory systems enable LLM applications to personalize question answering, recommendation, and semantic search using information retained from previous interactions. At RedNote, a global social networking platform serving 400 million users, the workload is heavily skewed: the vast majority of users hold only a few memories and often remain idle. Existing memory frameworks store memories in general-purpose vector databases, posing a fundamental scalability dilemma: isolating each user incurs prohibitively high storage overhead, whereas pooling all users into a shared index significantly increases query I/Os to the global corpus rather than the target user's data. We present RedMem-Store, a storage engine for production-scale user memory that resolves this dilemma through a virtual collection abstraction, providing logical per-user isolation over physically shared storage. This design eliminates per-user fixed storage overhead while keeping memory usage proportional to active users and confining each request's I/O to individual user data. Specifically, RedMem-Store incorporates three novel designs: 1) an access-aware virtual collection layout to locate active users in memory and read only required disk blocks, 2) user-batched in-place updates to coalesce small writes and amortize update I/Os, and 3) in-collection hybrid retrieval to filter vectors and search keywords over shared ordinals, deferring the read of texts in users' memory to mitigate unnecessary I/Os. Across production-scale workloads, RedMem-Store preserves P99 query latency at about 1ms regardless of the number of users. Compared with Qdrant and Milvus, RedMem-Store reduces P50 query latency by up to 25.8X and 14.8X, respectively. RedMem-Store has been deployed and served 400 million users stably for several months, significantly reducing the hardware cost of RedNote's production memory service by over 90%.",
+      "summary_status": "not_generated"
+    },
+    {
       "id": "10-14778-3827998-3828032",
       "title": "OmniTable: A Unified Wide-Table System for Petabyte-Scale LLM Data Curation and Exploration",
       "authors": [
@@ -1046,7 +1082,7 @@
       "score": 15,
       "importance_reason": "有实验评估，关注吞吐",
       "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
-      "pdf_url": "",
+      "pdf_url": "https://www.vldb.org/pvldb/vol20/p1-chen.pdf",
       "doi": "10.14778/3845598.3845599",
       "abstract": "B-Trees are the predominant index structures in relational databases. However, they become a performance bottleneck in traversal-heavy workloads. Although learned indexes have emerged as a promising solution to mitigate this bottleneck, their high engineering complexity hinders their practical adoption as replacements for B-Trees. Instead, we propose a more viable alternative: augmenting B-Trees with learned indexing techniques to reduce integration costs and speed up traversals. To this end, we present MirrorBtr, a unified framework that builds upon existing learned indexes to accelerate B-Tree traversals without altering the B-Tree structure. MirrorBtr reduces space and synchronization overhead and dynamically adapts to B-Tree updates. We implement MirrorBtr in MySQL InnoDB and conduct extensive evaluations, showing that it consistently delivers traversal speedups with negligible maintenance overhead and outperforms both the conventional B-Tree and prior acceleration methods in InnoDB. In particular, MirrorBtr achieves up to 7.45× higher query throughput than the B-Tree.",
       "summary_status": "not_generated"
@@ -1232,6 +1268,31 @@
       "pdf_url": "https://arxiv.org/pdf/2611.21835v2.pdf",
       "doi": "",
       "abstract": "Modern data-intensive applications often query very large datasets, making index performance critical. Recent index structures exploit the fine-grained access capabilities of emerging storage devices such as DCPMM and CXL. However, existing benchmarks typically evaluate indexes in isolation using saturated, closed-loop workloads that emphasize maximum throughput. Such workloads favor highly concurrent designs while overlooking the application work that follows an index lookup and competes for cache, memory bandwidth, and CPU resources. We present AuxBench - a microbenchmark that evaluates indexes as auxiliary access paths within larger application workloads. Using AuxBench, we evaluate four byte-addressable indexes under controlled post-lookup memory activity, concurrency, and request arrival patterns. Our experiments show that post-lookup memory activity can change the relative performance of competing indexes, that concurrency-oriented designs may lose their advantages when substantial application work is introduced, and that time-varying request arrivals can produce severe tail latency near saturation. These findings demonstrate why index-only benchmarks may not adequately predict performance in larger application workloads",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "actis-adaptive-cascade-tuning-for-semantic-filters-with-statistical-guarantees",
+      "title": "ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees",
+      "authors": [
+        "Neil Marchant",
+        "Renata Borovica-Gajic",
+        "Benjamin Rubinstein",
+        "Olga Ohrimenko"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-11-26",
+      "categories": [
+        "query optimization"
+      ],
+      "category_titles": [
+        "查询优化"
+      ],
+      "score": 15,
+      "importance_reason": "有系统实现，带基准测试，关注延迟",
+      "paper_url": "https://arxiv.org/abs/2611.35595v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35595v1.pdf",
+      "doi": "",
+      "abstract": "Emerging semantic database systems use Large Language Models (LLMs) to evaluate natural language predicates during query processing. However, invoking an expensive frontier model for every tuple is prohibitively costly and induces high latency. Model cascades mitigate these limitations by using a cheap proxy to score all tuples, escalating only uncertain predictions to an expensive LLM oracle. To be deployed reliably, cascades are tuned on a sample of oracle-labeled tuples to satisfy precision and recall targets with high probability. Our comprehensive audit reveals that several existing tuning methods frequently violate these guarantees: state-of-the-art techniques are certified unsound on up to 90.5% of benchmarks and can miss accuracy targets by more than 70 percentage points. To improve efficiency and ensure soundness guarantees for semantic databases, we design ACTIS, an adaptive cascade tuning framework. ACTIS acquires oracle labels incrementally using anytime-valid tests with finite-sample safeguards, avoiding the over- or under-sampling pitfalls of a fixed pilot sample. A decoupled fixed-sequence search explores fine-grained threshold grids without conservative multiple-testing corrections, while a variance-minimizing importance sampling distribution reduces labels spent on uninformative negatives for selective queries. A value-of-information stopping rule halts tuning when additional oracle labeling costs exceed expected savings across the remaining workload. Across 42 benchmarks with cloud and local proxies, ACTIS matches or outperforms the only sound baseline on 39 of 42 settings, reducing oracle calls by up to 5.1$\\times$.",
       "summary_status": "not_generated"
     },
     {
@@ -1534,6 +1595,34 @@
       "summary_status": "not_generated"
     },
     {
+      "id": "falcon-fast-lightweight-and-robust-cascade-for-oracle-efficient-semantic-filtering",
+      "title": "Falcon: Fast, Lightweight, and Robust Cascade for Oracle-Efficient Semantic Filtering",
+      "authors": [
+        "Zepeng Liu",
+        "Hai Lan",
+        "Yiming Shi",
+        "Sheng Wang",
+        "Zhifeng Bao"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-11-26",
+      "categories": [
+        "query optimization",
+        "olap"
+      ],
+      "category_titles": [
+        "查询优化",
+        "OLAP / 分析执行"
+      ],
+      "score": 14,
+      "importance_reason": "关注延迟",
+      "paper_url": "https://arxiv.org/abs/2611.36385v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36385v1.pdf",
+      "doi": "",
+      "abstract": "Natural-language predicates allow users to filter documents using complex semantic criteria rather than rigid rules in structured queries, making them increasingly vital for modern data analytics. However, evaluating these predicates with a large language model on every document is prohibitively expensive. A proxy cascade reduces this cost by resolving confident documents with a cheap proxy and routing only uncertain ones to the LLM oracle. Yet, existing proxies score documents by predicate-agnostic content, waste labels under extreme selectivity, and select conservative thresholds that result in unnecessary oracle calls. We present Falcon, a semantic filter that minimizes oracle calls while certifying a target quality with high probability. Falcon transforms generic embeddings into predicate-aware semantic vectors using LLM-derived priors and a small oracle-labeled sample. This sample is drawn via an information-guided sampling that remains effective even when positives are rare. Falcon then scores each document with a lightweight multi-view proxy and selects the most aggressive cascade thresholds, whose quality is certified through an additive F1 budget. Experiments on six datasets show that Falcon reduces end-to-end latency and token cost by up to 7.3 times over existing methods while meeting the target F1.",
+      "summary_status": "not_generated"
+    },
+    {
       "id": "10-1145-3837114",
       "title": "G-CasDec: General Cascaded Decompression on GPUs",
       "authors": [
@@ -1556,31 +1645,6 @@
       "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3837114",
       "doi": "10.1145/3837114",
       "abstract": "GPU-accelerated analytical query processing is often limited by both GPU device memory capacity and host-to-device data transfer time. Modern data compression techniques, such as cascaded lightweight compression, can mitigate these issues. However, existing designs all exhibit critical tradeoffs on compression ratios, decompression speed, and extensibility. They either apply aggressive compression without addressing execution irregularity, or maintain strictly aligned data layouts that sacrifice compressibility. Also, none of them provides an extensible way to easily add new schemes. To address these issues, we present G-CasDec, an optimized framework to enable efficient decompression on GPUs for general cascaded compression schemes. G-CasDec incorporates several key techniques, including aligned batching for aggressive compression of variable-length data yet with efficient decompression, shared memory reuse and register-level fusion to improve resource utilization, and a set of bytecode instructions to orchestrate a generic decompression flow. G-CasDec outperforms state-of-the-art designs with 2.8× higher compression ratios and 2.0× faster decompression, and is also extensible to arbitrary cascade schemes.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "hyperdbdiag-multi-root-cause-identification-and-operator-level-localization-for-database-performance-anomalies",
-      "title": "HyperDBDiag: Multi-Root-Cause Identification and Operator-Level Localization for Database Performance Anomalies",
-      "authors": [
-        "Hu Wang",
-        "Zhengjin Yan",
-        "Hong Zhu",
-        "Qiong Zuo"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-11-14",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 13,
-      "importance_reason": "带生产环境信号，涉及连接处理",
-      "paper_url": "https://arxiv.org/abs/2611.19241v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.19241v1.pdf",
-      "doi": "",
-      "abstract": "Database performance anomalies in modern production environments are not always triggered by a single cause. Instead, they often arise from the concurrent interaction of multiple causes within the same time window, posing substantial challenges to accurate operator-level root-cause analysis. When multiple root causes interact through shared resources, metric anomalies may be amplified, attenuated, or masked. Consequently, salient local anomalies may no longer correspond directly to the actual root causes, making conventional single-path diagnosis and shallow correlation-based methods prone to misdiagnosis. To address this challenge, we propose HyperDBDiag, a method for multi-root-cause identification and operator-level localization of database performance anomalies. HyperDBDiag connects root causes, performance metrics, SQL templates, and execution operators in a knowledge graph, captures joint anomaly patterns across metrics with a metric hypergraph, and uses a constrained LLM to determine the final root-cause set and provide remediation suggestions. When finer-grained localization is possible, HyperDBDiag also identifies the associated anomalous SQL statements and execution operators. We evaluate HyperDBDiag on a database performance anomaly dataset constructed using DB-MAGS. Experimental results show that HyperDBDiag effectively reduces graph complexity while improving root-cause localization accuracy.",
       "summary_status": "not_generated"
     },
     {
@@ -1660,30 +1724,49 @@
       "summary_status": "not_generated"
     },
     {
-      "id": "kaleidokv-rearranging-evidence-for-efficient-kv-cache-reuse-in-offline-rag-inference",
-      "title": "KaleidoKV: Rearranging Evidence for Efficient KV Cache Reuse in Offline RAG Inference",
+      "id": "from-code-changes-to-slowdowns-an-empirical-study-of-performance-regressions-in-open-source-database-kernels",
+      "title": "From Code Changes to Slowdowns: An Empirical Study of Performance Regressions in Open-Source Database Kernels",
       "authors": [
-        "Peiting Xie",
-        "Xingyu Tan",
-        "Xiangjun Zai",
-        "Chen Chen",
-        "Xiaoyang Wang",
-        "Wenjie Zhang"
+        "Xueli Sun",
+        "Shuangxiang Kan"
       ],
       "source": "arXiv cs.DB",
-      "published": "2026-11-14",
+      "published": "2026-11-27",
       "categories": [
         "query optimization"
       ],
       "category_titles": [
         "查询优化"
       ],
-      "score": 12,
-      "importance_reason": "关注吞吐，涉及连接处理",
-      "paper_url": "https://arxiv.org/abs/2611.19253v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.19253v1.pdf",
+      "score": 13,
+      "importance_reason": "有系统实现，带基准测试",
+      "paper_url": "https://arxiv.org/abs/2611.36905v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36905v1.pdf",
       "doi": "",
-      "abstract": "Retrieval-augmented generation (RAG) augments large language models (LLMs) on question-answering (QA) tasks with retrieved evidence at inference time. Related questions in an offline batch often retrieve overlapping evidence, but prefix caching reuses key-value (KV) states only for identical token prefixes, making reuse dependent on evidence order. Although all questions and evidence are known before execution, existing reordering methods commit to early grouping decisions and can miss sharing opportunities that require several requests to move together. Evaluating alternative layouts can incur planning costs that offset inference savings, while concurrent requests may still recompute shared prefixes before their KV states become available. To address these challenges, we propose KaleidoKV, a framework that plans evidence orders across the batch and controls when requests enter the engine while preserving each request's evidence set and content. Joint layout planning revises formed groups through coordinated request moves and keeps a move only if it lowers planned prefill, the computation required when each shared prefix is computed once. A global prefix index selects evidence orders by locating reusable prefixes and evaluates each move incrementally from only the affected request paths. Prefix-ready admission tracks nested prefix dependencies, delaying requests whose shared prefixes are still being computed while allowing independent requests to proceed. Experiments on four QA workloads and four LLMs show that KaleidoKV achieves the highest throughput and lowest mean time to first token in all 16 settings, with approximately 1.24-1.75x the throughput of the strongest baseline, including planning time. With Llama-3.1-8B under the default configuration, actual prefill stays within 0.5% of planned prefill across all four workloads.",
+      "abstract": "Database kernels change continuously, and a change that leaves every query result correct can still make a workload far slower. Because results stay correct, result-checking tests cannot reveal such regressions, and although several detectors target database performance problems, little is known about the regressions that code changes introduce. We present, to our knowledge, the first cross-system study of code-change-induced performance regressions in database kernels. Scanning over 2.1 million commits and related reports of nine open-source systems, from embedded SQLite to distributed TiDB, we identify 668 publicly confirmed regression families in kernel code and analyze where they occur, how changes cause them, and how completely they can be traced to code. We find that regressions span the kernel: query optimization is the largest module (27.4%), but execution and storage together account for more (36.8%), and the leading module differs by architecture. Extra work on a hot path, plan changes, and concurrency or coordination changes cause 61.8% of families. Over 95% of families map to changed code, but only 43.7% identify the introducing change, a subset that over-represents plan changes. Replaying 22 regressions on historical builds, we evaluate nine configurations of four detectors, including APOLLO and AMOEBA, and three developer benchmarks. Most timing alerts are slowdowns that the regression's fix does not remove; the detectors reach only seven regressions and the benchmarks none, mainly because their workloads never contain the trigger. These results call for change-directed testing that varies the workload dimensions a change puts at risk.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "technology-enabled-fuel-supply-chain-resilience-an-integrated-information-system-for-real-time-monitoring-and-decision-support",
+      "title": "Technology-Enabled Fuel Supply Chain Resilience: An Integrated Information System for Real-Time Monitoring and Decision Support",
+      "authors": [
+        "Mohamed Loutis",
+        "Esma Aïmeur"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-11-19",
+      "categories": [
+        "storage engine"
+      ],
+      "category_titles": [
+        "存储引擎"
+      ],
+      "score": 12,
+      "importance_reason": "有系统实现，有实验评估",
+      "paper_url": "https://arxiv.org/abs/2611.25542v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.25542v2.pdf",
+      "doi": "",
+      "abstract": "This study evaluates and extends the transactional information system described in an earlier fuel logistics study, focusing on data reliability, monitoring, and decision support. An author-led re-evaluation examined available Delphi and SQL code and compared a reconstructed source-derived baseline (R0) with a revised SQL Server system (R1) across twelve evaluation scenarios. Synthetic transactions and public US energy data were used for technical assessment, while organizational processes and supply delays were simulated. R1 improved data integration and reporting accuracy in controlled SQL Server tests and introduced stock-movement records, automated alerts, and recovery controls. On comparable data feeds, integration defect rates decreased from 2.90 to 3.46 percent in R0 to 0.14 to 0.49 percent in R1. For national weekly demand forecasting, selected methods did not significantly outperform the previous-year mean. Process and disruption simulations suggested improvements in manual workload and replenishment delays, although these outcomes depended on modelling assumptions and were not observed in operational settings. The study presents a revised transactional architecture for fuel logistics and distinguishes experimentally measured information-system performance from simulated organizational outcomes. Its findings highlight the potential of traceable inventory records, early exception detection, and recoverable information systems to support supply chain resilience.",
       "summary_status": "not_generated"
     },
     {
@@ -1761,6 +1844,58 @@
       "summary_status": "not_generated"
     },
     {
+      "id": "toward-relational-vector-databases-with-schema-structured-embeddings",
+      "title": "Toward Relational-Vector Databases with Schema-Structured Embeddings",
+      "authors": [
+        "Abolfazl Asudeh",
+        "Mohsen Dehghankar",
+        "Mahdi Erfanian"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-11-26",
+      "categories": [
+        "query optimization"
+      ],
+      "category_titles": [
+        "查询优化"
+      ],
+      "score": 12,
+      "importance_reason": "贴近真实场景，涉及连接处理",
+      "paper_url": "https://arxiv.org/abs/2611.35438v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35438v1.pdf",
+      "doi": "",
+      "abstract": "Vector databases use embeddings for similarity search while relying on traditional attributes for relational query processing. This separation limits their applicability to domains where the semantic attributes required for database operations are not explicitly available. In this paper, we introduce Relational-Vector Databases (rVecDBs), a database model in which the relational structure is encoded within the embeddings. The enabling representation is the Schema-Structured Embedding (SSE), where different coordinate blocks are geometrically aligned with different semantic facets, and nested prefixes within a block represent different levels of semantic abstraction. Unlike materialized categorical attributes, SSEs represent semantic facets as continuous geometric spaces, allowing semantic comparisons beyond a predefined set of labels. We formulate a range query model over SSEs and use it to define relational database operations, including semantic filtering, similarity ranking, and joins. We further formulate grouping and aggregation over the learned semantic spaces. We present two complementary approaches for learning SSEs and address schema compatibility across relations through sequential alignment of shared semantic join keys. Our experiments on four real-world datasets demonstrate the effectiveness of SSEs in capturing facet-specific and hierarchical semantics while preserving general similarity search quality. This paper takes the first step toward the development of rVecDBs, opening up a range of research directions in indexing, query optimization, and physical database design. The authors hope this work lays the foundation for a new generation of vector databases where relational query processing and similarity search operate directly over learned representations.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "cad-from-code-a-programmatic-data-engine-for-cad-synthesis-and-deterministic-evaluation",
+      "title": "CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation",
+      "authors": [
+        "Junchao Li",
+        "Jinghang Wang",
+        "Yuchen Zhang",
+        "Yun Wu",
+        "Wai Yuet Chiu",
+        "Jinxin Wang",
+        "Mingkai Miao"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-11-27",
+      "categories": [
+        "storage engine"
+      ],
+      "category_titles": [
+        "存储引擎"
+      ],
+      "score": 12,
+      "importance_reason": "带基准测试，有实验评估",
+      "paper_url": "https://arxiv.org/abs/2611.37262v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37262v1.pdf",
+      "doi": "",
+      "abstract": "High-quality data for 3D computer-aided design (CAD) are difficult to scale because geometry, engineering drawings, annotations, and assembly semantics are often created separately. We introduce CAD-from-Code, a programmatic data engine that compiles shared executable recipes and random seeds into validated boundary-representation (B-Rep) parts, dimensioned drawings, structured annotations, and multi-part assemblies. This shared generative specification defines ground truth, controls geometric complexity and diversity, and enables deterministic replay and provenance tracing. Stage-wise validation checks verify geometric validity, task consistency, and assembly constraints. The framework rapidly generates feature-rich cases with higher average geometric complexity than the expert reference sample, without per-case expert design or LLM-generated reference answers. We construct benchmark covering 3D CAD reconstruction, annotation recovery, and assembly, with a deterministic offline evaluator requiring no LLM judges. Six LLM-based agents achieve overall scores of 0.293-0.727, revealing differences in model capabilities. On reconstruction tasks, synthetic and expert-designed cases yield similar overall mean scores and model performance trends. These results support low-cost, reproducible generation of CAD evaluation tasks with verifiable ground truth.",
+      "summary_status": "not_generated"
+    },
+    {
       "id": "stormguide-fl-stochastic-remote-guidance-for-efficient-mining-of-federated-streaming-data",
       "title": "STORMGUIDE-FL: Stochastic Remote Guidance for Efficient Mining of Federated Streaming Data",
       "authors": [
@@ -1781,30 +1916,6 @@
       "pdf_url": "https://arxiv.org/pdf/2611.20975v1.pdf",
       "doi": "",
       "abstract": "Federated Learning enables collaborative model training across distributed edge devices (\"clients\") while preserving data privacy. However, real-world deployments involve clients that observe continuous data streams from evolving environments while operating under strict resource limitations. Existing solutions still face two major challenges: local concept drift, where each client's data distribution shifts over time, and global client drift, arising from asynchronous engagement and imbalanced contributions across heterogeneous training participants, formally described as dual client heterogeneity. We propose STORMGUIDE-FL, a federated optimization and data-mining framework that mitigates both types of drift using a server-guided pipeline for data acquisition and local training. For data acquisition, a lightweight client-side sampling strategy incrementally selects informative and diverse instances from non-stationary, non-IID local streams under bounded memory, compute, and labeling budget. For local training, the server's remote guidance is embedded directly into local optimization as an update-level correction, counteracting client drift without discarding scarce labeled samples. We empirically verify the effectiveness of the proposed sampling strategy on federated data streams across gradual, sudden, and recurring concept drift, and demonstrate that its gains compound with the update-level drift correction. Experimental results further show improved speed and robustness of global model convergence under resource-constrained, heterogeneous conditions.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "tight-width-minimisation-of-self-join-free-quantified-conjunctive-queries",
-      "title": "Tight Width Minimisation of Self-Join-Free Quantified Conjunctive Queries",
-      "authors": [
-        "Hubie Chen",
-        "Fabio Mogavero",
-        "Sam M. Thompson"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-11-16",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 11,
-      "importance_reason": "有实验评估，涉及连接处理",
-      "paper_url": "https://arxiv.org/abs/2611.20845v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.20845v1.pdf",
-      "doi": "",
-      "abstract": "Query minimisation is a classical problem in database theory and the width of a formula, defined as the maximum number of free variables over all subformulae, is a central measure for query evaluation. We study width minimisation for a subclass of quantified conjunctive queries (QCQs), namely self-join-free QCQs. For this subclass, we show that rewriting optimality coincides with semantic optimality: given a query $φ$, the minimum-width query obtainable from $φ$ by applying natural and established rewriting rules has minimum width among all first-order formulae logically equivalent to $φ$. As a consequence, the width of a self-join-free QCQ can be optimised by a logical-equivalence-preserving rewriting algorithm.",
       "summary_status": "not_generated"
     },
     {
@@ -1931,6 +2042,55 @@
       "summary_status": "not_generated"
     },
     {
+      "id": "nearly-optimal-dynamic-subtree-mode",
+      "title": "Nearly-Optimal Dynamic Subtree Mode",
+      "authors": [
+        "Jialong Zhou",
+        "Ben Bals",
+        "Sankardeep Chakraborty",
+        "Grigorios Loukides",
+        "Solon P. Pissis",
+        "Kunihiko Sadakane"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-11-27",
+      "categories": [
+        "storage engine"
+      ],
+      "category_titles": [
+        "存储引擎"
+      ],
+      "score": 11,
+      "importance_reason": "有系统实现",
+      "paper_url": "https://arxiv.org/abs/2611.37616v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37616v1.pdf",
+      "doi": "",
+      "abstract": "Computing the mode (i.e., the most frequent element) in a range of an array, or in a path of a colored tree, has been studied extensively in both the static and dynamic setting. However, the problem of computing the mode in a subtree of a leaf-colored tree, referred to as the Subtree Mode (SM), has only been studied in the static setting, despite its applications in domains ranging from file systems, to e-commerce, and bioinformatics. Here, we study the SM problem as the tree undergoes changes. We define Dynamic Subtree Mode (DSM), which asks for a data structure supporting leaf recolorings in a fixed tree, and Fully Dynamic Subtree Mode (FDSM), which additionally supports leaf insertions and deletions and subtree moves. For DSM on a tree of $n$ nodes, we propose a linear-space data structure with $O(n)$ preprocessing and, for any $α\\in [0,1]$, query and update times $\\tilde{O}(n^α)$ and $\\tilde{O}(n^{1-α})$, respectively. This trade-off is polynomially optimal under the Online Matrix-Vector Multiplication conjecture. For trees of height $h$, query and update times improve to $\\tilde{O}(1)$ and $\\tilde{O}(h)$, respectively. For FDSM, a logarithmic-overhead reduction from Dynamic Range Mode gives a conditional lower bound. For a color set $Δ$, we obtain a linear-space data structure supporting queries and subtree moves in $\\tilde{O}(|Δ|)$ time and recolorings and leaf insertions and deletions in $\\tilde{O}(1)$ time. Thus, while DSM exploits the tree structure to achieve query-update trade-offs that are conditionally impossible for Dynamic Range Mode, FDSM inherits its conditional hardness but admits efficient solutions when $|Δ|$ is small. Experiments on datasets from different domains, as well as case studies using workloads from e-commerce and file systems, show speedups of orders of magnitude over natural baselines.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "reliable-agentic-data-systems-challenges-principles-and-a-research-agenda",
+      "title": "Reliable Agentic Data Systems: Challenges, Principles, and a Research Agenda",
+      "authors": [
+        "Xiaofei Zhang"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-11-27",
+      "categories": [
+        "storage engine"
+      ],
+      "category_titles": [
+        "存储引擎"
+      ],
+      "score": 11,
+      "importance_reason": "有系统实现",
+      "paper_url": "https://arxiv.org/abs/2611.36738v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36738v1.pdf",
+      "doi": "",
+      "abstract": "Large language model (LLM) agents increasingly query, transform, remember, and act on data. Their failures are often silent: an operation executes, its output looks plausible, and the resulting claim or action is still unsupported. We argue that reliability in an agentic data system is therefore an end-to-end systems property, not merely a property of the model. Many facts needed to judge an agent's output-which state was read, whether a result is complete, what evidence supports it, and whether its inputs have changed-originate inside the data system and should not be reconstructed by the model after the fact. We develop a reliability framework around obligations carried by agent answers and actions, identify root causes that explain why those obligations fail, and derive system guardrails that place checks where the relevant information exists. The resulting design principle is simple: record the conditions under which a result is valid, enforce what can be checked deterministically, preserve lineage and time for state that outlives a request, and expose uncertainty that cannot be discharged mechanically. This perspective leads to a research agenda around intent, composable evidence, checkable claims, freshness of derived artifacts, transactional agent actions, and independent assurance. The goal is not an infallible agent, but a data system in which unsupported claims are difficult to release silently and the remaining uncertainty is visible to whoever must act on it.",
+      "summary_status": "not_generated"
+    },
+    {
       "id": "adaptive-elbow-graph-traversal-for-schema-retrieval-in-text-to-sql",
       "title": "Adaptive-Elbow Graph Traversal for Schema Retrieval in Text-to-SQL",
       "authors": [
@@ -1953,30 +2113,6 @@
       "pdf_url": "https://arxiv.org/pdf/2611.20979v1.pdf",
       "doi": "",
       "abstract": "LLM-based natural-language interfaces to relational databases are gated by a schema-retrieval step: the generator can only be as good as the slice of schema it is shown. On a database with hundreds of tables, that slice must be selected and the selection is two-sided---omit a needed table and the query becomes unrecoverable, include too many and the irrelevant ones act as noise that degrades the model's output. When an agentic retriever that lets the model inspect the schema can be too costly or too slow, the fallback is an embedder that ranks tables by cosine similarity and keeps a top-k. This fallback has two weaknesses: a fixed budget is suboptimal question by question, and embedding similarity overlooks foreign-key-linked tables that are necessary for joins. We present Adaptive-Elbow Graph Traversal (AEGT, ElbowHop for short), a property-graph table retriever that addresses both: an adaptive elbow cutoff replaces the fixed budget with a per-question one under a single aggressiveness parameter, and bidirectional foreign-key traversal deterministically recovers the bridge tables embedding similarity misses. We evaluate the retriever on 3 corpora of increasing candidate-pool size (BIRD Mini-Dev queried per database, 3--13 tables; its eleven schemas merged, 74; and a merged Spider-train graph, 546) and isolate the two mechanisms under a per-question budget-matched protocol. Across these settings the adaptive elbow emerges as the dominant mechanism---at matched recall it roughly doubles precision over a fixed budget on the larger pools, the margin widening as the pool grows---while the foreign-key traversal pays off on the join-critical bridge tables dense retrieval cannot reach, in the single-hop tight-budget case. We characterize the method as a low-cost, recall-robust first stage for schema retrieval on which a downstream selection or generation step can build.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "optimizing-query-decomposition-for-reliable-validation",
-      "title": "Optimizing Query Decomposition for Reliable Validation",
-      "authors": [
-        "Shuo Zhang",
-        "Sudeepa Roy",
-        "Jun Yang"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-11-16",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 10,
-      "importance_reason": "涉及连接处理",
-      "paper_url": "https://arxiv.org/abs/2611.20511v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.20511v1.pdf",
-      "doi": "",
-      "abstract": "Large language models (LLMs) have made querying databases more accessible, but cannot guarantee that the SQL they generate is correct. Without a trusted reference query, a validator (human or LLM) must decide whether a generated query answers the intended question. Enterprise questions often require queries with multiple joins, nested subqueries, and multi-level aggregation, and validating such a query in one judgment is error-prone. Decomposition simplifies this task by rewriting a query into smaller queries (blocks) that recompose to the original, each checked against its own sub-question. Decompositions differ, however: smaller blocks make each judgment easier but require more judgments, and the best balance depends on the validator's ability. We formulate validation-aware query decomposition as an optimization problem. Just as a query optimizer chooses among equivalent plans by estimated cost, we choose among decompositions by how reliably a given validator is expected to check them. We model how task difficulty and validator ability jointly affect reliability and define an objective that balances reliability against the number of judgments. Over a space of decompositions derived from logical-plan rewrites, our search finds an optimal one. We implement it in DecoVal, a pipeline that presents each block with its sub-question and input interface, combines local verdicts into a query-level decision, and localizes errors to blocks. A user study shows that decomposition helps human validators catch and locate errors: with DecoVal, participants caught 91% of the errors, up from 36% without decomposition, and located the error in nearly every rejection. Experiments on BEAVER and Spider 2.0 with LLM validators show that DecoVal also raises error-detection recall over whole-query validation while keeping precision high, and that the best granularity depends on the validator.",
       "summary_status": "not_generated"
     },
     {
@@ -2026,8 +2162,8 @@
       ],
       "score": 10,
       "importance_reason": "有实验评估",
-      "paper_url": "https://arxiv.org/abs/2611.28970v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.28970v1.pdf",
+      "paper_url": "https://arxiv.org/abs/2611.28970v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.28970v2.pdf",
       "doi": "",
       "abstract": "Data agents interpret analytical requests, gather evidence from heterogeneous sources, and compute results within finite resource budgets. We analyze the final code submissions of the ten highest-ranked teams in the KDD Cup 2026 Data Agents for Complex Data Analysis competition. We organize the observed design choices into three interacting layers, covering workflow orchestration, analytical functions, and working state. The comparison reveals recurring patterns for allocating computation in response to task progress, structuring evidence for computation and assessment, and preserving reusable artifacts with their provenance. Candidates that rely on the same evidence can inherit the same error, so interpreting their agreement requires tracing those dependencies. The design space motivates controlled evaluations of how resource allocation, evidence sharing, and targeted recovery affect task completion and correctness.",
       "summary_status": "not_generated"
@@ -2056,29 +2192,6 @@
       "pdf_url": "https://arxiv.org/pdf/2611.30385v1.pdf",
       "doi": "",
       "abstract": "Time Series Anomaly Detection (TSAD) is a fundamental task for time series analytics. Unlike other domains, where anomaly detection mainly focuses on point-based anomalies, TSAD must also handle range-based anomalies. Nevertheless, TSAD methods are commonly evaluated with measures inherited from classification, such as Precision and Recall, which require a threshold, or with threshold-independent ones, such as AUC, which ignore the temporal aspect of anomalies. To address these issues, the Volume Under the Surface (VUS) measure scores detectors across all thresholds and a range of buffer lengths and has been widely adopted. However, VUS has two limitations. First, VUS is computationally expensive, requiring 7 hours and 38 minutes to evaluate 32 detectors on the 870 TSB-AD time series. Second, VUS applies the same buffer lengths to every anomaly and detector, which can yield over-optimistic scores that hinder discrimination between accurate and mediocre detectors. We first introduce FastVUS, which computes VUS exactly and on average 76x faster by (i) computing all buffers in parallel, (ii) pruning irrelevant buffers for the existence reward, (iii) casting the confusion matrix as a single reduced matrix multiplication, (iv) computing VUS for every buffer length in one pass, and (v) discarding non-anomalous regions with a global mask. We also develop FastVUS-GPU, which recasts every step as batched tensor operations and reaches an average 304x speedup with a maximum error of $5\\times10^{-3}$. Building on FastVUS, we introduce AutoVUS, an adaptive extension that compares each detection against a random baseline and selects the buffer length that maximizes the gain over it. Our case studies show that AutoVUS reduces over-optimistic scores and better separates accurate from mediocre detectors. We release FastVUS and AutoVUS as open source to promote time-aware evaluation at scale.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "read-boundaries-in-agent-memory-consistency-completeness-and-repair",
-      "title": "Read Boundaries in Agent Memory: Consistency, Completeness, and Repair",
-      "authors": [
-        "Haoting Qiu",
-        "Qibai Chen"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-11-14",
-      "categories": [
-        "storage engine"
-      ],
-      "category_titles": [
-        "存储引擎"
-      ],
-      "score": 9,
-      "importance_reason": "主题高度相关",
-      "paper_url": "https://arxiv.org/abs/2611.19264v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.19264v1.pdf",
-      "doi": "",
-      "abstract": "Agent-memory services assemble evidence through several reads across connections or stores. An update between those reads can pair an assertion with source content from another revision. We protect the complete recall, including enrichment and materialization, and evaluate the resulting evidence and service behavior in Hindsight and Cognee. A 600-run Cognee study compares unprotected recall, a repeated recall, a read/write lock, and optimistic epoch validation under default incremental updates and full rebuilds. At approximately 20 recalls/s, unprotected default updates yield 199 conflicting responses among 12,010 scheduled recalls with spaced writes and 284 among 12,010 with bursts. The lock and epoch validation each deliver complete, compatible evidence for all 24,020 default-update recalls. With default bursts, epoch validation reduces update p95 by 109 ms while adding 290 ms to recall p95 relative to the lock. A separate 160-run incremental-failure study distinguishes mixed revisions from complete new derived content whose canonical source record remains old. Both protected policies refuse service after failure; the first default retry restores all 80 fault runs through native full-rebuild fallback. In Hindsight, a shared PostgreSQL snapshot removes the mismatch in ten controlled pairs, with recall p95 rising from 19 ms to 29 ms. These results identify the read boundary needed for coherent evidence and the publication and recovery conditions governing service after an update fails.",
       "summary_status": "not_generated"
     },
     {
