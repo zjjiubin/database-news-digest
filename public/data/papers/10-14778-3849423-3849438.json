@@ -1,0 +1,27 @@
+{
+  "id": "10-14778-3849423-3849438",
+  "title": "Unleashing the Full Potential of Heterogeneous CPU-GPU Resources for Efficient and Scalable Subgraph Matching",
+  "authors": [
+    "Chunxiang Wang",
+    "Yuan Zhang",
+    "Huawei Cao",
+    "Da Wang",
+    "Junying Huang",
+    "Xiaochun Ye"
+  ],
+  "source": "PVLDB",
+  "published": "2026-10-01",
+  "categories": [
+    "olap"
+  ],
+  "category_titles": [
+    "OLAP / 分析执行"
+  ],
+  "score": 14,
+  "importance_reason": "有系统实现",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p256-zhang.pdf",
+  "doi": "10.14778/3849423.3849438",
+  "abstract": "Subgraph matching is a core problem in graph analytics with broad applications, yet its computational intensity and limited accelerator memory impose significant challenges. In particular, the high cost of CPU-GPU data coordination restricts performance and scalability. To address these challenges, we present CG 2 Matcher, a high-performance subgraph matching system for heterogeneous CPU-GPU platforms. The key insight of CG 2 Matcher is the co-design of pattern-aware data placement, heterogeneous execution, and lightweight task coordination. Specifically, we introduce a Pattern-Aware Dense Subgraph Extraction strategy that maximizes GPU bandwidth utilization and parallelism while reducing remote data access. We further design an efficient CPU-GPU cooperative processing scheme with hierarchical load balancing: inter-device via on-demand task allocation, and intra-device via edge-level parallelism on the GPU and vertex-level parallelism on the CPU. Finally, we develop a Lightweight Task Pushing with On-Demand Data Pulling mechanism that minimizes communication and synchronization overhead by transmitting only partial embeddings and retrieving matching context on demand. Extensive experiments demonstrate that CG 2 Matcher consistently outperforms state-of-the-art subgraph matching systems across diverse query patterns and graph datasets, achieving average speedups of 8.24× (up to 24.70×), 2.99× (up to 4.83×), and 3.46× (up to 8.16×) over VSGM, G 2 Miner, and Jupiter, respectively.",
+  "summary_status": "not_generated"
+}

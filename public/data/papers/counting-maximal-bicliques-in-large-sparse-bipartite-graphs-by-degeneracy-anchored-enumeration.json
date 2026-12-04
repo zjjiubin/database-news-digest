@@ -1,0 +1,26 @@
+{
+  "id": "counting-maximal-bicliques-in-large-sparse-bipartite-graphs-by-degeneracy-anchored-enumeration",
+  "title": "Counting Maximal Bicliques in Large Sparse Bipartite Graphs by Degeneracy-Anchored Enumeration",
+  "authors": [
+    "Lu Chen",
+    "Chengfei Liu",
+    "Rui Zhou",
+    "Jiajie Xu",
+    "Jianxin Li"
+  ],
+  "source": "arXiv cs.DB",
+  "published": "2026-11-29",
+  "categories": [
+    "storage engine"
+  ],
+  "category_titles": [
+    "存储引擎"
+  ],
+  "score": 9,
+  "importance_reason": "主题高度相关",
+  "paper_url": "https://arxiv.org/abs/2611.39567v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.39567v1.pdf",
+  "doi": "",
+  "abstract": "Given a bipartite graph, maximal biclique enumeration (MBE) reports all the maximal bicliques and maximal biclique counting computes their number, both of which are fundamental for analysing bipartite data. Existing algorithms grow one side of a biclique inside two-hop neighbourhoods, whose size is unbounded on hub-heavy graphs. In this paper, we propose a novel algorithm, DegCbO, which anchors every maximal biclique at the first vertex v of its vertex set in a degeneracy order. One side of the biclique is then confined to the forward neighbours of v, which are at most d, the degeneracy of the graph. DegCbO enumerates only the maximal bicliques of the small anchored subgraph of v, and we show that maximality in the whole graph is decided by bitwise operations on precomputed masks. The search tree has at most n*2^d nodes. Since d <= sqrt(m) in a bipartite graph, the count is computed in O*(2^sqrt(m)) time, which matches the output lower bound of enumeration on the crown family. To build the anchored subgraphs efficiently on hub-heavy graphs, we propose a cost-aware sweep, an exact twin quotient and an effective failure propagation. For counting, we propose a closed-form terminal that counts star-shaped subtrees in constant time. We also show that the count is computable in 2^o(n) time by the recent sub-exponential algorithms for counting satisfying assignments. Under the Satisfiability Hypothesis, no algorithm counts in 2^(d^(1-eps)) time. Extensive experiments are conducted on sixteen real graphs to justify that our proposed algorithm is faster than the state-of-the-art algorithm on every graph, by up to 35 times.",
+  "summary_status": "not_generated"
+}

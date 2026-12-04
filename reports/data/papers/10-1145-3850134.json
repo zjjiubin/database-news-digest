@@ -1,0 +1,23 @@
+{
+  "id": "10-1145-3850134",
+  "title": "How (and When) Can You Fit Examples to Logic-based Hypothesis Classes over Infinite Structures?",
+  "authors": [
+    "Michael Benedikt",
+    "Alessio Mansutti"
+  ],
+  "source": "PACMMOD",
+  "published": "2026-11-25",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 14,
+  "importance_reason": "涉及基数估计",
+  "paper_url": "https://doi.org/10.1145/3850134",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850134",
+  "doi": "10.1145/3850134",
+  "abstract": "We study fitting problems, sometimes called ''training problems'', where given a finite sample of inputs and outputs, the goal is to determine whether a function in a certain class can produce those outputs, exactly or approximately, on the given inputs. We focus on the computational and descriptive complexity of fitting for logically-defined classes in common decidable structures, like the real ordered field and Presburger arithmetic. Our framework encompasses classes that arise in practice, including neural network classifiers. We also study fitting for classes indexed by distributions over structures, where we learn a distribution over elements from the statistics it induces on definable subsets; a framework that connects to learning-based cardinality estimation in databases. In both settings, we characterize the complexity of fitting and show how these problems can often be decided through encodings into natural query languages over the sample, while establishing broad structural theorems based on combinatorial and model-theoretic properties.",
+  "summary_status": "not_generated"
+}

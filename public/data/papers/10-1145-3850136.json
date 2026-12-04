@@ -1,0 +1,23 @@
+{
+  "id": "10-1145-3850136",
+  "title": "Fast Perfect L2 Sampling",
+  "authors": [
+    "David Paul Woodruff",
+    "Samson Zhou"
+  ],
+  "source": "PACMMOD",
+  "published": "2026-11-25",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 13,
+  "importance_reason": "涉及连接处理",
+  "paper_url": "https://doi.org/10.1145/3850136",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850136",
+  "doi": "10.1145/3850136",
+  "abstract": "Perfect L 2 sampling is a powerful primitive for turnstile data streams, allowing algorithms to extract an index with probability proportional to its squared frequency, with applications to dynamic join size estimation, query optimization, heavy-hitters, sampling from self-joins, and real-time monitoring of evolving datasets. The setting p = 2 is also the largest p for which L p sampling can be achieved in polylogarithmic space. However, existing space-optimal perfect samplers rely on explicit polynomial duplication, requiring inefficient polynomial update times per stream arrival. Resolving a open question left by Swartworth, Woodruff, and Zhou [FOCS 2025], we present a perfect L 2 sampler that achieves an expected polylog (n) update time while maintaining an optimal Õ (log 3 n) bits of space.",
+  "summary_status": "not_generated"
+}

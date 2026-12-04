@@ -1,0 +1,24 @@
+{
+  "id": "10-1145-3850143",
+  "title": "Dichotomy for Axiomatising Inclusion Dependencies on K-Databases",
+  "authors": [
+    "Miika Hannula",
+    "Teymur Ismikhanov",
+    "Jonni Virtema"
+  ],
+  "source": "PACMMOD",
+  "published": "2026-11-25",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 13,
+  "importance_reason": "涉及连接处理",
+  "paper_url": "https://doi.org/10.1145/3850143",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850143",
+  "doi": "10.1145/3850143",
+  "abstract": "A relation consisting of tuples annotated by an element of a monoid 𝕂 is called a 𝕂-relation. A 𝕂-database is a collection of 𝕂-relations. In this paper, we study entailment of inclusion dependencies over 𝕂-databases, where 𝕂 is a positive commutative monoid. We establish a dichotomy regarding the axiomatisation of the entailment of inclusion dependencies over 𝕂-databases, based on whether the monoid 𝕂 is weakly absorptive or weakly cancellative. We establish that, if the monoid is weakly absorptive then the standard rules of inclusion dependencies are sound and complete for the implication problem. If the monoid is not weakly absorptive, it is weakly cancellative and the standard rules of inclusion dependencies together with the Weak Symmetry axiom are sound and complete for the implication problem. In addition, we establish that the so-called Balance axiom is further required, if one stipulates that the joint weights of each 𝕂-relation of a 𝕂-database need to be the same; this generalises the notion of a 𝕂-relation being a distribution. In conjunction with the Balance axiom, Weak Symmetry axiom boils down to Symmetry. Finally, we consider the computational complexity of the implication problem for inclusion dependencies. Over weakly absorptive monoids we show that the implication problem is PSPACE-complete, and over weakly cancellative monoids we establish inclusion in PSPACE while leaving the precise complexity as an open problem.",
+  "summary_status": "not_generated"
+}

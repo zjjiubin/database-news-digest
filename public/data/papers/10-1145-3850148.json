@@ -1,0 +1,24 @@
+{
+  "id": "10-1145-3850148",
+  "title": "Tight Width Minimisation of Self-Join-Free Quantified Conjunctive Queries",
+  "authors": [
+    "Hubie Chen",
+    "Fabio Mogavero",
+    "Sam M. Thompson"
+  ],
+  "source": "PACMMOD",
+  "published": "2026-11-25",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 14,
+  "importance_reason": "有实验评估，涉及连接处理",
+  "paper_url": "https://doi.org/10.1145/3850148",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850148",
+  "doi": "10.1145/3850148",
+  "abstract": "Query minimisation is a classical problem in database theory and the width of a formula, defined as the maximum number of free variables over all subformulae, is a central measure for query evaluation. We study width minimisation for a subclass of quantified conjunctive queries (QCQ),s namely self-join-free QCQs. For this subclass, we show that rewriting optimality coincides with semantic optimality: given a query ?, the minimum-width query obtainable from ? by applying natural and established rewriting rules has minimum width among all first-order formulae logically equivalent to ?. As a consequence, the width of a self-join-free QCQ can be optimised by a logical-equivalence-preserving rewriting algorithm.",
+  "summary_status": "not_generated"
+}

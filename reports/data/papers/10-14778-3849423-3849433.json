@@ -1,0 +1,27 @@
+{
+  "id": "10-14778-3849423-3849433",
+  "title": "Kaviar: Auditable and Privacy-Preserving Cross-Chain Transfers",
+  "authors": [
+    "Kunpeng Ren",
+    "Nhut-Minh Ho",
+    "Tien Tuan Anh Dinh",
+    "Quang-Trung Ta",
+    "Xiaokui Xiao",
+    "Beng Chin Ooi"
+  ],
+  "source": "PVLDB",
+  "published": "2026-10-01",
+  "categories": [
+    "storage engine"
+  ],
+  "category_titles": [
+    "存储引擎"
+  ],
+  "score": 16,
+  "importance_reason": "有系统实现，关注吞吐",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p191-ren.pdf",
+  "doi": "10.14778/3849423.3849433",
+  "abstract": "The current blockchain landscape is heavily fragmented, with a large number of blockchain systems supporting different applications, with different security and performance properties. Designing a cross-chain protocol allowing these independent blockchains to interoperate is important, because it helps extend the scope of existing applications and enables new cross-chain applications. Our goal is to design a cross-chain protocol with three properties: privacy, auditability, and usability. Current cross-chain solutions either achieve usability and auditability at the cost of privacy, or privacy at the cost of auditability and usability. We present Kaviar, a cross-chain protocol that realizes our goal. It achieves all three properties via a combination of zero-knowledge proofs, threshold signatures, and a novel privacy oracle. In particular, Kaviar employs a zero-knowledge proof scheme to hide transaction linkability, while leveraging threshold signatures to recover the hidden link when regulatory auditing is required. It enables low-cost transfers, and introduces a privacy oracle that warns users of potential privacy violations before execution. We compare Kaviar against state-of-the-art single-chain and cross-chain baselines. The results show that Kaviar achieves up to 25× higher throughput and 45% lower cost than the baselines, while providing both privacy and auditability.",
+  "summary_status": "not_generated"
+}

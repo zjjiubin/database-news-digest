@@ -1,0 +1,37 @@
+{
+  "id": "10-1145-3850137",
+  "title": "Popcorning: Repurposing Write-Optimization Buffers for Faster Queries",
+  "authors": [
+    "Peyman Afshani",
+    "Michael A. Bender",
+    "Philip Bille",
+    "Alex Conway",
+    "Martín Farach-Colton",
+    "Jeremy T. Fineman",
+    "Michael T. Goodrich",
+    "Inge Li Gørtz",
+    "John Iacono",
+    "Rob Johnson",
+    "Hanna Komlós",
+    "William Kuszmaul",
+    "Rose Silver",
+    "Robert Endre Tarjan",
+    "Simon Rumle Tarnow",
+    "Renfei Zhou"
+  ],
+  "source": "PACMMOD",
+  "published": "2026-11-25",
+  "categories": [
+    "storage engine"
+  ],
+  "category_titles": [
+    "存储引擎"
+  ],
+  "score": 12,
+  "importance_reason": "主题高度相关",
+  "paper_url": "https://doi.org/10.1145/3850137",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850137",
+  "doi": "10.1145/3850137",
+  "abstract": "B ε -trees accelerate insertions by storing recently inserted items in intermediate insertion buffers. Insertion buffers reduce the I/O cost of insertions by enabling the data structure to move items down the tree in batches. Insertion buffers do not asymptotically increase query costs because queries can simply search the intermediate buffers as they walk down the tree. This data structure, along with closely related structures such as log-structured merge (LSM) trees, have revolutionized database performance because they can offer orders-of-magnitude improvements in insertion performance while preserving the asymptotic query performance of B-trees, which is optimal. In this paper, we show that buffers can be repurposed to speed up queries too. We introduce popcorning, a read-optimization method that can be applied to indexes ranging from B ε -trees to LSMs to B-trees. Popcorning can accelerate skewed workloads that repeatedly query for the same items. With popcorning, each time a point query finds a particular item, the answer to that query is inserted into the query buffer at the root of the tree, enabling subsequent queries for the item to stop earlier in their walk down the tree. As query buffers fill, they are flushed down the tree, just as insertion buffers are in write-optimized indexes. Our main result is the POP algorithm, a simple implementation of popcorning, which we prove is statically optimal, i.e., POP is O (1)-competitive with a large class of offline algorithms that are allowed to move items between buffers at will with full knowledge of the future. We also extend this result to the fully dynamic setting, with both insertions and deletions, where we prove that POP is O (1)-competitive with a large class of weight-balanced search trees that, again, are allowed to make use of buffers in arbitrarily clever ways and with full knowledge of the future. Finally, we apply our results to analyze the performance of popcorning on arbitrary low-entropy ''key-independent'' query distributions, where we show that popcorning leads to asymptotically better query performance than one would get with a standard B ε -tree or B-tree. This means that, for skewed query distributions, which are quite common in practice, popcorning is a provably effective way to speed up queries.",
+  "summary_status": "not_generated"
+}

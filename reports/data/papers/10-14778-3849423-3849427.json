@@ -1,0 +1,31 @@
+{
+  "id": "10-14778-3849423-3849427",
+  "title": "QUALS: Corpus Equilibrium for Universal Forecasting via Pattern Quantization and Learnability Synchronization",
+  "authors": [
+    "Yujie Li",
+    "Zezhi Shao",
+    "Chengqing Yu",
+    "Yisong Fu",
+    "Weijie Zhu",
+    "Yifan Du",
+    "Jilin Hu",
+    "Bin Yang",
+    "Yongjun Xu",
+    "Fei Wang"
+  ],
+  "source": "PVLDB",
+  "published": "2026-10-01",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 16,
+  "importance_reason": "有系统实现，带基准测试",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p108-li.pdf",
+  "doi": "10.14778/3849423.3849427",
+  "abstract": "Ubiquitous time series data across diverse domains enables critical applications in areas such as transportation systems and power grids. Recently, training foundation models on massive datasets to achieve accurate zero-shot forecasting has emerged as a major research focus. However, current studies predominantly prioritize architectural innovations while insufficiently addressing data diversity, often relying on naive or heuristic data sampling strategies that fail to manage complex data distributions effectively. To address this, we propose QUALS, a large-scale time series corpus equilibrium framework. QUALS significantly enhances data efficiency, e.g., enabling existing models to achieve superior performance using only a small fraction of the original training data. Specifically, QUALS operates through two core mechanisms. First, an pattern quantization framework systematically decodes heterogeneous patterns from mixed corpora via vector quantization and uniform binning. Second, a learnability synchronization framework calibrates sampling weights for heterogeneous patterns, which bridges the optimization gap between simple and complex motifs to maximize overall training efficiency. Extensive benchmarks demonstrate that pre-training on QUALS consistently achieves superior zero-shot performance, even under substantially reduced training budgets.",
+  "summary_status": "not_generated"
+}

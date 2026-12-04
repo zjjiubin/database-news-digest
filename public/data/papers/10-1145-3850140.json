@@ -1,0 +1,24 @@
+{
+  "id": "10-1145-3850140",
+  "title": "Listing Even Cycles Faster than the Submodular-Width Barrier",
+  "authors": [
+    "Vasileios Nakos",
+    "Hung Q. Ngo",
+    "Andreas Panayi"
+  ],
+  "source": "PACMMOD",
+  "published": "2026-11-25",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 15,
+  "importance_reason": "有系统实现，涉及连接处理",
+  "paper_url": "https://doi.org/10.1145/3850140",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850140",
+  "doi": "10.1145/3850140",
+  "abstract": "A classic result of Alon, Yuster, and Zwick (AYZ, Algorithmica 1997) shows that all 2k-cycles in an m -edge (directed or undirected) graph can be listed in Õ (m 2-1/k + t) time, where t is the output size. This bound is a starting point for the notion of submodular width due to Marx (JACM, 2013), and then the PANDA framework by Abo Khamis, Ngo, and Suciu (PODS, 2017), which generalize the AYZ result to arbitrary conjunctive queries and input degree constraints. A central open question is whether combinatorial algorithms can beat the submodular-width barrier. Bringmann and Gorbachev (STOC 2025) gave lower-bound evidence that submodular width may be optimal for general conjunctive queries under combinatorial algorithms. The picture changes, however, for 2k-cycles on undirected graphs, whose corresponding queries have self-joins and symmetric input relations: recent works have improved on AYZ for even-cycle detection and listing. Pinning down the complexity of 2k-cycle detection and listing is thus a natural step toward overcoming the submodular-width barrier for queries with self-joins or symmetric input relations. With respect to the detection problem (a Boolean conjunctive query), Dahlgaard, Knudsen, and Stöckel (STOC 2017) showed that 2k-cycle detection can be solved in Õ (m 2k/(k+1)) time, improving on the AYZ bound. The even-cycle listing problem (a full conjunctive query) is more challenging. Recent works have made progress on small cycles. Jin and Xu (STOC 2023) (and independently Abboud, Khoury, Leibowitz, and Safier, FSTTCS 2023) showed that 4-cycles can be listed in Õ (m 4/3 +t) time, and Vassilevska Williams and Westover (ITCS 2025) showed that 6-cycles can be listed in Õ (m 8/5 +t) time; both results improve the corresponding AYZ bounds of Õ (m 3/2) and Õ (m 5/3), respectively. The general case, however, has remained open since the original AYZ paper some 30 years ago. In this paper, building on the works of Dahlgaard, Knudsen, and Stöckel, and of Vassilevska Williams and Westover, we prove that 2k-cycles can be listed in Õ (m (2k 2 -k+1)/(k 2 +1) +t) time, improving the AYZ bound for every k ≥ 3. The key technical ingredient is an asymmetric supersaturation result for even cycles. Additionally, our algorithms are expressed entirely in terms of explicit relational operators over multiple tree-decomposition query plans – which may facilitate their implementation in database systems. This is in contrast to the breadth-first search (BFS)-based approaches in the prior graph algorithms literature.",
+  "summary_status": "not_generated"
+}

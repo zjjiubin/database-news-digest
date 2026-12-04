@@ -1,0 +1,24 @@
+{
+  "id": "10-1145-3850149",
+  "title": "k -Join: Combining Vertex Covers for Parallel Joins",
+  "authors": [
+    "Simon Frisk",
+    "Austen Z. Fan",
+    "Paraschos Koutris"
+  ],
+  "source": "PACMMOD",
+  "published": "2026-11-25",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 13,
+  "importance_reason": "涉及连接处理",
+  "paper_url": "https://doi.org/10.1145/3850149",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850149",
+  "doi": "10.1145/3850149",
+  "abstract": "Significant research effort has been devoted to improving the performance of join processing in the massively parallel computation model, where the goal is to evaluate a query with the minimum possible data transfer between machines. However, it is still an open question to determine the best possible parallel algorithm for any join query. In this paper, we present an algorithm that takes a step forward in this endeavor. Our new algorithm is simple and builds on two existing ideas: data partitioning and the HyperCube primitive. The novelty in our approach comes from a careful choice of the HyperCube shares, which is done as a linear combination of multiple vertex covers. The resulting load with input size n and p processors is characterized as n /p 1/k, where k is a new hypergraph theoretic measure we call the reduced quasi vertex-cover. The new measure matches or improves on the state-of-the-art and exhibits strong similarities to the edge quasi-packing that describes the worst-case optimal load in one-round algorithms.",
+  "summary_status": "not_generated"
+}
