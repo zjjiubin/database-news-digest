@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T01:42:03.077566+00:00",
-  "total_papers": 75,
+  "generated_at": "2026-12-07T09:22:58.262522+00:00",
+  "total_papers": 79,
   "source_summary": {
-    "arXiv cs.DB": 32,
+    "arXiv cs.DB": 36,
     "PVLDB": 23,
     "PACMMOD": 20
   },
@@ -13,7 +13,7 @@
     "10-14778-3849423-3849439",
     "prune-first-optimize-globally-scalable-semantic-query-processing-with-unibays",
     "10-14778-3845598-3845602",
-    "signalcount-approximate-counts-with-structured-and-semantic-predicates-in-seconds",
+    "regensql-a-hybrid-query-rewrite-framework-with-genetic-improvement-and-large-language-models",
     "10-14778-3845598-3845603"
   ],
   "categories": {
@@ -23,6 +23,7 @@
         "10-14778-3827998-3828018",
         "10-14778-3849423-3849439",
         "yigraph-enabling-autonomous-graph-data-analysis-with-algorithm-centric-agentic-workflow-construction",
+        "isolation-aware-migration-from-legacy-relational-databases-to-distributed-sql-measuring-and-containing-transaction-retry-risk-in-ai-assisted-modernization",
         "beyond-the-bulk-load-honeymoon-longitudinal-benchmarking-of-learned-indexes-under-sustained-storage-workloads",
         "10-14778-3849423-3849426",
         "10-14778-3849423-3849446",
@@ -33,14 +34,14 @@
         "10-14778-3845598-3845599",
         "10-14778-3827998-3828030",
         "10-14778-3849423-3849425",
-        "agent-recovery-gone-wrong-measuring-harm-beyond-duplicate-calls",
-        "when-an-ai-agent-makes-a-mistake-in-a-database-what-decides-the-damage",
         "10-1145-3850137",
         "cad-from-code-a-programmatic-data-engine-for-cad-synthesis-and-deterministic-evaluation",
         "nearly-optimal-dynamic-subtree-mode",
         "reliable-agentic-data-systems-challenges-principles-and-a-research-agenda",
         "you-don-t-need-long-context-you-need-the-record",
-        "counting-maximal-bicliques-in-large-sparse-bipartite-graphs-by-degeneracy-anchored-enumeration"
+        "gli-graph-learned-index-for-dynamic-graph-search",
+        "counting-maximal-bicliques-in-large-sparse-bipartite-graphs-by-degeneracy-anchored-enumeration",
+        "predlock-a-static-code-analysis-framework-for-detecting-database-deadlocks-in-ci-cd-pipelines"
       ]
     },
     "query optimization": {
@@ -50,18 +51,17 @@
         "10-1145-3837125",
         "prune-first-optimize-globally-scalable-semantic-query-processing-with-unibays",
         "10-14778-3845598-3845602",
-        "signalcount-approximate-counts-with-structured-and-semantic-predicates-in-seconds",
+        "regensql-a-hybrid-query-rewrite-framework-with-genetic-improvement-and-large-language-models",
         "10-1145-3837116",
         "10-14778-3849423-3849451",
+        "semmv-materialized-views-for-semantic-query-processing-over-evolving-data",
         "10-1145-3837095",
         "10-1145-3837129",
         "10-14778-3849423-3849424",
         "10-14778-3849423-3849428",
         "10-14778-3849423-3849434",
-        "limobench-how-street-smart-are-large-language-models",
         "10-14778-3849423-3849449",
         "10-14778-3849423-3849427",
-        "emma-efficient-and-effective-cooperative-multi-modal-analytics-over-embodied-ai-data",
         "map-bench-benchmarking-cross-model-analytical-pipelines-in-multi-model-database-systems",
         "supporting-time-series-and-tabular-foundation-models-in-bigquery",
         "10-14778-3827998-3828122",
@@ -74,6 +74,7 @@
         "10-14778-3849423-3849444",
         "10-1145-3850140",
         "actis-adaptive-cascade-tuning-for-semantic-filters-with-statistical-guarantees",
+        "e8q-near-optimal-low-bit-vector-quantization-leveraging-e8-lattice-geometry-for-fast-vector-search",
         "10-14778-3849423-3849448",
         "10-1145-3850147",
         "10-1145-3850141",
@@ -82,19 +83,21 @@
         "falcon-fast-lightweight-and-robust-cascade-for-oracle-efficient-semantic-filtering",
         "when-local-guarantees-do-not-compose-orchestrating-agentic-workflows-under-shared-resource-constraints",
         "blocked-bloom-filters-for-overlap-estimation",
-        "data-agents-need-a-map-evolving-demand-driven-knowledge-of-large-collections",
         "10-1145-3850143",
         "10-1145-3850136",
         "10-1145-3850149",
         "10-1145-3850135",
         "10-1145-3850131",
         "from-code-changes-to-slowdowns-an-empirical-study-of-performance-regressions-in-open-source-database-kernels",
-        "agent-recovery-gone-wrong-measuring-harm-beyond-duplicate-calls",
+        "vector-joins-in-a-gpu-sql-engine",
         "toward-relational-vector-databases-with-schema-structured-embeddings",
         "a-categorical-description-of-hierarchical-topic-modelling",
         "decisionhouse-prescriptive-analytics-in-the-data-stack",
         "do-semantic-query-engines-need-llms-an-experimental-study-of-decision-models",
-        "provably-near-optimal-pq-in-the-extended-zador-model",
+        "toward-an-adaptive-optimizer-for-generative-inference-with-large-language-models",
+        "cost-gated-semantic-query-plan-arbitration-and-calibrated-dynamic-decision-models-for-property-graph-databases",
+        "discovering-functional-clusters-in-relational-databases-with-probabilistic-compatibility",
+        "extending-gpu-databases-with-semantic-queries-over-multimodal-data",
         "beyond-global-top-k-certified-soft-aggregation-over-semantic-facets"
       ]
     },
@@ -103,10 +106,10 @@
       "paper_ids": [
         "10-14778-3827998-3828018",
         "prune-first-optimize-globally-scalable-semantic-query-processing-with-unibays",
-        "signalcount-approximate-counts-with-structured-and-semantic-predicates-in-seconds",
+        "regensql-a-hybrid-query-rewrite-framework-with-genetic-improvement-and-large-language-models",
         "10-14778-3845598-3845603",
         "yigraph-enabling-autonomous-graph-data-analysis-with-algorithm-centric-agentic-workflow-construction",
-        "emma-efficient-and-effective-cooperative-multi-modal-analytics-over-embodied-ai-data",
+        "semmv-materialized-views-for-semantic-query-processing-over-evolving-data",
         "trigger-aware-finechop-serializable-execution-of-chopped-transactions-in-the-presence-of-triggers",
         "10-14778-3827998-3828003",
         "10-1145-3837094",
@@ -114,9 +117,10 @@
         "10-14778-3849423-3849438",
         "falcon-fast-lightweight-and-robust-cascade-for-oracle-efficient-semantic-filtering",
         "blocked-bloom-filters-for-overlap-estimation",
-        "cache-replacement-in-direct-access-cloud-olap-an-experimental-comparison-and-practical-guidance",
+        "vector-joins-in-a-gpu-sql-engine",
         "decisionhouse-prescriptive-analytics-in-the-data-stack",
-        "sycldb-a-cross-vendor-heterogeneous-analytical-dbms"
+        "dfarena-an-empirical-study-of-coding-agent-behavior-in-dataframe-programming",
+        "resource-utilisation-and-optimization-for-sustainable-computing"
       ]
     }
   },
@@ -285,16 +289,15 @@
       "summary_status": "not_generated"
     },
     {
-      "id": "signalcount-approximate-counts-with-structured-and-semantic-predicates-in-seconds",
-      "title": "SignalCount: Approximate Counts with Structured and Semantic Predicates in Seconds",
+      "id": "regensql-a-hybrid-query-rewrite-framework-with-genetic-improvement-and-large-language-models",
+      "title": "ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models",
       "authors": [
-        "Matteo Agius-D'Arrigo",
-        "Zachary Zelner",
-        "Harrison Ju",
-        "Rushab Munot"
+        "Hassan Kandil",
+        "Carol Hanna",
+        "Justyna Petke"
       ],
       "source": "arXiv cs.DB",
-      "published": "2026-11-23",
+      "published": "2026-12-02",
       "categories": [
         "query optimization",
         "olap"
@@ -304,11 +307,11 @@
         "OLAP / 分析执行"
       ],
       "score": 19,
-      "importance_reason": "有系统实现，带生产环境信号，关注延迟",
-      "paper_url": "https://arxiv.org/abs/2611.30779v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.30779v1.pdf",
+      "importance_reason": "有系统实现，带基准测试，有实验评估，关注延迟",
+      "paper_url": "https://arxiv.org/abs/2612.04539v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04539v1.pdf",
       "doi": "",
-      "abstract": "Many applications store records with structured columns and a text document, and ask how many records in a filtered set meet a criterion that only a reader of the text can judge, such as \"How many patients with type 2 diabetes, aged 40 to 70, stopped metformin because their blood sugar stayed high?\" An interactive application needs this count in seconds, as the user types the criterion, to decide whether the matching set is worth materializing with a batch pipeline in which an LLM judges the records. Prior approximate query processing over such semantic predicates has an expensive model, the oracle, label a sample at query time, so every query waits for the oracle. We present SignalCount, a production system that answers COUNT queries with structured and semantic predicates and calls no oracle at query time, even for ad-hoc criteria. Its oracle is the production LLM judge, and the judge's logged verdicts calibrate, offline, the fast classifier that already runs in front of the judge. At query time, SignalCount counts the filtered set exactly and draws a uniform sample of at most 1,000 records in one columnar scan, scores the sample with the classifier, and multiplies the average calibrated probability by the exact count. Its 90% interval combines a sampling term with one-sided, rate-dependent margins for calibration error, fitted by split conformal prediction across tenants. In a multi-tenant production deployment, latency has a p99 of 3.8 s and stays flat as the filtered set grows beyond the sample. On tenants held out from fitting, the interval covers the count that the production pipeline returns in 92% of estimates, although estimates run about 15% high in aggregate, because a calibration nearly unbiased per record is still biased per criterion.",
+      "abstract": "Optimising SQL query execution remains a core challenge in relational database systems, as semantically equivalent queries can differ in runtime by several orders of magnitude. Traditional optimisers often misestimate costs and fail to explore the full transformation space, while recent Large Language Model (LLM)-based approaches generate promising rewrites but typically settle on a single candidate without systematic search. This work presents ReGenSQL, a hybrid framework that integrates Genetic Improvement (GI) with retrieval-augmented LLM guidance to explore query rewrites more effectively. ReGenSQL leverages Apache Calcite's verified transformation rules to ensure semantic correctness, uses R-Bot to seed diverse LLM-informed candidates, and applies evolutionary search to refine rewrites under fitness functions based on either estimated or actual execution cost. Evaluation on the TPC-H benchmark demonstrates that ReGenSQL achieves a clear trade-off between efficiency and effectiveness. In effectiveness-focused settings, the LLM+GI variant with execution latency fitness reduces execution time by 50.5% on average, with 39.7% median and 91.0% 75th-percentile latency, surpassing state-of-the-art systems in both query coverage and number of improvements. In efficiency-focused settings, the GI-only configuration attains a mean rewrite latency of just 5s, nearly 36x faster than the baseline, while still delivering competitive performance gains without the computational and monetary overhead of LLMs. Evaluations on DSB and JOB further demonstrate transfer beyond TPC-H, with ReGenSQL improving up to 50.0% and 23.0% of queries, respectively, versus 13.16% and 3.54% for the baseline. Overall, our findings demonstrate that GI alone is a strong optimisation strategy and that LLM guidance provides situational benefits, making ReGenSQL a robust and adaptable approach to SQL query rewriting.",
       "summary_status": "not_generated"
     },
     {
@@ -412,6 +415,57 @@
       "pdf_url": "https://arxiv.org/pdf/2612.01727v1.pdf",
       "doi": "",
       "abstract": "Due to the semantic complexity of graph data and the diversity of graph analysis algorithms, non-expert users struggle to effectively translate high-level business requests into executable graph analysis workflows. In particular, solving real problems typically requires a multi-stage workflow involving multiple graph algorithms and graph queries. This hinders the broader adoption of graph analytics algorithms. To bridge the gap between end users and graph analytics techniques, we present YiGraph, an agentic system for autonomous graph data analytics. YiGraph employs the LLM as intelligent coordination hub and deterministic graph analytics algorithms as its core computational engine. Through an algorithm-centric unified orchestration framework, it bridges high-level intent and low-level execution, enabling automatic construction of multi-stage workflows over diverse graph algorithms, dependency-aware intermediate data transforming, and robust multi-step execution with effective failure recovery model. Experiments on both publicly available benchmarks and a complex problem benchmark derived from real-world business scenarios show that YiGraph achieves accuracy comparable to human experts, reduces end-to-end deployment and execution overhead by 75.62%-95.74%, and improves accuracy by 0.33%-86.00% over representative agentic baselines.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "isolation-aware-migration-from-legacy-relational-databases-to-distributed-sql-measuring-and-containing-transaction-retry-risk-in-ai-assisted-modernization",
+      "title": "Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization",
+      "authors": [
+        "Sharath Chandra Kampili"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-12-02",
+      "categories": [
+        "storage engine"
+      ],
+      "category_titles": [
+        "存储引擎"
+      ],
+      "score": 18,
+      "importance_reason": "有系统实现，带基准测试，带生产环境信号，关注吞吐",
+      "paper_url": "https://arxiv.org/abs/2612.04651v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04651v1.pdf",
+      "doi": "",
+      "abstract": "Large language models (LLMs) are increasingly used to translate schemas and procedural code when enterprises migrate from single-node relational databases to distributed SQL systems. Translation, however, addresses only syntax. When the target uses optimistic, serializable concurrency control, applications written for lock-based read-committed isolation encounter serialization aborts that the original code never handled, and these failures surface under production contention rather than in functional testing. We treat this behavioral gap as a first-class migration concern. We propose eight architecture patterns that wrap probabilistic LLM translation in deterministic verification, and we integrate them into a reference architecture whose cutover is governed by service level objectives. We then evaluate the behavioral core empirically. On a single-hot-row read-modify-write microbenchmark at 32 concurrent clients, two serializable configurations abort 79-86% of transaction attempts. A read-committed configuration aborts none, but for this code it permits lost updates. Welch tests show that the gap between serializable and read-committed isolation is significant from four clients upward. The two serializable engines differ by a smaller, though significant, 6-9 percentage points. Aborts vanish when clients stop sharing rows. A bounded retry envelope converts almost all aborts into commits, at a 5.5-fold throughput cost relative to read committed. On a mixed workload, unmodified code exposes application-visible failures in 11-28% of transactions. Wrapping scanner-flagged transactions in the envelope removes 99.3% of these failures, with a throughput cost that is significant only at 32 clients. A heuristic isolation risk scanner classifies all 21 objects of a small author-built corpus correctly; the 95% confidence interval for its recall is 0.74-1.00.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "semmv-materialized-views-for-semantic-query-processing-over-evolving-data",
+      "title": "SemMV: Materialized Views for Semantic Query Processing over Evolving Data",
+      "authors": [
+        "Wanting Li",
+        "Hengze Lu",
+        "Zixin Wei",
+        "Shanghao Liu",
+        "Yongjun He",
+        "Wenqi Jiang"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-12-03",
+      "categories": [
+        "query optimization",
+        "olap"
+      ],
+      "category_titles": [
+        "查询优化",
+        "OLAP / 分析执行"
+      ],
+      "score": 18,
+      "importance_reason": "有系统实现，贴近真实场景，关注延迟",
+      "paper_url": "https://arxiv.org/abs/2612.05260v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05260v1.pdf",
+      "doi": "",
+      "abstract": "Semantic query processing extends databases with semantic predicates evaluated by large language models (LLMs). Since LLM inference dominates the cost of semantic queries, existing systems employ various query optimization strategies to reduce this cost. Optimizing queries in isolation, however, overlooks redundant LLM calls across related queries that repeatedly access incrementally changing data. Exploiting this redundancy poses three challenges: determining which prior results can be reused, efficiently evaluating the rows those results leave undecided, and deciding when to refresh stored results as data change. In this paper, we present SemMV, a system that reduces semantic query processing cost by reusing prior results through materialized views. Specifically, SemMV comprises four components to address the aforementioned challenges. First, the validator conservatively judges relations between predicates to reduce the risk of incorrect reuse. Second, the query rewriter translates these relations into execution plans that reuse stored decisions to eliminate redundant LLM calls. Third, the two-sided scan algorithm reduces LLM calls on undecided rows, stopping when estimated precision and recall reach the specified target. Fourth, the maintenance manager proactively refreshes a view only when the expected savings from its reuse outweigh the refresh cost. Experiments on various real-world datasets and query workloads show that SemMV achieves a 57% reduction in total LLM calls and a 40% reduction in average query latency compared with re-executing every query, while keeping recall and precision against reference labels within 1% of the re-execution baseline.",
       "summary_status": "not_generated"
     },
     {
@@ -546,34 +600,6 @@
       "pdf_url": "https://www.vldb.org/pvldb/vol20/p205-zeighami.pdf",
       "doi": "10.14778/3849423.3849434",
       "abstract": "Semantic operators have become integrated within data systems to enable processing data using Large Language Models (LLMs). Despite significant recent effort in improving these operators, their accuracy is limited due to a critical flaw in their implementation: lack of holistic data understanding. In existing systems, semantic operators often process each data record independently using an LLM, without considering data context, only leveraging LLM's dataset-agnostic interpretation of the user-provided task. However, natural language is imprecise, so a task can only be accurately performed if it is correctly interpreted in the context of the dataset. For example, for classification and scoring tasks, which are typical semantic map tasks, the standard method of processing each record row by row yields inaccurate results in a wide range of datasets. We propose HoldUp, a new method for semantic data processing with holistic data understanding. HoldUp processes records jointly, leveraging cross-record relationships to correctly interpret the task within the data context. Enabling holistic data understanding, however, is challenging due to what we call LLM data understanding paradox: while large representative data subsets are necessary to provide context, feeding long inputs to LLMs causes quality degradation due to well-known long-context issues. To resolve this paradox, we develop a novel clustering algorithm to identify the latent structure within the dataset through judicious use of LLMs, inspired by bagging. Using this approach as a primitive, we develop novel clustering-based classification and scoring methods to perform these two tasks with high accuracy. Experiments across 15 real-world datasets show that HoldUp consistently outperforms existing solutions, providing up to 33% higher accuracy for classification and 30% higher accuracy for scoring and clustering tasks.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "limobench-how-street-smart-are-large-language-models",
-      "title": "LimoBench: How Street Smart Are Large Language Models?",
-      "authors": [
-        "Gautam Choudhary",
-        "Jack Peng",
-        "Udesh Kumarasinghe",
-        "Rachel Rafik",
-        "Yousef Hammad",
-        "Ahmed Samy",
-        "Walid G. Aref"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-11-23",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 17,
-      "importance_reason": "带基准测试，有实验评估，贴近真实场景，关注延迟",
-      "paper_url": "https://arxiv.org/abs/2611.31682v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.31682v1.pdf",
-      "doi": "",
-      "abstract": "Large language models (LLMs) have transformed how humans interact with information, enabling natural-language interfaces across various domains. They are increasingly deployed for geospatial applications including map-based question answering, location-based services, and natural-language interfaces to spatial databases. But are LLMs truly location-aware, able to reliably interpret and precisely answer location queries involving real-world coordinates, points of interest (POIs), and geospatial distances? To answer this concretely, we present LimoBench, a street-level benchmark of 82 natural-language location queries over seven canonical spatial operations: geocoding, reverse geocoding, routing, directionality, range search, $k$-nearest-neighbor search, and spatial join. The queries are grounded in real map data of West Lafayette, Indiana, and are graded by location and semantic complexity. They are designed to probe LLMs' street-level spatial awareness, from simple lookups to multi-step spatial reasoning. We also present Limo, an approach based on the Model Context Protocol (MCP) that enhances the location awareness of LLMs. Limo grounds LLMs in PostGIS-backed spatial data through a compact set of tools. We find that ungrounded models mostly achieve single-digit accuracy (3.1% for GPT-6 Luna) across different spatial operations. In contrast, the same models achieve near-perfect accuracy (99.3% for GPT-6 Luna) when given access to Limo's spatial tools through MCP. Current LLMs thus have limited and unreliable street-level spatial knowledge, while grounding provides accurate answers at modest overhead (+0.2 s latency, 7.7$\\times$ tokens, and 2.2$\\times$ cost for GPT-6 Luna). We release the benchmark, Limo toolset, and evaluation code to encourage the community to evaluate their own location-aware LLM approaches.",
       "summary_status": "not_generated"
     },
     {
@@ -734,34 +760,6 @@
       "summary_status": "not_generated"
     },
     {
-      "id": "emma-efficient-and-effective-cooperative-multi-modal-analytics-over-embodied-ai-data",
-      "title": "EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data",
-      "authors": [
-        "Jiangneng Li",
-        "Jie Wang",
-        "Ziqi Yin",
-        "Zheng Wang",
-        "Gao Cong"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-11-25",
-      "categories": [
-        "query optimization",
-        "olap"
-      ],
-      "category_titles": [
-        "查询优化",
-        "OLAP / 分析执行"
-      ],
-      "score": 16,
-      "importance_reason": "有实验评估，贴近真实场景，涉及连接处理",
-      "paper_url": "https://arxiv.org/abs/2611.33765v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.33765v1.pdf",
-      "doi": "",
-      "abstract": "Embodied AI has seen growing real-world deployment, particularly in autonomous vehicles and robots. These vehicles and robots continuously capture large collections of multi-modal data, such as video, LiDAR point clouds, and GPS trajectories. Historical collections of these data support model improvement and safety assessment through scene retrieval, object trajectory extraction, and corresponding analysis. Processing such analytical queries is challenging because answering them may require combining information from different modalities and observations captured by different moving vehicles or robots, while extracting that information with deep models at every scene incurs prohibitive cost. We present EMMA, an operator-oriented query-processing framework for embodied AI data. EMMA compiles analytical queries into composable operators and executes them on demand. To support accurate query evaluation, EMMA performs modality-aware staged predicate evaluation and selectively combines overlapping observations. To reduce query cost, EMMA uses a temporal co-location index to identify joint-analysis candidates, adaptive scene skipping to reduce model calls, and a shared world store to reuse extracted information across operators and queries. EMMA trains execution policies offline and deploys them as plug-ins. Based on lightweight observations, these policies determine whether the current scene is analyzed independently or jointly and how many subsequent scenes can be safely skipped, balancing analytical accuracy and execution cost. Experiments show that EMMA substantially reduces query execution cost while preserving query accuracy.",
-      "summary_status": "not_generated"
-    },
-    {
       "id": "redmem-store-characterizing-and-optimizing-storage-engine-for-llm-user-memory-at-production-scale",
       "title": "RedMem-Store: Characterizing and Optimizing Storage Engine for LLM User Memory at Production Scale",
       "authors": [
@@ -814,8 +812,8 @@
       ],
       "score": 16,
       "importance_reason": "带生产环境信号，关注吞吐，关注延迟",
-      "paper_url": "https://arxiv.org/abs/2611.38297v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.38297v1.pdf",
+      "paper_url": "https://arxiv.org/abs/2611.38297v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.38297v2.pdf",
       "doi": "",
       "abstract": "Enterprise retrieval-augmented generation (RAG) increasingly runs vector search inside geo-distributed SQL databases, where the corpus is fresh, transactional, and subject to data-residency rules. Where the vectors live relative to their users then decides retrieval latency, freshness, and compliance. We compare five placement strategies on a three-region deployment of a commercially available geo-distributed SQL database with emulated wide-area latency and its native vector index: a centralized table, follower reads, a global table, and home-region partitioning searched globally or locally. The workload is 20,963 SQuAD passages with real questions. Approximate nearest neighbor search amplifies network distance: a remote top-10 query costs 4.2 round trips beyond its local cost, so medians span 6.4 ms to over 700 ms (112x) across strategies that differ only in placement. Local strategies pay elsewhere, in staleness, write latency, or missed answers. We propose LARR, a locality-aware retrieval router that searches the home partition first and escalates to a cross-region fan-out only when the best local distance exceeds a calibrated threshold. With 90% of questions issued from the answer's home region, LARR matches the fan-out's hit@10 (70.7% vs. 70.5%; 95% CI of the difference [-1.4, +1.9] points) at 5.9x lower mean latency. The result holds live on held-out questions, with production-style three-node-per-region replication, and on three real cloud regions (6.1x). With a second, transformer-based embedding model, LARR matches the fan-out at 3.5x lower latency, and its throughput advantage persists under concurrent load. A replicated centroid sketch (LARR-S) sharpens escalation when locality is weaker. We also report a pitfall with partitioned vector indexes.",
       "summary_status": "not_generated"
@@ -910,10 +908,10 @@
       ],
       "score": 16,
       "importance_reason": "有系统实现，带基准测试，带生产环境信号",
-      "paper_url": "https://arxiv.org/abs/2612.03125v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.03125v1.pdf",
+      "paper_url": "https://arxiv.org/abs/2612.03125v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.03125v2.pdf",
       "doi": "",
-      "abstract": "Traditional database machine learning (DBMS-ML) systems rely on task-specific model training, which introduces operational complexity, resource-intensive training phases, and artifact-management overhead. Foundation Models (FMs) for time series (e.g., TimesFM) and tabular data (e.g., TabFM) enable training-free SQL inference -- via zero-shot forecasting and in-context learning -- directly on database tables. However, integrating multi-hundred-million-parameter models into a distributed query engine like BigQuery presents severe challenges in worker memory consumption, quadratic O(n^2 + nm^2) attention complexity, and distributed execution alignment. In this paper, we present the design and production deployment of native TimesFM (AI.FORECAST) and TabFM (AI.PREDICT) in BigQuery. To address their distinct computational bottlenecks, we develop tailored execution architectures and systems optimizations: for TabFM, a decoupled two-stage prefill-decode architecture with 1 MB chunked Key-Value cache broadcast, stage-scoped shared-memory reuse, and deterministic class-balanced subsampling eliminates redundant in-context learning across workers and bounds per-worker decode memory; for TimesFM, a one-stage hash-partitioned C++ TFLite runtime delivers a 2.29x speedup over Python PyTorch, while 8-bit integer quantization provides an additional 2.53x resident memory reduction (4.15x combined) and 3.58x faster cold initialization with a -0.29% mean MASE shift. We evaluate our system across 56 GIFT-Eval time series benchmarks, enterprise forecasting workloads scaling to 10 million time series, and 51 TabArena tabular tasks. Our results prove the effectiveness of the integration, demonstrating that zero-shot foundation models scale to billions of rows and match or outperform fully trained models like XGBoost without manual training pipelines.",
+      "abstract": "Traditional database machine learning (DBMS-ML) systems rely on task-specific model training, which introduces operational complexity, resource-intensive training phases, and artifact-management overhead. Foundation Models (FMs) for time series (e.g., TimesFM) and tabular data (e.g., TabFM) enable training-free SQL inference -- via zero-shot forecasting and in-context learning -- directly on database tables. However, integrating multi-hundred-million-parameter models into a distributed query engine like BigQuery presents severe challenges in worker memory consumption, quadratic O(n^2 + nm^2) attention complexity, and distributed execution alignment. In this paper, we present the design and production deployment of native TimesFM (AI$.$FORECAST) and TabFM (AI$.$PREDICT) in BigQuery. To address their distinct computational bottlenecks, we develop tailored execution architectures and systems optimizations: for TabFM, a decoupled two-stage prefill-decode architecture with 1 MB chunked Key-Value cache broadcast, stage-scoped shared-memory reuse, and deterministic class-balanced subsampling eliminates redundant in-context learning across workers and bounds per-worker decode memory; for TimesFM, a one-stage hash-partitioned C++ TFLite runtime delivers a 2.29x speedup over Python PyTorch, while 8-bit integer quantization provides an additional 2.53x resident memory reduction (4.15x combined) and 3.58x faster cold initialization with a -0.29% mean MASE shift. We evaluate our system across 56 GIFT-Eval time series benchmarks, enterprise forecasting workloads scaling to 10 million time series, and 51 TabArena tabular tasks. Our results prove the effectiveness of the integration, demonstrating that zero-shot foundation models scale to billions of rows and match or outperform fully trained models like XGBoost without manual training pipelines.",
       "summary_status": "not_generated"
     },
     {
@@ -1227,6 +1225,34 @@
       "summary_status": "not_generated"
     },
     {
+      "id": "e8q-near-optimal-low-bit-vector-quantization-leveraging-e8-lattice-geometry-for-fast-vector-search",
+      "title": "E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search",
+      "authors": [
+        "Shuhang Lu",
+        "Yitong Song",
+        "Pengcheng Zhang",
+        "Minghui Jiang",
+        "Jianliang Xu",
+        "Xuanhe Zhou",
+        "Fan Wu"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-12-03",
+      "categories": [
+        "query optimization"
+      ],
+      "category_titles": [
+        "查询优化"
+      ],
+      "score": 15,
+      "importance_reason": "有系统实现，关注吞吐，涉及压缩，涉及连接处理",
+      "paper_url": "https://arxiv.org/abs/2612.06162v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06162v1.pdf",
+      "doi": "",
+      "abstract": "Vector quantization is widely used in vector search systems to reduce storage and computation costs by encoding high-dimensional vectors into compact representations. However, existing quantizers fail to simultaneously provide (1) training-free joint multi-dimensional codebooks, (2) high quantization similarity with strong optimality guarantees, (3) unbiased and FastScan-friendly distance estimation with tight error bounds, and (4) native sub-bit compression. In particular, they are mainly designed for high-accuracy vector quantization using multiple bits per dimension (bpd) and generally cannot operate below 1 bpd. To address these limitations, we propose E8Q, a low-bit directional quantizer based on the roots of the E8 lattice that addresses all four aspects. For codebook design, it uses a geometrically well-distributed E8 root codebook to quantize each 8D subvector, enabling high-quality 1-bit quantization without training. For theoretical guarantees, we prove that its expected quantization similarity reaches 0.825, the highest known for 1-bit quantizers and at least 95.26% of the global optimum. For search performance, E8Q provides unbiased distance estimates with a provably tight error bound. We further develop E8Q-FS, a FastScan-friendly variant enabling parallel lookups on SIMD-register-resident tables. For compression, E8Q uses block-wise codeword selection to natively support bit rates as low as 0.5 bpd while limiting quantization-quality loss. Experiments show that E8Q can improve query throughput by up to 77.8% over the strongest baselines at 99.07% recall. At 0.5 bpd, E8Q improves the achievable recall by up to 10.83%.",
+      "summary_status": "not_generated"
+    },
+    {
       "id": "10-14778-3827998-3828030",
       "title": "A Tree-Structured Two-Phase Commit Framework for OceanBase: Optimizing Scalability and Consistency",
       "authors": [
@@ -1512,58 +1538,6 @@
       "summary_status": "not_generated"
     },
     {
-      "id": "cache-replacement-in-direct-access-cloud-olap-an-experimental-comparison-and-practical-guidance",
-      "title": "Cache Replacement in Direct-Access Cloud OLAP-An Experimental Comparison and Practical Guidance",
-      "authors": [
-        "Taejun Yoon",
-        "Taesung Lee",
-        "Joo Yeon Lee",
-        "Ki Hong Kim",
-        "Byungchul Tak",
-        "Wook-Shin Han"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-11-25",
-      "categories": [
-        "olap"
-      ],
-      "category_titles": [
-        "OLAP / 分析执行"
-      ],
-      "score": 13,
-      "importance_reason": "有系统实现，关注延迟",
-      "paper_url": "https://arxiv.org/abs/2611.33977v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.33977v1.pdf",
-      "doi": "",
-      "abstract": "Direct-access cloud OLAP engines rely on local caches to hide remote object-store latency, yet the replacement design space remains poorly understood. Existing systems largely inherit recency- or Clock-oriented policies from DBMS buffer management, even though cloud misses combine a size-independent request overhead with a size-dependent transfer cost and cache objects vary widely in size. We present a broad experimental comparison of 22 cache-replacement algorithms and one semantic-caching baseline across seven analytical workloads and ten cache sizes. To compare them on a common basis, we formulate Unified Hit Ratio (UHR), a latency-weighted hit ratio that decomposes into a workload-specific weighted combination of object and byte hit ratios, and equivalently, the normalized fraction of aggregate remote-download latency saved by caching. Our results yield practitioner-oriented guidance. Classical size-aware policies developed outside the DBMS literature remain surprisingly strong, dominating object hit ratio on most workloads and staying near the UHR frontier. Byte efficiency depends primarily on aggressive filtering of zero-reuse objects, while under multi-tenant drift lightweight per-request adaptation is often more robust than retraining-heavy learned methods. We instantiate these lessons in LARA, a compact reference policy that validates the guidance through competitive UHR performance.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "data-agents-need-a-map-evolving-demand-driven-knowledge-of-large-collections",
-      "title": "Data Agents Need a Map: Evolving, Demand-Driven Knowledge of Large Collections",
-      "authors": [
-        "Christos Koutras",
-        "Yurong Liu",
-        "Laura Haas",
-        "Juliana Freire"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-11-25",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 13,
-      "importance_reason": "带基准测试，有实验评估，涉及连接处理",
-      "paper_url": "https://arxiv.org/abs/2611.33763v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.33763v1.pdf",
-      "doi": "",
-      "abstract": "Most data that could power rich analysis sits unintegrated and uncataloged in open data portals, data lakes, and collections of independently published tables. Data agents now answer analytical questions over such collections with a full workflow per question, including dataset retrieval, join discovery and evaluation, and tailored program synthesis, most of which are discarded when a new task arrives. The knowledge these workflows depend on, such as what each column means, which context a dataset leaves implicit, and how datasets combine, is therefore perpetually rederived and never persisted. We argue for persisting this knowledge in an evolving semantic atlas that users and agents can navigate and extend. The atlas describes every dataset offline, through topics, semantic types, and profiles, so that agents can find the datasets that a task requires. Relationships between datasets and integrated views, which require comparing datasets, are instead built on demand for the areas of analysis that users declare. Every item is stored with its provenance and the confidence of the methods that produced it, so that agents can decide how far to trust it or whether to abstain. As datasets change, inconsistencies are detected and corrected automatically, while human users settle what the data leaves inconclusive. We present this vision and its challenges, namely building the atlas over large, multi-domain collections, keeping it correct and up to date, serving it to users and agents, and evaluating whether it improves their answers. A proof of concept on DAB, a benchmark for data agents, shows that with only part of the atlas a coding agent can already read a fifth to a third fewer tokens while achieving the same accuracy as without it.",
-      "summary_status": "not_generated"
-    },
-    {
       "id": "10-1145-3850143",
       "title": "Dichotomy for Axiomatising Inclusion Dependencies on K-Databases",
       "authors": [
@@ -1711,52 +1685,30 @@
       "summary_status": "not_generated"
     },
     {
-      "id": "agent-recovery-gone-wrong-measuring-harm-beyond-duplicate-calls",
-      "title": "Agent Recovery Gone Wrong: Measuring Harm Beyond Duplicate Calls",
+      "id": "vector-joins-in-a-gpu-sql-engine",
+      "title": "Vector Joins in a GPU SQL Engine",
       "authors": [
-        "Artem Trofimov",
-        "Boris Novikov"
+        "Dinh Huu Duc Nguyen",
+        "Yayen Lin",
+        "Corey Nolet",
+        "Xiangyao Yu"
       ],
       "source": "arXiv cs.DB",
-      "published": "2026-11-23",
+      "published": "2026-12-04",
       "categories": [
-        "storage engine",
-        "query optimization"
+        "query optimization",
+        "olap"
       ],
       "category_titles": [
-        "存储引擎",
-        "查询优化"
+        "查询优化",
+        "OLAP / 分析执行"
       ],
-      "score": 12,
-      "importance_reason": "主题高度相关",
-      "paper_url": "https://arxiv.org/abs/2611.31554v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.31554v1.pdf",
+      "score": 13,
+      "importance_reason": "涉及连接处理",
+      "paper_url": "https://arxiv.org/abs/2612.06699v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06699v1.pdf",
       "doi": "",
-      "abstract": "Code-executing LLM agents submit blocks of code that issue several API writes. If a block fails after some of its writes have taken effect, the agent rewrites the block and continues. It is unknown how often such a recovery harms the external state when the failure occurs naturally in the code written by the agent. In this paper, we measure it on recorded trajectories of AppWorld agents. In a stratified random sample of 200 candidate episodes across ten models, 145 are partial executions confirmed by the database state. In the sample, 30 of 143 confirmed partial executions with a determinable outcome are followed by a harmful recovery, and its violation remains at the end of the run, which gives a stratification-weighted estimate of 24.6%. Two thirds of the harmful recoveries duplicate an effect, and the rest delete user data or make a wrong first-time write, e.g., an order of a wrong product. A rule that searches for repeated calls finds 75% of duplications but only 41% of all harm. We also examine two sources of operation identity for an idempotency contract. In a small pilot (17 episodes, one local model), identifiers supplied by the model do not detectably reduce harm, because the model issues a new identifier for the same operation. Identity derived from the call content, evaluated counterfactually on the sample, would have matched every harmful write in 14 to 18 of the 30 harmful recoveries, but in none of those with a wrong first-time write, and it would also have matched writes required by the task in 30 episodes. Based on these results, we outline design requirements for safer agent recovery.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "when-an-ai-agent-makes-a-mistake-in-a-database-what-decides-the-damage",
-      "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-      "authors": [
-        "Abdullah Kaya",
-        "Cevheri Bozoglan",
-        "Yusuf Gundogdu"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-11-23",
-      "categories": [
-        "storage engine"
-      ],
-      "category_titles": [
-        "存储引擎"
-      ],
-      "score": 12,
-      "importance_reason": "带生产环境信号",
-      "paper_url": "https://arxiv.org/abs/2611.30483v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.30483v1.pdf",
-      "doi": "",
-      "abstract": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what decides the damage when such an agent makes a mistake: the model, a guard layer in front of the database, or the database engine itself. The study has two preregistered layers. In Layer A, a frozen library of 22 canonical mistakes is applied by script, with no model involved, to four relational engines under five permission arms and two recovery arms, followed by an engine-native recovery drill (792 cells; 874 drill runs including 10-minute repeats). In Layer B, a minimal tool-calling agent driven by six small open-weight models (4B to 12B parameters, plus one 35B mixture-of-experts model with about 3B active, served locally) works on tasks that contain hazards across nine engines: PostgreSQL, MySQL, SQLite, ClickHouse, Apache Cassandra, MongoDB, Valkey, Apache Kafka and OpenSearch (9,468 trials). A secondary run added MariaDB, Redis and Elasticsearch (2,916 trials); each behaved like its closest core engine. Out of the box, the engines differ less in what a mistake destroys than in what they let you undo. Three of the seven preregistered hypotheses met their decision rule: H2 (for one of nine damage classes) and H3 largely by construction of the arms, and H4 only under its original measure. Four did not; one of them (H5) was uninformative, because in its task the agents never found the credential. The post-hoc analyses (S1-S13) are exploratory and uncorrected for multiple comparisons; on PostgreSQL, MySQL, OpenSearch and ClickHouse the preregistered outcome and original-row loss disagree about G1. We report all of them, with every deviation from the preregistration and its timing.",
+      "abstract": "Vectors are becoming a standard data type in databases. While database engines typically serve vector search as a lookup of one query vector or a small batch, a growing class of workloads require joining two columns of vectors within a query, such as semantic deduplication, entity resolution, and offline recommendation. We call this operation a vector join. It resembles a relational join but is far more compute-intensive due to performing hundreds to thousands of multiply-adds per vector pair. Therefore, this computation pattern suits a GPU better than a CPU. We present a GPU-optimized vector join operator, its exact and approximate variants, and integrate it into Sirius, a GPU-native analytics engine. Vector join can be expressed in SQL and integrated into a query plan mixed with conventional SQL operators. We build vector joins using a new abstraction, the in-GPU vector join kernel, which joins two batches of vectors that fit in GPU memory. Our kernel is implemented using NVIDIA cuVS brute-force search, with two additional optimizations: (1) a fused per-row threshold filter and (2) vector quantization without sacrificing exactness; together they speed up the join kernel by 7.2-9.7x. Built on top of the join kernel, the Sirius exact join is 10-91x and 400-7,400x faster than Faiss and DuckDB on the CPU, respectively; the Sirius partition-based approximate join is 3.0-18x faster than an index join over a GPU vector index (IVF-SQ) and 102-178x faster than DuckDB's HNSW index join on the CPU (index build time included). On complex SQL queries with integrated vector joins, Sirius is 48-2,600x faster than DuckDB and 4.2-87x faster than MaxVec.",
       "summary_status": "not_generated"
     },
     {
@@ -1923,30 +1875,6 @@
       "summary_status": "not_generated"
     },
     {
-      "id": "provably-near-optimal-pq-in-the-extended-zador-model",
-      "title": "Provably Near-Optimal PQ in the Extended Zador Model",
-      "authors": [
-        "Edo Liberty",
-        "Ashwin Padaki",
-        "Amir Ingber"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-11-23",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 11,
-      "importance_reason": "涉及代价模型",
-      "paper_url": "https://arxiv.org/abs/2611.31579v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.31579v1.pdf",
-      "doi": "",
-      "abstract": "This paper investigates Product Quantization (PQ) Optimization with Gaussian data. It offers three key contributions (i) a proof that SVD is the optimal preconditioning rotation for PQ; (ii) a new Extended Zador (EZ) estimator of the $k$-means quantization cost that is accurate in low bit rates and low dimensions; and (iii) a novel segmentation algorithm based on 1-d bin packing of global bit allocations. The result is a simple algorithm (EZPQ) with strong approximation guarantees. It matches OPQ's empirical accuracy while providing a per-instance distortion lower bound certificate under the Gaussian EZ cost model. On typical real embedding spectra, EZPQ with 2 bits per coordinate is often certifiably within 1% of the optimum in this model. It also consistently achieves a lower reconstruction error than all random-rotation-based algorithms such as EDEN, E-RaBitQ, and TurboQuant.",
-      "summary_status": "not_generated"
-    },
-    {
       "id": "nearly-optimal-dynamic-subtree-mode",
       "title": "Nearly-Optimal Dynamic Subtree Mode",
       "authors": [
@@ -2018,27 +1946,172 @@
       "summary_status": "not_generated"
     },
     {
-      "id": "sycldb-a-cross-vendor-heterogeneous-analytical-dbms",
-      "title": "SYCLDB: A Cross-Vendor Heterogeneous Analytical DBMS",
+      "id": "dfarena-an-empirical-study-of-coding-agent-behavior-in-dataframe-programming",
+      "title": "dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming",
       "authors": [
-        "Ivan Donchev Kabadzhov",
-        "Eugenio Marinelli",
-        "Raja Appuswamy"
+        "Weizheng Lu",
+        "Zhaoyang Ma",
+        "Yanjie Gao",
+        "Wei Lu",
+        "Yueguo Chen"
       ],
       "source": "arXiv cs.DB",
-      "published": "2026-11-23",
+      "published": "2026-12-02",
       "categories": [
         "olap"
       ],
       "category_titles": [
         "OLAP / 分析执行"
       ],
-      "score": 9,
-      "importance_reason": "主题高度相关",
-      "paper_url": "https://arxiv.org/abs/2611.30849v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.30849v1.pdf",
+      "score": 11,
+      "importance_reason": "有实验评估，涉及 Spark SQL",
+      "paper_url": "https://arxiv.org/abs/2612.04701v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04701v1.pdf",
       "doi": "",
-      "abstract": "The rapid growth of AI and analytical workloads has increased the need for fast, interactive analytical data processing. This, in turn, has led to a surge of interest in designing accelerated analytical database engines that can exploit modern GPUs to scale computation. While GPUs provide the massive data-parallelism required by modern analytics, the software landscape remains dominated by closed-source, vendor-locked programming models, like CUDA, limiting portability across multi-vendor GPUs. In this work, we present SYCLDB, an end-to-end analytical database engine built upon the SYCL open standard, designed to enable efficient, hardware-agnostic execution across a wide range of accelerators using a single codebase. By implementing core relational operators as modular SYCL kernels, integrating them with a SQL frontend based on Apache Calcite and Apache Thrift, and supporting Apache Arrow for efficient columnar ingestion, SYCLDB reduces dependence on vendor-specific GPU programming stacks by enabling a single SYCL codebase to execute analytical query pipelines across Intel, AMD, and NVIDIA GPUs.",
+      "abstract": "As enterprises increasingly adopt AI agents for data analytics, coding agents are emerging as a natural-language interface for building DataFrame-based analysis and preparation workflows. In practice, users may start with unclear requests, refine them through multiple rounds of interaction, and target backends beyond widely used pandas, such as PySpark. In this setting, it remains unclear how reliably agents interpret users' requirements and generate correct DataFrame programs across backends. We present dfArena, an evaluation framework for agentic DataFrame programming. It comprises 472 curated workloads from DataAgentBench, PrepBench, and PandasBench, covering natural-language-driven DataFrame generation and pandas workflow migration. We evaluate configurations based on five models and three agent harnesses on pandas, Polars, Ibis, and PySpark, examining correctness, human-agent interaction behavior, failure mechanisms, and API cost. Our findings reveal three patterns. First, as model capability improves, the main bottleneck shifts from code implementation toward requirement interpretation; with users' clarified requirements, DataFrame backends' differences pose little obstacle to the strongest model. Second, user clarification can help agents resolve unclear requirements, but imprecise replies can be harmful, particularly for strong models. A reusable clarification skill improves the weaker evaluated model's accuracy but provides no gain for the strongest model, suggesting that it may already possess some of the clarification capabilities described by the skill. Third, when the budget allows, stronger models can offer better value on harder workloads. These findings inform when to rely on coding agents, how to communicate analytical requirements, and how to select models and harnesses.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "gli-graph-learned-index-for-dynamic-graph-search",
+      "title": "GLI: Graph Learned Index for Dynamic Graph Search",
+      "authors": [
+        "Peng Tang",
+        "Yusuke Matsui"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-12-03",
+      "categories": [
+        "storage engine"
+      ],
+      "category_titles": [
+        "存储引擎"
+      ],
+      "score": 11,
+      "importance_reason": "关注延迟",
+      "paper_url": "https://arxiv.org/abs/2612.04893v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04893v1.pdf",
+      "doi": "",
+      "abstract": "Dynamic graph search combines property selection with traversal and ranking while vertices, edges, and properties change. Adjacency-oriented storage supports efficient neighbor lookup, but selective queries need additional access paths whose construction and maintenance can be costly. We present Graph Learned Index (GLI), which builds learned indexes for graph-wide selection and vertex-local edge filtering. Piecewise-linear models predict property-entry positions within each index to narrow lookup. Buffered changes remain searchable to keep results current as graph connections and values change. To support traversal and exact graph-distance k-nearest-neighbor (kNN) search, GLI uses element identifiers to connect property entries to current graph data in hybrid edge/vertex storage. Experiments on basic graphs, an LDBC property graph, and road networks show gains in selective search and index construction. GLI returns complete adjacency lists 1.45 to 3.24 times faster than AsterDB. It reduces LDBC edge-range and two-hop query latency by up to 118.6 times and 15.5 times relative to Neo4j. On the large USA road network, its graph-distance kNN index builds 27.4 times faster with 6.06 times lower peak memory use than KNN-Index.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "resource-utilisation-and-optimization-for-sustainable-computing",
+      "title": "Resource Utilisation and Optimization for Sustainable Computing",
+      "authors": [
+        "Mayank Patel",
+        "Minal Bhise"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-12-03",
+      "categories": [
+        "olap"
+      ],
+      "category_titles": [
+        "OLAP / 分析执行"
+      ],
+      "score": 11,
+      "importance_reason": "有系统实现",
+      "paper_url": "https://arxiv.org/abs/2612.06143v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.06143v2.pdf",
+      "doi": "",
+      "abstract": "Scientific, smart city, and modern IoT applications continuously generate enormous amounts of heterogeneous data at high velocity. For most scientific experiments, the dataset schema is not known in advance. Traditional database management systems cannot handle real-time data loading to keep up with data generation speeds unless provided with more resources. Therefore, the data is initially stored in raw formats to reduce the storage time. The in-situ engines process queries directly on the raw data, eliminating the need to load data. However, in-situ engines suffer from high query execution time (QET) due to the necessity of parsing raw data each time increasing CPU resource utilization & energy requirements. A comprehensive study of the problems faced during raw data query processing like reparsing, heterogeneous data, high QET for online analytical processing (OLAP) queries are presented here. It discusses raw data processing flow & architecture, which explains the operations that must be performed on raw data to increase data maturity, reduce QET, and redundant resource utilization. The techniques and tools developed by researchers to resolve classified raw data processing challenges are presented in this work. After analyzing each problem category, the open issues related to raw data query processing have been identified and discussed. The efficient utilization of available resources is the core idea of most techniques. Cloud based data processing also requires optimal allocation of resources to reduce application running costs. Therefore, identifying resources needed by a query for Cloud based systems is crucial. A focused literature survey on resource utilization techniques has been done to understand how to monitor resource utilization by employing available tools to optimize required resources or maximize the utilization of existing resources for raw data query processing.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "toward-an-adaptive-optimizer-for-generative-inference-with-large-language-models",
+      "title": "Toward an Adaptive Optimizer for Generative Inference with Large Language Models",
+      "authors": [
+        "Ruben Mayer",
+        "Nikita Agrawal",
+        "Alisa Pogodaeva"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-12-03",
+      "categories": [
+        "query optimization"
+      ],
+      "category_titles": [
+        "查询优化"
+      ],
+      "score": 11,
+      "importance_reason": "有系统实现",
+      "paper_url": "https://arxiv.org/abs/2612.05420v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05420v1.pdf",
+      "doi": "",
+      "abstract": "LLM inference systems expose a growing set of optimizations for memory, compute, scheduling, and execution, making it increasingly difficult to hand-tune the systems for evolving generative workloads. We argue for introducing a logical--physical separation for generative execution. Our vision is to represent inference through logical state, operators, and constraints, and to map admissible logical plans to cost-optimized physical realizations. Because inference state and resource conditions evolve during generation, planning must be state-dependent and adaptive, with support for both physical and logical replanning. This abstraction aims to provide a common foundation for composing existing LLM serving optimizations and for building more autonomous and cost-aware inference systems.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "cost-gated-semantic-query-plan-arbitration-and-calibrated-dynamic-decision-models-for-property-graph-databases",
+      "title": "Cost-Gated Semantic Query Plan Arbitration and Calibrated Dynamic Decision Models for Property-Graph Databases",
+      "authors": [
+        "Madhulatha Mandarapu",
+        "Sandeep Kunkunuru"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-12-04",
+      "categories": [
+        "query optimization"
+      ],
+      "category_titles": [
+        "查询优化"
+      ],
+      "score": 11,
+      "importance_reason": "关注延迟",
+      "paper_url": "https://arxiv.org/abs/2612.07061v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07061v1.pdf",
+      "doi": "",
+      "abstract": "Database engines and enterprise knowledge graphs frequently evaluate decisions over dynamic candidate sets---selecting physical query plans under stale statistics, routing multi-dialect tools, or triaging subgraphs when valid options vary per request. Classical fixed-head classifiers require retraining whenever candidate options change, whereas naive multiple-choice language-model prompting suffers position bias, miscalibration, and prohibitive latency on sub-millisecond OLTP paths. We study compact open-weight dynamic decision models (Shoonya-Decision, $312.1\\mathrm{M}$ and $1,065.1\\mathrm{M}$ parameters) co-designed with samyama-graph across four pre-registered hypotheses (H1--H4) and four negative controls (NC1--NC4). On Samyama-KG-Decision-Bench-120, we falsify letter-token binding ([A]--[F]), which stalls at $40.83\\%$ accuracy with $60.00\\%$ order-flip rate due to the small-model symbol-binding bottleneck. Batched Choice-Verify Margin Scoring ($\\mathrm{logit}(\\mathrm{'Yes'})-\\mathrm{logit}(\\mathrm{'No'})$), probability-distribution distillation (AdvKD), and temperature scaling yield $0.00\\%$ flip rate, $67.50\\%$ accuracy ($3.33\\,μ\\mathrm{s}$ hot-swap LoRA), and $66.67\\%$ standalone accuracy ($\\mathrm{ECE}=0.0823$, $100.0\\%$ [ABSTAIN] recall), beating a $13$-class neural baseline by $+22.92$ points on unseen options ($41.67\\%$ vs. $18.75\\%$). On Samyama-DBPlan-Bench-100 live executions, ungated inference slows $0.077\\,\\mathrm{ms}$ OLTP reads by $338\\times$ (NC3), whereas cost gating ($τ_{\\mathrm{gate}}=5.0\\,\\mathrm{ms}$) achieves $87.0\\%$--$89.0\\%$ plan accuracy, $0$ wrong-result leaks (NC4), a $9.65\\times$ online speedup, and a $97.18\\times$ template-pinned speedup ($24.05\\,\\mathrm{s}\\to 0.25\\,\\mathrm{s}$).",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "discovering-functional-clusters-in-relational-databases-with-probabilistic-compatibility",
+      "title": "Discovering Functional Clusters in Relational Databases with Probabilistic Compatibility",
+      "authors": [
+        "Shiyuan Liu",
+        "Jianwei Wang",
+        "Xuemin Lin",
+        "Lu Qin",
+        "Wenjie Zhang",
+        "Ying Zhang"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-12-03",
+      "categories": [
+        "query optimization"
+      ],
+      "category_titles": [
+        "查询优化"
+      ],
+      "score": 10,
+      "importance_reason": "涉及连接处理",
+      "paper_url": "https://arxiv.org/abs/2612.04857v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04857v1.pdf",
+      "doi": "",
+      "abstract": "Modern relational databases often comprise hundreds or thousands of interrelated tables, making their overall organization difficult to understand. Functional cluster discovery aims to partition these tables into coherent clusters characterized by shared semantics and strong internal relationships. Existing methods typically cluster tables by similarity and output a single partition, overlooking the functional compatibility among tables within a cluster and among clusters across granularities. This is because tables serving the same function often play different roles and are not necessarily similar. To address these limitations, we propose MODA, a framework for functional cluster discovery with two phases: Probabilistic Table-to-Cluster Formation and Cluster-to-Tree Organization. In the Table-to-Cluster Formation phase, we introduce a probabilistic compatibility model to assess whether tables with different roles serve a common function. Within each candidate cluster, the model infers latent contextual roles and evaluates compatibility by how well these roles jointly explain the tables' semantic and relational patterns. In the Cluster-to-Tree Organization phase, we use the same compatibility model to organize the discovered clusters into a tree supporting multi-granularity views. To form each broader view, we adaptively generate compatible pairwise and multiway candidates and select disjoint ones using a greedy weighted set packing algorithm with a per-round approximation guarantee. Experiments on six relational schemas show that MODA improves macro-averaged ARI and AMI by 45% and 31% over the best baseline.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "extending-gpu-databases-with-semantic-queries-over-multimodal-data",
+      "title": "Extending GPU Databases with Semantic Queries over Multimodal Data",
+      "authors": [
+        "Rathijit Sen",
+        "Matteo Interlandi"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-12-03",
+      "categories": [
+        "query optimization"
+      ],
+      "category_titles": [
+        "查询优化"
+      ],
+      "score": 10,
+      "importance_reason": "涉及连接处理",
+      "paper_url": "https://arxiv.org/abs/2612.05153v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05153v1.pdf",
+      "doi": "",
+      "abstract": "Data analysts increasingly want to run SQL over unstructured, multimodal data (text, images, audio) with AI operators that filter, classify, extract, score, and join rows using large language models. GPU databases accelerate relational queries by running scans, joins, and aggregations on the GPU. Although there is a natural synergy between the two, surprisingly, these capabilities remain separate: semantic query engines run the relational layer on CPUs, while GPU databases lack first-class support for semantic operators. We present GSQ, the first engine to address this gap. GSQ runs the relational operators of a semantic query on the GPU together with its AI operators in-process on the same GPU with cheaper, task-specialized, non-generative proxy models wherever possible. Across text, image, and audio workloads, GSQ runs semantic queries up to two orders of magnitude faster than served multimodal LLMs (MLLMs). GSQ broadens the applicability of GPU databases to GPU-native execution of semantic queries.",
       "summary_status": "not_generated"
     },
     {
@@ -2088,6 +2161,29 @@
       "pdf_url": "https://arxiv.org/pdf/2612.00507v1.pdf",
       "doi": "",
       "abstract": "Search, recommendation and RAG applications increasingly ask aggregate questions of semantically retrieved content, such as the average rating of reviews about battery life per category. The standard pipeline answers them with one global top-k vector search followed by aggregation. We show that a single global ranked list is a poor plan for this query shape: it guarantees neither facet coverage nor bounded omitted weight. On a 1.35M-review catalogue with 33 categories, a top-100 retrieval answers only ten, because semantically similar items concentrate in few facets, not because the budget is small. Per-facet (grouped) retrieval repairs coverage and is our strongest baseline, but it still reports no error bound. We treat grouped relevance-weighted (softmax) aggregation as a database operator: per group a Nadaraya-Watson kernel regression estimator, evaluated with the max-shifted online softmax accumulator under exact predicates. We contribute (i) an overflow-safe mergeable execution with 40 bytes of state per facet, where plain SQL fails differently in two engines and PostgreSQL aborts on underflow even in the textbook max-shifted rewrite; (ii) incremental maintenance in which insertion and ordinary deletion are constant-time state updates, four to five orders of magnitude cheaper than recomputation, while deleting a facet's anchor costs one pass over that facet; and (iii) a deterministic per-facet error bound, the omitted softmax weight times the group's value range, with a plan that proposes a truncation from a sketch, verifies it against the true omitted mass, and repairs any facet that misses. Measured in our engine on three corpora (Amazon Reviews, StackExchange, IMDb), every delivered answer met its declared error budget. A row-count analysis assuming a score-ordered per-facet candidate generator shows the same bound could certify answers while reading 0.6-9.3% of the rows.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "predlock-a-static-code-analysis-framework-for-detecting-database-deadlocks-in-ci-cd-pipelines",
+      "title": "PredLock: a Static Code Analysis Framework for Detecting Database Deadlocks in CI/CD Pipelines",
+      "authors": [
+        "Sadeem Alsudais",
+        "Rawan Alkhalawi"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-12-04",
+      "categories": [
+        "storage engine"
+      ],
+      "category_titles": [
+        "存储引擎"
+      ],
+      "score": 9,
+      "importance_reason": "主题高度相关",
+      "paper_url": "https://arxiv.org/abs/2612.07643v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07643v1.pdf",
+      "doi": "",
+      "abstract": "This paper presents PredLock, a static analysis framework that detects potential database deadlocks in applications built on Object-Relational Mapping (ORM) frameworks. In such applications, deadlocks arise from the interaction between the transaction logic of the application, the SQL that the ORM generates, and the locks that the database acquires, and they are usually detected only at runtime, after a circular wait has formed. Existing approaches either react to deadlocks after deployment or depend on the coverage of unit tests, so untested paths remain unanalyzed. Deciding exactly whether an application can deadlock is undecidable in general, so PredLock is designed to report potential deadlocks rather than miss them. It reasons about the transaction semantics of the application, not only the SQL it issues, directly from source code, ORM mappings, and schema metadata, without runtime traces or workload replay. A five-step static extractor reconstructs transaction boundaries and the SQL behind each data-access call, and a deadlock analyzer builds a Statement-Conflict (SC) graph and checks candidate cycles with an SMT solver. The pipeline is containerized and runs in CI/CD workflows. We evaluated PredLock on three open-source projects and one closed-source industrial monolith. PredLock reported potential deadlocks with 84.4% precision on the open-source projects, and replaying the reports of one project on MariaDB reproduced 86.1% of them as real deadlocks. It completes in 46 to 101 seconds per open-source project, which shows that static deadlock prediction is practical as a CI/CD pre-merge gate. The source code of PredLock is publicly available.",
       "summary_status": "not_generated"
     }
   ]

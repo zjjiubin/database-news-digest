@@ -1,0 +1,23 @@
+{
+  "id": "gli-graph-learned-index-for-dynamic-graph-search",
+  "title": "GLI: Graph Learned Index for Dynamic Graph Search",
+  "authors": [
+    "Peng Tang",
+    "Yusuke Matsui"
+  ],
+  "source": "arXiv cs.DB",
+  "published": "2026-12-03",
+  "categories": [
+    "storage engine"
+  ],
+  "category_titles": [
+    "存储引擎"
+  ],
+  "score": 11,
+  "importance_reason": "关注延迟",
+  "paper_url": "https://arxiv.org/abs/2612.04893v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.04893v1.pdf",
+  "doi": "",
+  "abstract": "Dynamic graph search combines property selection with traversal and ranking while vertices, edges, and properties change. Adjacency-oriented storage supports efficient neighbor lookup, but selective queries need additional access paths whose construction and maintenance can be costly. We present Graph Learned Index (GLI), which builds learned indexes for graph-wide selection and vertex-local edge filtering. Piecewise-linear models predict property-entry positions within each index to narrow lookup. Buffered changes remain searchable to keep results current as graph connections and values change. To support traversal and exact graph-distance k-nearest-neighbor (kNN) search, GLI uses element identifiers to connect property entries to current graph data in hybrid edge/vertex storage. Experiments on basic graphs, an LDBC property graph, and road networks show gains in selective search and index construction. GLI returns complete adjacency lists 1.45 to 3.24 times faster than AsterDB. It reduces LDBC edge-range and two-hop query latency by up to 118.6 times and 15.5 times relative to Neo4j. On the large USA road network, its graph-distance kNN index builds 27.4 times faster with 6.06 times lower peak memory use than KNN-Index.",
+  "summary_status": "not_generated"
+}

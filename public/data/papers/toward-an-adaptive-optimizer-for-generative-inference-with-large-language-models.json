@@ -1,0 +1,24 @@
+{
+  "id": "toward-an-adaptive-optimizer-for-generative-inference-with-large-language-models",
+  "title": "Toward an Adaptive Optimizer for Generative Inference with Large Language Models",
+  "authors": [
+    "Ruben Mayer",
+    "Nikita Agrawal",
+    "Alisa Pogodaeva"
+  ],
+  "source": "arXiv cs.DB",
+  "published": "2026-12-03",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 11,
+  "importance_reason": "有系统实现",
+  "paper_url": "https://arxiv.org/abs/2612.05420v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.05420v1.pdf",
+  "doi": "",
+  "abstract": "LLM inference systems expose a growing set of optimizations for memory, compute, scheduling, and execution, making it increasingly difficult to hand-tune the systems for evolving generative workloads. We argue for introducing a logical--physical separation for generative execution. Our vision is to represent inference through logical state, operators, and constraints, and to map admissible logical plans to cost-optimized physical realizations. Because inference state and resource conditions evolve during generation, planning must be state-dependent and adaptive, with support for both physical and logical replanning. This abstraction aims to provide a common foundation for composing existing LLM serving optimizations and for building more autonomous and cost-aware inference systems.",
+  "summary_status": "not_generated"
+}

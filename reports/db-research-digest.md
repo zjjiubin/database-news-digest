@@ -1,9 +1,9 @@
 # 数据库研究追踪简报
 
-- 生成时间：2026-12-04 01:42:03 UTC
+- 生成时间：2026-12-07 09:22:58 UTC
 - 跟踪渠道：arXiv cs.DB、PVLDB、PACMMOD、ICDE、CIDR、DBLP
-- 本次纳入论文：75 篇
-- 来源分布：arXiv cs.DB 32 篇；PVLDB 23 篇；PACMMOD 20 篇
+- 本次纳入论文：79 篇
+- 来源分布：arXiv cs.DB 36 篇；PVLDB 23 篇；PACMMOD 20 篇
 
 ## 本期最值得优先阅读
 
@@ -31,9 +31,9 @@
    - 来源：PVLDB | 日期：2026-09-01 | 评分：19 | 分类：查询优化
    - 为什么值得看：有系统实现，贴近真实场景，关注延迟，涉及连接处理
    - 摘要判断：这篇工作主要落在 查询优化。更偏系统实现。
-7. [SignalCount: Approximate Counts with Structured and Semantic Predicates in Seconds](https://arxiv.org/pdf/2611.30779v1.pdf)
-   - 来源：arXiv cs.DB | 日期：2026-11-23 | 评分：19 | 分类：查询优化、OLAP / 分析执行
-   - 为什么值得看：有系统实现，带生产环境信号，关注延迟
+7. [ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models](https://arxiv.org/pdf/2612.04539v1.pdf)
+   - 来源：arXiv cs.DB | 日期：2026-12-02 | 评分：19 | 分类：查询优化、OLAP / 分析执行
+   - 为什么值得看：有系统实现，带基准测试，有实验评估，关注延迟
    - 摘要判断：这篇工作主要落在 查询优化、OLAP / 分析执行。更偏系统实现。
 8. [Prune Early, Intersect Fast: PRISM, a Prefix-Based Radix Integer Set with Morphing Nodes](https://www.vldb.org/pvldb/vol20/p53-riedl.pdf)
    - 来源：PVLDB | 日期：2026-09-01 | 评分：18 | 分类：OLAP / 分析执行
@@ -54,6 +54,10 @@
   来源：arXiv cs.DB | 日期：2026-12-01 | 评分：18 | 作者：Chaoyi Chen, Qiange Wang, Zihan Wang, Jingqi Gao
   为什么重要：有系统实现，带基准测试，贴近真实场景
   摘要判断：这篇工作主要落在 存储引擎、OLAP / 分析执行。更偏系统实现。
+- [Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization](https://arxiv.org/pdf/2612.04651v1.pdf)
+  来源：arXiv cs.DB | 日期：2026-12-02 | 评分：18 | 作者：Sharath Chandra Kampili
+  为什么重要：有系统实现，带基准测试，带生产环境信号，关注吞吐
+  摘要判断：这篇工作主要落在 存储引擎。更偏系统实现。
 - [Beyond the Bulk-Load Honeymoon: Longitudinal Benchmarking of Learned Indexes Under Sustained Storage Workloads](https://arxiv.org/pdf/2611.36532v1.pdf)
   来源：arXiv cs.DB | 日期：2026-11-26 | 评分：17 | 作者：Emmilly Immaculate Namuganga, Laurent Bindschaedler
   为什么重要：带基准测试，贴近真实场景，关注吞吐，关注延迟
@@ -74,14 +78,10 @@
   来源：arXiv cs.DB | 日期：2026-11-26 | 评分：16 | 作者：Bing Tian, Xiao Chen, Haikun Liu, Rui Ma
   为什么重要：有系统实现，带生产环境信号，关注延迟
   摘要判断：这篇工作主要落在 存储引擎。更偏系统实现。
-- [Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL](https://arxiv.org/pdf/2611.38297v1.pdf)
+- [Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL](https://arxiv.org/pdf/2611.38297v2.pdf)
   来源：arXiv cs.DB | 日期：2026-11-27 | 评分：16 | 作者：Sharath Chandra Kampili, Abhilash Rao Mesala, Ramakrishna Kommineni
   为什么重要：带生产环境信号，关注吞吐，关注延迟
   摘要判断：这篇工作主要落在 存储引擎。和真实业务或生产环境关联较强。
-- [Trigger-Aware-Finechop: Serializable Execution of Chopped Transactions in the Presence of Triggers](https://arxiv.org/pdf/2612.02127v1.pdf)
-  来源：arXiv cs.DB | 日期：2026-12-01 | 评分：16 | 作者：Zenon Zacouris, Benedikt Jutz, Ralf Reussner, Maribel Acosta
-  为什么重要：有系统实现，带基准测试
-  摘要判断：这篇工作主要落在 存储引擎、OLAP / 分析执行。更偏系统实现。
 
 ## 查询优化
 
@@ -101,9 +101,9 @@
   来源：PVLDB | 日期：2026-09-01 | 评分：19 | 作者：Zoi Kaoudi, Ioana Giurgiu
   为什么重要：有系统实现，贴近真实场景，关注延迟，涉及连接处理
   摘要判断：这篇工作主要落在 查询优化。更偏系统实现。
-- [SignalCount: Approximate Counts with Structured and Semantic Predicates in Seconds](https://arxiv.org/pdf/2611.30779v1.pdf)
-  来源：arXiv cs.DB | 日期：2026-11-23 | 评分：19 | 作者：Matteo Agius-D'Arrigo, Zachary Zelner, Harrison Ju, Rushab Munot
-  为什么重要：有系统实现，带生产环境信号，关注延迟
+- [ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models](https://arxiv.org/pdf/2612.04539v1.pdf)
+  来源：arXiv cs.DB | 日期：2026-12-02 | 评分：19 | 作者：Hassan Kandil, Carol Hanna, Justyna Petke
+  为什么重要：有系统实现，带基准测试，有实验评估，关注延迟
   摘要判断：这篇工作主要落在 查询优化、OLAP / 分析执行。更偏系统实现。
 - [InferQ: A Database-Oriented Benchmark for Quantum Circuits Simulation](https://dl.acm.org/doi/pdf/10.1145/3837116)
   来源：PACMMOD | 日期：2026-09-24 | 评分：18 | 作者：Andrei Ilinescu, Aadi Patwardhan, Rihan Hai
@@ -113,6 +113,10 @@
   来源：PVLDB | 日期：2026-10-01 | 评分：18 | 作者：Huijun Jin, Sanghyun Park
   为什么重要：有系统实现，有实验评估，关注吞吐，涉及连接处理
   摘要判断：这篇工作主要落在 查询优化。更偏系统实现。
+- [SemMV: Materialized Views for Semantic Query Processing over Evolving Data](https://arxiv.org/pdf/2612.05260v1.pdf)
+  来源：arXiv cs.DB | 日期：2026-12-03 | 评分：18 | 作者：Wanting Li, Hengze Lu, Zixin Wei, Shanghao Liu
+  为什么重要：有系统实现，贴近真实场景，关注延迟
+  摘要判断：这篇工作主要落在 查询优化、OLAP / 分析执行。更偏系统实现。
 - [Alignment-Guided Largest Table Overlap Size Estimation](https://dl.acm.org/doi/pdf/10.1145/3837095)
   来源：PACMMOD | 日期：2026-09-24 | 评分：17 | 作者：Ge Lee, Sicong Huang, Zhifeng Bao, Shazia Wasim Sadiq
   为什么重要：带基准测试，贴近真实场景，涉及连接处理
@@ -121,10 +125,6 @@
   来源：PACMMOD | 日期：2026-09-24 | 评分：17 | 作者：Meihao Liao, Bao Xing, Ronghua Li, Guoren Wang
   为什么重要：有实验评估，贴近真实场景，关注延迟
   摘要判断：这篇工作主要落在 查询优化。摘要里有较强实验评估信号。
-- [MEPID-Join: Scaling Processing-in-DIMM Joins Using Adaptive Key-Level Replication](https://www.vldb.org/pvldb/vol20/p66-kim.pdf)
-  来源：PVLDB | 日期：2026-10-01 | 评分：17 | 作者：이수현, Hanna Cha, Chaemin Lim, 김한준
-  为什么重要：有系统实现，涉及代价模型，涉及连接处理
-  摘要判断：这篇工作主要落在 查询优化。更偏系统实现。
 
 ## OLAP / 分析执行
 
@@ -136,9 +136,9 @@
   来源：arXiv cs.DB | 日期：2026-12-02 | 评分：20 | 作者：Zhengle Wang, Hanxu Yan, Weizheng Wang, Kyoungmin Kim
   为什么重要：有系统实现，有实验评估，关注吞吐，关注延迟
   摘要判断：这篇工作主要落在 查询优化、OLAP / 分析执行。更偏系统实现。
-- [SignalCount: Approximate Counts with Structured and Semantic Predicates in Seconds](https://arxiv.org/pdf/2611.30779v1.pdf)
-  来源：arXiv cs.DB | 日期：2026-11-23 | 评分：19 | 作者：Matteo Agius-D'Arrigo, Zachary Zelner, Harrison Ju, Rushab Munot
-  为什么重要：有系统实现，带生产环境信号，关注延迟
+- [ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models](https://arxiv.org/pdf/2612.04539v1.pdf)
+  来源：arXiv cs.DB | 日期：2026-12-02 | 评分：19 | 作者：Hassan Kandil, Carol Hanna, Justyna Petke
+  为什么重要：有系统实现，带基准测试，有实验评估，关注延迟
   摘要判断：这篇工作主要落在 查询优化、OLAP / 分析执行。更偏系统实现。
 - [Prune Early, Intersect Fast: PRISM, a Prefix-Based Radix Integer Set with Morphing Nodes](https://www.vldb.org/pvldb/vol20/p53-riedl.pdf)
   来源：PVLDB | 日期：2026-09-01 | 评分：18 | 作者：Adrian Riedl, Thomas Neumann
@@ -148,10 +148,10 @@
   来源：arXiv cs.DB | 日期：2026-12-01 | 评分：18 | 作者：Chaoyi Chen, Qiange Wang, Zihan Wang, Jingqi Gao
   为什么重要：有系统实现，带基准测试，贴近真实场景
   摘要判断：这篇工作主要落在 存储引擎、OLAP / 分析执行。更偏系统实现。
-- [EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data](https://arxiv.org/pdf/2611.33765v1.pdf)
-  来源：arXiv cs.DB | 日期：2026-11-25 | 评分：16 | 作者：Jiangneng Li, Jie Wang, Ziqi Yin, Zheng Wang
-  为什么重要：有实验评估，贴近真实场景，涉及连接处理
-  摘要判断：这篇工作主要落在 查询优化、OLAP / 分析执行。摘要里有较强实验评估信号。
+- [SemMV: Materialized Views for Semantic Query Processing over Evolving Data](https://arxiv.org/pdf/2612.05260v1.pdf)
+  来源：arXiv cs.DB | 日期：2026-12-03 | 评分：18 | 作者：Wanting Li, Hengze Lu, Zixin Wei, Shanghao Liu
+  为什么重要：有系统实现，贴近真实场景，关注延迟
+  摘要判断：这篇工作主要落在 查询优化、OLAP / 分析执行。更偏系统实现。
 - [Trigger-Aware-Finechop: Serializable Execution of Chopped Transactions in the Presence of Triggers](https://arxiv.org/pdf/2612.02127v1.pdf)
   来源：arXiv cs.DB | 日期：2026-12-01 | 评分：16 | 作者：Zenon Zacouris, Benedikt Jutz, Ralf Reussner, Maribel Acosta
   为什么重要：有系统实现，带基准测试
