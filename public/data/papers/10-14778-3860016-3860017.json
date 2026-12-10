@@ -1,0 +1,24 @@
+{
+  "id": "10-14778-3860016-3860017",
+  "title": "In-Memory Multidimensional Indexing Using the skd-tree",
+  "authors": [
+    "Achilleas Michalopoulos",
+    "Dimitrios Tsitsigkos",
+    "Nikos Mamoulis"
+  ],
+  "source": "PVLDB",
+  "published": "2026-11-01",
+  "categories": [
+    "storage engine"
+  ],
+  "category_titles": [
+    "存储引擎"
+  ],
+  "score": 13,
+  "importance_reason": "有实验评估",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p466-mamoulis.pdf",
+  "doi": "10.14778/3860016.3860017",
+  "abstract": "We revisit the classic problem of indexing multidimensional data in memory for the efficient support of multidimensional range queries and nearest neighbor queries. We propose slicing kd-tree (skd-tree), a variant of the kd-tree, where each node partitions the space of its subtree into multiple slices across a single splitting dimension. By compressing the splitters of the partitions we radically reduce the number of levels of the tree. Our novel range and k NN algorithms on the skd-tree apply only a small constant number of SIMD instructions at each node during tree traversal for multidimensional range and proximity queries. Our contributions also include a novel top-down construction algorithm, different types of inner and leaf nodes that help maintain balance, and a novel update algorithm. The skd-tree achieves superior performance compared to existing methods in search and updates, according to our experimental evaluation on real and synthetic datasets.",
+  "summary_status": "not_generated"
+}

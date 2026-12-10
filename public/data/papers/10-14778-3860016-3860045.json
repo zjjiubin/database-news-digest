@@ -1,0 +1,26 @@
+{
+  "id": "10-14778-3860016-3860045",
+  "title": "Towards Data-Centric Counterfactual Analysis",
+  "authors": [
+    "Bryce Bern",
+    "Hsi-Wen Chen",
+    "Ming-Syan Chen",
+    "Tianlong Chen",
+    "Jian Pei"
+  ],
+  "source": "PVLDB",
+  "published": "2026-11-01",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 20,
+  "importance_reason": "有系统实现，有原型实现，贴近真实场景，涉及代价模型",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p849-pei.pdf",
+  "doi": "10.14778/3860016.3860045",
+  "abstract": "Counterfactual analysis asks a fundamental question in data-driven decision making: what minimal and feasible changes to an input would result in a different outcome? Existing works are largely model-centric, generating synthetic modifications by probing predictive models, while many real-world applications require actionable and trustworthy answers from data. We articulate a vision of data-centric counterfactual analysis, where counterfactual reasoning is elevated to a data management primitive and formulated as a constrained, cost-aware and set-oriented retrieval problem. To realize this vision, we introduce counterfactual querying, which retrieves feasible, outcome-changing alternatives from observed data under explicit constraints, cost models, and set-level objectives. We develop a two-phase framework that integrates candidate generation that is based on constraints with set-level optimization, guided by the principles of interpretability, cost faithfulness, efficiency, and collective validity. We further present a prototype system, DcCA, demonstrating that counterfactual querying can be implemented efficiently across tabular, temporal, graph, text, and image data. Our results show that counterfactual querying goes beyond similarity search and enables structured, actionable reasoning over data.",
+  "summary_status": "not_generated"
+}

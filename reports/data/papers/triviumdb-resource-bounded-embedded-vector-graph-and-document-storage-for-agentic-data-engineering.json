@@ -1,0 +1,24 @@
+{
+  "id": "triviumdb-resource-bounded-embedded-vector-graph-and-document-storage-for-agentic-data-engineering",
+  "title": "TriviumDB: Resource-Bounded Embedded Vector, Graph, and Document Storage for Agentic Data Engineering",
+  "authors": [
+    "Wenxuan Xiao",
+    "Xu Cao",
+    "Chengcheng Li"
+  ],
+  "source": "arXiv cs.DB",
+  "published": "2026-12-07",
+  "categories": [
+    "storage engine"
+  ],
+  "category_titles": [
+    "存储引擎"
+  ],
+  "score": 11,
+  "importance_reason": "关注延迟",
+  "paper_url": "https://arxiv.org/abs/2612.11517v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.11517v1.pdf",
+  "doi": "",
+  "abstract": "Long-running autonomous agents maintain evolving memory across dense embeddings, document attributes, sparse text, and entity-relationship graphs. When an application coordinates separate vector, document, and graph stores, each retrieval stage crosses an API boundary and each store manages its own recovery and memory budget. We present TriviumDB, an embedded Rust storage engine that unifies vector, graph, sparse-text, and document storage under a single NodeId identity, a shared write-ahead log, and a 64 KiB-aligned index container. TriviumDB pairs hot QuIVer SM-L2 routing and optional centered-INT8 SSD reranking with TQL pipelines, a bounded Cascades physical planner, atomic file-group checkpoints, and a shared ResourceRuntime that reserves maintenance memory across co-located stores. Evaluated on Cohere-100K (768d) and LongMemEval-S using held-out queries and Linux cgroup v2 caps, TriviumDB reaches 30.9 kQPS on eight-client vector search (6.67x relational PostgreSQL 17+pgvector), achieves zero torn cross-modal states across 120 ext4 SIGKILL trials, sustains 10.58x lower P95 latency than PostgreSQL at 384 MiB RAM where DuckDB+VSS OOMs, and cuts per-agent private RAM by 6.2x across 50 co-located stores.",
+  "summary_status": "not_generated"
+}

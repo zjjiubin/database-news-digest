@@ -1,0 +1,26 @@
+{
+  "id": "10-14778-3860016-3860028",
+  "title": "Optimizing Queries with Approximate Common Subexpressions",
+  "authors": [
+    "Nicolas Bruno",
+    "César A. Galindo-Legaria",
+    "Milind M. Joshi"
+  ],
+  "source": "PVLDB",
+  "published": "2026-11-01",
+  "categories": [
+    "query optimization",
+    "olap"
+  ],
+  "category_titles": [
+    "查询优化",
+    "OLAP / 分析执行"
+  ],
+  "score": 20,
+  "importance_reason": "有系统实现，有实验评估，贴近真实场景",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p623-bruno.pdf",
+  "doi": "10.14778/3860016.3860028",
+  "abstract": "Query optimizers are effective at exploiting exact common subexpressions and algebraic equivalences. However, real-world analytical SQL often contains structurally similar but non-identical subexpressions arising from incremental query construction, reuse patterns, and tool-generated queries. These approximate common subexpressions are not captured by existing equivalence rules, leading to redundant computation and missed optimization opportunities. We present a framework for identifying and optimizing approximate common subexpressions by extending the optimization space beyond exact equivalence. At its core is a partial fusion function that decomposes two structurally related fragments into a shared expression together with lightweight compensating actions. Building on this primitive, we develop a set of composable transformation rules that align heterogeneous subexpressions and expose computation-sharing opportunities. We also introduce macro variants that fire on coarser, search-stable anchors so that the rules apply under realistic optimizer pruning. We integrate our approach into a query optimization pipeline and show how it enables systematic reuse across independent plan fragments. An evaluation over the TPC-H and TPC-DS workloads quantifies the applicability, optimization-time overhead, and execution-time impact of fusion.",
+  "summary_status": "not_generated"
+}

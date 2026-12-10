@@ -1,0 +1,24 @@
+{
+  "id": "10-14778-3860016-3860024",
+  "title": "From Large to Small Graphs: A Data Management Perspective on Sampling in Graph Neural Network Training",
+  "authors": [
+    "Jana Vatter",
+    "Ruben Mayer",
+    "Hans‐Arno Jacobsen"
+  ],
+  "source": "PVLDB",
+  "published": "2026-11-01",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 14,
+  "importance_reason": "有系统实现",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p566-vatter.pdf",
+  "doi": "10.14778/3860016.3860024",
+  "abstract": "Sampling is an established method for scalable and efficient Graph Neural Network (GNN) training. Instead of the full graph, only a subset of nodes and edges is used during training. The goal of sampling is to reduce training time and memory consumption while keeping high model accuracy. Various sampling strategies have been developed that all claim state-of-the-art performance. However, we show that there is no single best sampling strategy for all scenarios by thoroughly investigating node classification across eight sampling strategies, thirteen homophilous and eight heterophilous datasets, varying sampler-specific parameters, six GNN models, deeper architectures, and different hardware setups. We evaluate across four systems-related dimensions: time, accuracy, memory consumption, and sample size. Furthermore, we investigate how sampling influences model bias, an issue often overlooked in the literature. Our results reveal that performance strongly depends on the dataset and its characteristics, with accuracy varying by up to 44 percentage points (pp) and epoch time by up to 70× across strategies and parameter choices. Based on our observations, we give recommendations for selecting sampling strategies under different constraints. Going further, we propose a novel Automatic Sampler Selection method that selects an appropriate sampler for a given setup and objective. It achieves 72.9% selection accuracy when optimizing for time and improves selection accuracy by 22.2 pp over the strongest baseline when optimizing for accuracy. Our work is an important step toward understanding sampling methods and their impact on GNN performance, and paves the way for developing novel sampling algorithms in the future.",
+  "summary_status": "not_generated"
+}

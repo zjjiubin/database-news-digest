@@ -1,0 +1,24 @@
+{
+  "id": "10-14778-3860016-3860036",
+  "title": "Closing the Hole with OzoneKV: Supporting Multiple Writers in Embedded Key-Value Stores",
+  "authors": [
+    "Xinying Zheng",
+    "Oliver Rogalski",
+    "Indranil Gupta"
+  ],
+  "source": "PVLDB",
+  "published": "2026-11-01",
+  "categories": [
+    "storage engine"
+  ],
+  "category_titles": [
+    "存储引擎"
+  ],
+  "score": 17,
+  "importance_reason": "有系统实现，有实验评估，关注吞吐",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p734-zheng.pdf",
+  "doi": "10.14778/3860016.3860036",
+  "abstract": "Embedded databases have become pervasive in modern systems: mobile and web applications, edge systems, and, more recently, multi-agent systems. Embedded databases are attractive as they are self-contained, lightweight, and require no separate server process. However, modern workloads increasingly require multi-writer support across local processes and networked nodes. Alas, existing embedded engines either do not support a second writer or use ineffective coordination mechanisms. This paper presents OzoneKV, the first embedded key-value store that enables performant and scalable multi-writer execution, while preserving the embedded execution model. OzoneKV adopts a Log-Structured Merge (LSM) design, but relocates the write frontier into a shared log layer and replaces process-local layout publication with log-based layout reconstruction. To coordinate shared structural changes, including tail creation for the log layer and distributed compaction, OzoneKV introduces an append-based compare-and-swap abstraction. OzoneKV also handles writer churn. We implement OzoneKV over local filesystems and a shared-log cluster. Our evaluation shows that at 16 writers on write workloads, OzoneKV is up to 12.8× faster than SQLite and up to 8.8× faster than SQLite-BCW2. Across multiple nodes, OzoneKV sustains 35.7–46.3× the throughput of CR-SQLite at 32 writers at matched consistency, keeps scaling throughput with more writers (unlike SlateDB), and comes within 1.7–3.5× the throughput of Cassandra in serial mode at 32 writers while its projected cost at 100 TB is 9.8–26.4× less.",
+  "summary_status": "not_generated"
+}

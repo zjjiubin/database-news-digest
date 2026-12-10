@@ -1,0 +1,32 @@
+{
+  "id": "10-14778-3860016-3860019",
+  "title": "Alloy: Fault-Tolerant ANN Search at Near-Zero Storage Overhead via Redundancy Unification",
+  "authors": [
+    "Chao Bi",
+    "Xiaoqi Li",
+    "Bosen Yang",
+    "Sai Huang",
+    "Yan Wang",
+    "Dong Deng",
+    "Wenchao Zhou",
+    "Feifei Li",
+    "Zewen Jin",
+    "Cheng Li",
+    "Wei Zhang"
+  ],
+  "source": "PVLDB",
+  "published": "2026-11-01",
+  "categories": [
+    "storage engine"
+  ],
+  "category_titles": [
+    "存储引擎"
+  ],
+  "score": 17,
+  "importance_reason": "有系统实现，带生产环境信号",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p496-bi.pdf",
+  "doi": "10.14778/3860016.3860019",
+  "abstract": "Approximate nearest neighbor (ANN) search is a key technique that powers mission-critical online services, but as vector datasets grow to billions of entries, production deployments replicate data for fault tolerance, incurring 3× or higher storage costs. Erasure coding (EC) reduces this overhead yet cripples performance during failure recovery. We observe that cluster-based ANN indexes inherently contain algorithmic redundancy from multi-assignment, presenting a free lunch to reuse these copies for fault tolerance. We present Alloy, a storage-efficient ANN search system that unifies algorithmic and system redundancy. Alloy introduces virtual replicas as logical node groups that each cover the full vector set, enabling fault tolerance without full physical replication. Building on the abstraction, Alloy employs a linear-time vector assignment algorithm ensuring full coverage, a metadata-guided recovery workflow that pipelines tasks and reduces data transfer, and an expanded search strategy that avoids reconstruction during degraded search. Evaluated on billion-scale datasets, Alloy reduces the storage footprint by 63.11% and 26.34% over 3-way replication and EC(6, 4), respectively, and shortens the recovery time by up to 61.94% and 80.10%. It achieves a near-zero performance loss in normal search, compared to the strongest 3-way replication.",
+  "summary_status": "not_generated"
+}

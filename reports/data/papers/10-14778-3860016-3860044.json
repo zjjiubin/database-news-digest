@@ -1,0 +1,28 @@
+{
+  "id": "10-14778-3860016-3860044",
+  "title": "Taming Multi-Dimensional Skew in Sparse Matrix Multiplication with Contention-Aware Scheduling",
+  "authors": [
+    "Wentao Huang",
+    "Qiming Huang",
+    "Yunhong Ji",
+    "Mian Lu",
+    "Yuqiang Chen",
+    "Bingsheng He",
+    "Kian‐Lee Tan"
+  ],
+  "source": "PVLDB",
+  "published": "2026-11-01",
+  "categories": [
+    "olap"
+  ],
+  "category_titles": [
+    "OLAP / 分析执行"
+  ],
+  "score": 14,
+  "importance_reason": "有系统实现",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p835-huang.pdf",
+  "doi": "10.14778/3860016.3860044",
+  "abstract": "Sparse general matrix-matrix multiplication (SpGEMM) has emerged as a key kernel in graph analytics, relational queries, and machine learning, yet skewed workloads expose two co-existing challenges. First, multi-dimensional skew: imbalance in computation cost, output density, and data locality cannot be captured by any single balancing metric. Second, cache contention: dense substructures induce severe on-chip interference. To address both challenges, we propose adaptive morsel scheduling (AMS), a dynamic scheduling framework that decouples skew dimensions via fixed-size output morsels and integrates contention-aware load balancing (CALB) and data-conscious simultaneous multithreading activator (SM-Tact), alongside hybrid accumulation mechanism (HYB) that selects the best accumulator per morsel. Across matrix squaring, relational queries, and graph analytics, AMS significantly outperforms the state of the art on skewed workloads and remains comparable on non-skewed ones, with gains and bandwidth improvements holding across hardware systems.",
+  "summary_status": "not_generated"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "the-case-for-synthesizing-dataset-specific-indexes",
+  "title": "The Case for Synthesizing Dataset-Specific Indexes",
+  "authors": [
+    "Geoffrey X. Yu",
+    "Ryan Marcus",
+    "Tim Kraska"
+  ],
+  "source": "arXiv cs.DB",
+  "published": "2026-12-07",
+  "categories": [
+    "storage engine"
+  ],
+  "category_titles": [
+    "存储引擎"
+  ],
+  "score": 14,
+  "importance_reason": "有系统实现，有实验评估，贴近真实场景",
+  "paper_url": "https://arxiv.org/abs/2612.11649v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.11649v1.pdf",
+  "doi": "",
+  "abstract": "A longstanding theme in the design of index data structures is specialization: exploiting properties of the workload, dataset, and operating environment to achieve better performance. However, most existing index structures only specialize within constrained human-defined design spaces (e.g., fitting CDF models in learned indexes, or selecting node sizes in an adaptive radix tree). Recent advances in large language models (LLMs) offer an opportunity to take this specialization to the extreme: can we automatically synthesize an entire index implementation tailored to an individual dataset? We present Syndex: a system that synthesizes and optimizes dataset-specific read-only indexes for lower-bound queries over sorted data. Syndex guarantees the functional correctness of its generated indexes through either a lightweight runtime correctness check with a trusted fallback, or automated formal verification of the synthesized code. Our evaluation on real-world integer and string datasets shows that Syndex indexes achieve geomean lookup speedups of 1.40x and 1.86x, respectively, over human-designed indexes that use comparable amounts of space.",
+  "summary_status": "not_generated"
+}

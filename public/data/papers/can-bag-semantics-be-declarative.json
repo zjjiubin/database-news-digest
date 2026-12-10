@@ -1,0 +1,22 @@
+{
+  "id": "can-bag-semantics-be-declarative",
+  "title": "Can Bag Semantics Be Declarative?",
+  "authors": [
+    "Leonid Libkin"
+  ],
+  "source": "arXiv cs.DB",
+  "published": "2026-12-07",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 10,
+  "importance_reason": "涉及连接处理",
+  "paper_url": "https://arxiv.org/abs/2612.10929v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.10929v1.pdf",
+  "doi": "",
+  "abstract": "While first-order logic has a well-established declarative semantics that aligns with relational algebra under set interpretation, semantics under the common bag-based model of database relations is usually given via algebraic operations. We ask whether it is possible to extend declarative semantics of first-order formulas to the bag setting. Our results indicate that this is impossible. We show that no Tarskian-style declarative bag semantics can be consistent with basic Boolean operations, nor can it reconcile bag-join with bag-intersection. We look at alternative semantics of first-order and show that they do not help either. Bag semantics therefore exists only in the realm of procedural languages, making it a fundamental mismatch for declarative querying.",
+  "summary_status": "not_generated"
+}

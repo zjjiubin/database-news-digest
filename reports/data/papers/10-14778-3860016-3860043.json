@@ -1,0 +1,34 @@
+{
+  "id": "10-14778-3860016-3860043",
+  "title": "Embrace Overfitting: Memory-Augmented Query Costing at Databricks",
+  "authors": [
+    "Yuhao Zhang",
+    "Eric Liang",
+    "Supun Nakandala",
+    "Siddharth Taneja",
+    "Amir Hormati",
+    "Alexander Behm",
+    "Slava Min",
+    "Sriram Krishnamurthy",
+    "Mostafa Mokhtar",
+    "Jeremy Lewallen",
+    "Shant Hovsepian",
+    "Amit Shukla",
+    "Michalis Petropoulos"
+  ],
+  "source": "PVLDB",
+  "published": "2026-11-01",
+  "categories": [
+    "olap"
+  ],
+  "category_titles": [
+    "OLAP / 分析执行"
+  ],
+  "score": 19,
+  "importance_reason": "有系统实现，带生产环境信号，关注延迟",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p826-zhang.pdf",
+  "doi": "10.14778/3860016.3860043",
+  "abstract": "Query runtime prediction is critical for workload management in serverless data warehouses, enabling intelligent admission control and queue scheduling. Although machine learning typically emphasizes generalization, production query workloads are highly repetitive: 60% of queries are exact reruns, 80% share templates, and 95%+ have similar logical-plan shapes. We therefore argue that query costing is better built as a memory than a generalizer: for most queries, memorizing past runtimes is more reliable than generalizing. We present MEMO, a memory-augmented costing system deployed at Databricks consisting of (1) Short-Term Memory (STM), a distributed, eventually consistent tiered runtime cache tracking hot queries with exponential moving average (EMA)-based statistics, and (2) Long-Term Memory (LTM), a boosted tree model deliberately overfit to historical runtime patterns. LTM's weights encode distilled historical patterns, while its learned gate combines STM's real-time signals with those patterns; every query passes through both components. Production A/B tests show that STM eliminates unnecessary queuing for 15.8% of affected short queries, reducing their P99 queuing latency from 270 to 4 seconds (66×) and fleet-wide mean short-query queuing latency by 11.6%. Completing MEMO with LTM further reduces affected queries by 21.9% and raises long-query classification accuracy from 0.936 to 0.947, with gains remaining for new customers. MEMO serves all DBSQL Serverless traffic.",
+  "summary_status": "not_generated"
+}

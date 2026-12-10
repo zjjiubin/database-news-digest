@@ -1,0 +1,24 @@
+{
+  "id": "10-14778-3860016-3860025",
+  "title": "Prior-Free Indexing for Cross-Modal Vector Search",
+  "authors": [
+    "Jiadong Xie",
+    "Jeffrey Xu Yu",
+    "Yingfan Liu"
+  ],
+  "source": "PVLDB",
+  "published": "2026-11-01",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 15,
+  "importance_reason": "贴近真实场景，涉及连接处理",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p581-xie.pdf",
+  "doi": "10.14778/3860016.3860025",
+  "abstract": "Approximate nearest neighbor (ANN) search has been extensively studied to find k approximate nearest neighbors for a query vector q in a high-dimensional dataset, where a data item is represented as a vector. Among them, proximity graphs (PG) have gained popularity as state-of-the-art solutions to ANN search. However, PGs suffer a significant performance drop on cross-modal vector search queries, termed out-of-distribution (OOD) queries. Existing approaches involve OOD queries during index construction to efficiently support them. However, issues still persist. First, they require OOD queries at a scale similar to the base data, together with their high-quality k -ANN or even exact k -ANN results, which is impractical due to scarcity and time cost. Second, these approaches focus on OOD queries but neglect in-distribution (ID) queries, resulting in reduced performance on ID queries. To address these issues, in this paper, we propose PFIndex, a prior-free index for jointly supporting ID and OOD queries: PFIndex requires neither a pre-collected OOD query set nor its high-quality or exact k -NN results before deployment, yet it can consistently provide high-quality k -ANN for OOD queries and reduce the cost of subsequent OOD queries by augmenting the index based on processed OOD queries. Extensive experiments on real-world datasets demonstrate that PFIndex outperforms state-of-the-art approaches on OOD queries, while also maintaining the best performance on ID queries, with index construction up to 3.18 times faster. Moreover, PFIndex reduces the total index memory by up to 36.7% for jointly supporting ID and OOD queries.",
+  "summary_status": "not_generated"
+}

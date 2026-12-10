@@ -1,0 +1,31 @@
+{
+  "id": "xnygzip-gpu-native-spatial-coding-for-error-bounded-point-cloud-compression",
+  "title": "XnYGZip: GPU-Native Spatial Coding for Error-Bounded Point Cloud Compression",
+  "authors": [
+    "Youyuan Liu",
+    "Ruoyu Li",
+    "Longtao Zhang",
+    "Bo Jiang",
+    "Taolue Yang",
+    "Qi Chen",
+    "Kai Zhao",
+    "Sheng Di",
+    "Eduard Dragut",
+    "Sian Jin"
+  ],
+  "source": "arXiv cs.DB",
+  "published": "2026-12-08",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 14,
+  "importance_reason": "关注吞吐，关注延迟，涉及压缩",
+  "paper_url": "https://arxiv.org/abs/2612.12789v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.12789v1.pdf",
+  "doi": "",
+  "abstract": "GPU-accelerated scientific simulations produce massive particle datasets in device memory, making data movement and storage major output bottlenecks. CPU compression requires transferring raw coordinates to the host, while GPU-native compression often uses small, independent chunks that fragment spatial redundancy. We present XnYGZip, a GPU-native, error-bounded compressor that co-designs spatial representations with GPU execution granularity. Hierarchical truncated-octahedral grouping shares coarse spatial keys while preserving quantized positions through exact 3k-bit coset residuals at level k. Compact local coding reduces key and count overhead, while sampling-guided candidate selection limits encoding work. Each chunk selects its smallest evaluated representation using complete bit costs, and device-side assembly produces the output stream. Across six scientific point clouds and seven strict Euclidean error bounds, XnYGZip achieves a 2.12x geometric-mean compression-ratio improvement and up to 10.8x over the strongest valid GPU baseline at each operating point. It requires more encoding work than the fastest GPU codecs but retains competitive decompression: on an RTX PRO 6000, its per-bound geometric-mean decoding throughput is 1.18-1.32x that of the fastest valid competing decoder selected separately for each operating point. In GPU-accelerated LAMMPS, the smaller streams reduce snapshot-output latency by up to 2.85x and output-induced simulation overhead by up to 65%, while preserving the examined structural statistics. These results demonstrate how adaptive physical encoding can reduce scientific data management costs despite additional GPU compression work.",
+  "summary_status": "not_generated"
+}

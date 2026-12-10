@@ -1,0 +1,24 @@
+{
+  "id": "10-14778-3860016-3860037",
+  "title": "Dual-Density: Trading Cycles for Memory in the Buffer Pool",
+  "authors": [
+    "Christos Laspias",
+    "Andrew Pavlo",
+    "Jignesh M. Patel"
+  ],
+  "source": "PVLDB",
+  "published": "2026-11-01",
+  "categories": [
+    "storage engine"
+  ],
+  "category_titles": [
+    "存储引擎"
+  ],
+  "score": 19,
+  "importance_reason": "有系统实现，关注吞吐，关注延迟，涉及压缩",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p748-laspias.pdf",
+  "doi": "10.14778/3860016.3860037",
+  "abstract": "Memory is a key resource in database management systems (DBMSs) and determines the performance of online transaction processing (OLTP) workloads. Yet keeping an entire database in memory is often too expensive or impractical. As a result, disk I/O is a crushing bottleneck in OLTP DBMSs because its latency is orders of magnitude higher than that of main memory. At the same time, CPU cycles are relatively cheap, making it attractive to trade computation for a larger effective memory footprint. We introduce dual-density, a mechanism for buffer pool management that uses a two-tier architecture and compression to extend effective memory capacity. Rather than immediately evicting cold pages to storage, our design retains them in a second buffer pool tier in compressed form. It relies on an adaptive mechanism that automatically adjusts the boundary between the regular and compressed tiers. Our experiments using a state-of-the-art OLTP DBMS demonstrate that throughput improves by up to 3× in memory-constrained scenarios while also reducing latency.",
+  "summary_status": "not_generated"
+}

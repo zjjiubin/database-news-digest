@@ -1,0 +1,28 @@
+{
+  "id": "10-14778-3860016-3860027",
+  "title": "GeoSQLForge: Relation-Aware Data Synthesis for Spatial Text-to-SQL",
+  "authors": [
+    "Yang Song",
+    "Tengfei Xu",
+    "Shuyuan Li",
+    "Yu Sun",
+    "田云凯",
+    "Jincheng Shang",
+    "Yongxin Tong"
+  ],
+  "source": "PVLDB",
+  "published": "2026-11-01",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 15,
+  "importance_reason": "带基准测试，涉及连接处理",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p609-tong.pdf",
+  "doi": "10.14778/3860016.3860027",
+  "abstract": "Spatial text-to-SQL extends traditional text-to-SQL by translating natural language into SQL queries over spatial databases, where complex spatial data types, diverse spatial functions, and strict execution semantics introduce significant challenges in query understanding and generation. Despite recent advances in large language models (LLMs), progress in this area remains limited due to the lack of high-quality training data. To address this limitation, we propose GeoSQLForge, a data-centric synthesis framework that constructs large-scale relation-aware data for spatial text-to-SQL. Our approach first synthesizes data at the database level by organizing fragmented spatial tables into coherent multi-table databases through semantic coherence and spatial joinability. It then applies SQL semantic coverage guidance to balance spatial functions and reasoning patterns, and generates diverse NL-SQL pairs with rich spatial semantics. Using this framework, we build a large-scale dataset GeoSQL-Synth with 114 databases, 33,999 NL-SQL pairs, and 33,999 preference instances spanning multiple difficulty levels. We further release GeoSQL-7B and GeoSQL-14B, two open-source models trained on GeoSQL-Synth, which achieve the best performance among all compared methods on three benchmarks.",
+  "summary_status": "not_generated"
+}

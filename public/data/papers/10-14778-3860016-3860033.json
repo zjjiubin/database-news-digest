@@ -1,0 +1,29 @@
+{
+  "id": "10-14778-3860016-3860033",
+  "title": "Colossus: An In-Memory Storage System Tailored for Lifelong User Behavior Sequences",
+  "authors": [
+    "Enrui Zhao",
+    "Yunfeng Zhao",
+    "Minhui Xie",
+    "Yuanhui Luo",
+    "Tianjiu Zhang",
+    "Ronglai Jia",
+    "Xiao Liang",
+    "Yunpeng Chai"
+  ],
+  "source": "PVLDB",
+  "published": "2026-11-01",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 22,
+  "importance_reason": "有系统实现，带生产环境信号，关注吞吐，关注延迟",
+  "paper_url": "https://www.vldb.org/pvldb/volumes/20/contributions",
+  "pdf_url": "https://www.vldb.org/pvldb/vol20/p692-xie.pdf",
+  "doi": "10.14778/3860016.3860033",
+  "abstract": "Modern recommendation systems increasingly rely on storing lifelong user behavior sequences (UBS) to capture long-term user interests, generating petabytes of data at an industrial scale. Because UBS retrieval sits directly on the critical path of online inference, the storage backend must simultaneously achieve high throughput, strict sub-millisecond latency, and low cost. We present Colossus, the first storage system purpose-built for lifelong user behavior sequences. Colossus keeps all data in memory to meet the high throughput and stringent latency requirements, and relies on compression to make this economically feasible at an industrial scale. To reconcile compression efficiency with performance, it introduces a Base-Delta decoupled architecture that decouples compressed, read-optimized historical data (Base) from mutable, write-optimized recent events (Delta). Base utilizes a column-oriented format driven by a budget-aware per-field compression optimizer, which maximizes the overall compression ratio while bounding decompression time in a given budget. Delta follows a row-oriented format and is merged into Base when triggered by reads. Colossus introduces skewed merge, which exploits the skewed size distribution between Delta and Base to accelerate the merge process. Experiments show that COLOSSUS improves latency-bounded throughput by 2.1–54.5× over competitors on production datasets, while achieving a 2.18× compression ratio. Colossus has been deployed in production on one of the world's largest short-video platforms, sustaining tens of millions of QPS daily.",
+  "summary_status": "not_generated"
+}
