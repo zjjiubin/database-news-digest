@@ -1,0 +1,29 @@
+{
+  "id": "10-1145-3856356",
+  "title": "Making Array-Based Translation Practical for Modern, High-Performance Buffer Management",
+  "authors": [
+    "Xinjing Zhou",
+    "Jinming Hu",
+    "Andrew Pavlo",
+    "Michael R Stonebraker"
+  ],
+  "source": "PACMMOD",
+  "published": "2026-12-10",
+  "categories": [
+    "storage engine",
+    "query optimization",
+    "olap"
+  ],
+  "category_titles": [
+    "存储引擎",
+    "查询优化",
+    "OLAP / 分析执行"
+  ],
+  "score": 26,
+  "importance_reason": "有系统实现，有实验评估，关注吞吐，关注延迟",
+  "paper_url": "https://doi.org/10.1145/3856356",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856356",
+  "doi": "10.1145/3856356",
+  "abstract": "Modern buffer pools need to support a broader workload mix than just classic OLTP. Beyond B-tree lookups, database systems serve scan-heavy analytics and vector-search indexes with irregular, high-fan-out graph traversals. These workloads necessitate a page translation mechanism (i.e., mapping logical page IDs to resident frames) that is fast across diverse access patterns, deployable in user space without kernel modification, compatible with huge pages, easy to integrate into existing systems, and under DBMS control for eviction and fine-grained scalable I/O. Existing designs based on hash tables or OS page tables satisfy only subsets of these properties. This paper presents Calico to address these challenges. Calico is a DBMS-controlled buffer pool built on array-based translation, a decades-old, dismissed idea that is now viable on modern hardware. Calico decouples logical translation from OS page tables, allowing the DBMS to combine low-overhead array translation with huge-page-backed frames and fine-grained page management. To make array translation practical and performant for modern workloads and DBMSs with large, sparse page identifiers, Calico introduces three key techniques: multi-level translation with path caching to accelerate lookups while managing sparsity, hole punching to reclaim cold translation memory, and group prefetch to exploit parallelism. These techniques allow Calico to achieve a balance of high-performance and manageability. Our evaluation across OLTP-style B-tree accesses, vector search, and scans shows that Calico outperforms the state-of-the-art buffer pool designs while maintaining the desired properties. We also implement Calico as a drop-in replacement for PostgreSQL. Relative to PostgreSQL's hash table buffer manager, Calico delivers up to 3.95X in-memory and 6.57X larger-than-memory HNSW throughput, reduces IVFFlat median latency by up to 27.3%, and accelerates sequential scans and join queries, reaching 1.52--2.99X speedups.",
+  "summary_status": "not_generated"
+}

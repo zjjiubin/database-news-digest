@@ -1,33 +1,37 @@
 {
-  "generated_at": "2026-12-10T14:59:55.349681+00:00",
-  "total_papers": 81,
+  "generated_at": "2026-12-14T15:13:06.513178+00:00",
+  "total_papers": 76,
   "source_summary": {
     "arXiv cs.DB": 38,
     "PVLDB": 23,
-    "PACMMOD": 20
+    "PACMMOD": 15
   },
   "top_pick_ids": [
-    "10-1145-3837111",
+    "10-1145-3856356",
     "10-14778-3860016-3860033",
-    "10-1145-3837125",
     "10-14778-3849423-3849439",
     "10-14778-3860016-3860052",
     "10-14778-3860016-3860028",
     "10-14778-3860016-3860045",
-    "prune-first-optimize-globally-scalable-semantic-query-processing-with-unibays"
+    "prune-first-optimize-globally-scalable-semantic-query-processing-with-unibays",
+    "10-1145-3856377"
   ],
   "categories": {
     "storage engine": {
       "title": "存储引擎",
       "paper_ids": [
+        "10-1145-3856356",
         "10-14778-3849423-3849439",
         "10-14778-3860016-3860037",
-        "yigraph-enabling-autonomous-graph-data-analysis-with-algorithm-centric-agentic-workflow-construction",
+        "10-1145-3856327",
+        "10-1145-3856362",
         "isolation-aware-migration-from-legacy-relational-databases-to-distributed-sql-measuring-and-containing-transaction-retry-risk-in-ai-assisted-modernization",
+        "10-1145-3856350",
         "10-14778-3860016-3860019",
         "10-14778-3860016-3860036",
         "branchbenchv2-for-agentic-data-workloads",
         "trigger-aware-finechop-serializable-execution-of-chopped-transactions-in-the-presence-of-triggers",
+        "10-1145-3856330",
         "10-14778-3860016-3860040",
         "introducing-branched-database-tdd-copy-on-write-branching-as-the-missing-economics-of-test-driven-development-on-real-data",
         "the-case-for-synthesizing-dataset-specific-indexes",
@@ -36,7 +40,6 @@
         "poco-tree-pointer-coalesced-tree-for-time-series-databases",
         "an-evaluation-of-consistency-aware-transactions",
         "building-a-contract-guided-agent-for-big-data-at-bytedance-evidence-plans-and-verified-outcomes",
-        "10-1145-3850137",
         "gli-graph-learned-index-for-dynamic-graph-search",
         "triviumdb-resource-bounded-embedded-vector-graph-and-document-storage-for-agentic-data-engineering",
         "llm-memory-after-source-revocation-claim-persistence-and-targeted-invalidation-in-rag",
@@ -46,75 +49,68 @@
     "query optimization": {
       "title": "查询优化",
       "paper_ids": [
-        "10-1145-3837111",
+        "10-1145-3856356",
         "10-14778-3860016-3860033",
-        "10-1145-3837125",
         "10-14778-3860016-3860028",
         "10-14778-3860016-3860045",
         "prune-first-optimize-globally-scalable-semantic-query-processing-with-unibays",
+        "10-1145-3856377",
         "10-14778-3860016-3860035",
         "regensql-a-hybrid-query-rewrite-framework-with-genetic-improvement-and-large-language-models",
-        "10-1145-3837116",
+        "10-1145-3857757",
         "10-14778-3860016-3860029",
         "semmv-materialized-views-for-semantic-query-processing-over-evolving-data",
-        "10-1145-3837095",
-        "10-1145-3837129",
         "10-14778-3849423-3849434",
         "swan-aisql-relational-techniques-for-efficient-semantic-query-execution",
+        "10-1145-3856316",
+        "hestia-storage-centric-algorithm-hardware-co-design-for-efficient-query-processing-on-homomorphically-encrypted-databases",
+        "10-1145-3856962",
         "10-14778-3860016-3860032",
         "supporting-time-series-and-tabular-foundation-models-in-bigquery",
         "messy-datetimes-a-benchmark-for-real-world-datetime-normalization",
-        "10-1145-3837094",
-        "10-1145-3837100",
-        "10-1145-3837103",
-        "10-1145-3837110",
+        "10-1145-3856317",
+        "10-1145-3858432",
         "10-14778-3849423-3849444",
         "10-14778-3860016-3860022",
         "10-14778-3860016-3860027",
         "10-14778-3860016-3860025",
-        "10-1145-3850140",
         "e8q-near-optimal-low-bit-vector-quantization-leveraging-e8-lattice-geometry-for-fast-vector-search",
+        "10-1145-3856354",
+        "rwa-lens-web-provenance-and-reader-verification-for-address-roles-in-tokenized-real-world-asset-analytics",
         "10-14778-3860016-3860024",
-        "10-1145-3850147",
-        "10-1145-3850141",
-        "10-1145-3850134",
-        "10-1145-3850148",
         "xnygzip-gpu-native-spatial-coding-for-error-bounded-point-cloud-compression",
         "10-14778-3860016-3860047",
-        "10-1145-3850143",
-        "10-1145-3850136",
-        "10-1145-3850149",
-        "10-1145-3850135",
-        "10-1145-3850131",
         "vector-joins-in-a-gpu-sql-engine",
         "instance-sensitive-query-evaluation-algorithms",
-        "do-semantic-query-engines-need-llms-an-experimental-study-of-decision-models",
         "post-quantum-encrypted-databases-the-case-for-horizon-partitioned-secure-data-management",
+        "10-1145-3856358",
+        "tfa-adapting-tabular-foundation-models-for-query-execution-time-prediction",
         "toward-an-adaptive-optimizer-for-generative-inference-with-large-language-models",
         "cost-gated-semantic-query-plan-arbitration-and-calibrated-dynamic-decision-models-for-property-graph-databases",
         "discovering-functional-clusters-in-relational-databases-with-probabilistic-compatibility",
         "extending-gpu-databases-with-semantic-queries-over-multimodal-data",
         "slim-synthesizing-bespoke-streaming-jobs-under-guarded-invariants",
-        "can-bag-semantics-be-declarative",
-        "beyond-global-top-k-certified-soft-aggregation-over-semantic-facets"
+        "can-bag-semantics-be-declarative"
       ]
     },
     "olap": {
       "title": "OLAP / 分析执行",
       "paper_ids": [
+        "10-1145-3856356",
         "10-14778-3860016-3860052",
         "10-14778-3860016-3860028",
         "prune-first-optimize-globally-scalable-semantic-query-processing-with-unibays",
         "10-14778-3860016-3860043",
         "regensql-a-hybrid-query-rewrite-framework-with-genetic-improvement-and-large-language-models",
         "shiba-benchmarking-in-database-ml-inference-over-images-and-relational-data",
-        "yigraph-enabling-autonomous-graph-data-analysis-with-algorithm-centric-agentic-workflow-construction",
         "semmv-materialized-views-for-semantic-query-processing-over-evolving-data",
         "branchbenchv2-for-agentic-data-workloads",
+        "hestia-storage-centric-algorithm-hardware-co-design-for-efficient-query-processing-on-homomorphically-encrypted-databases",
         "trigger-aware-finechop-serializable-execution-of-chopped-transactions-in-the-presence-of-triggers",
-        "10-1145-3837094",
-        "10-1145-3837110",
+        "10-1145-3856320",
+        "rwa-lens-web-provenance-and-reader-verification-for-address-roles-in-tokenized-real-world-asset-analytics",
         "10-14778-3860016-3860044",
+        "10-1145-3856363",
         "vector-joins-in-a-gpu-sql-engine",
         "dfarena-an-empirical-study-of-coding-agent-behavior-in-dataframe-programming",
         "resource-utilisation-and-optimization-for-sustainable-computing",
@@ -126,27 +122,32 @@
   },
   "papers": [
     {
-      "id": "10-1145-3837111",
-      "title": "Exploiting Structural Properties for Efficient Constraint-Aware HNSW Hyperparameter Tuning",
+      "id": "10-1145-3856356",
+      "title": "Making Array-Based Translation Practical for Modern, High-Performance Buffer Management",
       "authors": [
-        "Geon Choi",
-        "Hoeun Lee",
-        "Jaeyoung Do"
+        "Xinjing Zhou",
+        "Jinming Hu",
+        "Andrew Pavlo",
+        "Michael R Stonebraker"
       ],
       "source": "PACMMOD",
-      "published": "2026-09-24",
+      "published": "2026-12-10",
       "categories": [
-        "query optimization"
+        "storage engine",
+        "query optimization",
+        "olap"
       ],
       "category_titles": [
-        "查询优化"
+        "存储引擎",
+        "查询优化",
+        "OLAP / 分析执行"
       ],
-      "score": 22,
-      "importance_reason": "有系统实现，带生产环境信号，关注吞吐，关注延迟",
-      "paper_url": "https://doi.org/10.1145/3837111",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3837111",
-      "doi": "10.1145/3837111",
-      "abstract": "Vector databases (VectorDBs) are a core component of modern retrieval systems, including Retrieval-Augmented Generation (RAG), where efficient Approximate Nearest Neighbor Search (ANNS) is critical. Among ANNS algorithms, Hierarchical Navigable Small World (HNSW) graphs are widely adopted for their strong recall-latency trade-off. However, configuring HNSW remains challenging: its hyperparameters jointly affect search quality, latency, build time, and index size in nonlinear ways, while production deployments impose strict resource and tuning-time constraints. We study HNSW hyperparameter tuning from a systems perspective and show that its configuration space exhibits strong structural regularities. Specifically, we identify monotonic, dominant unimodal, and separable relationships among search-time and construction-time parameters, which induce feasibility boundaries under performance and resource constraints. Building on this insight, we propose CHAT, a constraint-aware tuning framework for HNSW. Unlike generic black-box optimizers, CHAT exploits HNSW-specific structure to perform deterministic, sample-efficient search and prune resource-infeasible configurations before full index construction. Across multiple datasets and HNSW-based vector search engines, CHAT identifies configurations that maximize recall or throughput while satisfying constraints on accuracy, latency, build time, index size, and tuning budget. Compared to strong baselines, CHAT achieves up to 45% higher throughput or 11% higher recall, and converges up to 44× faster. These results show that principled, structure-aware tuning enables efficient and robust HNSW deployment beyond generic black-box optimization.",
+      "score": 26,
+      "importance_reason": "有系统实现，有实验评估，关注吞吐，关注延迟",
+      "paper_url": "https://doi.org/10.1145/3856356",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856356",
+      "doi": "10.1145/3856356",
+      "abstract": "Modern buffer pools need to support a broader workload mix than just classic OLTP. Beyond B-tree lookups, database systems serve scan-heavy analytics and vector-search indexes with irregular, high-fan-out graph traversals. These workloads necessitate a page translation mechanism (i.e., mapping logical page IDs to resident frames) that is fast across diverse access patterns, deployable in user space without kernel modification, compatible with huge pages, easy to integrate into existing systems, and under DBMS control for eviction and fine-grained scalable I/O. Existing designs based on hash tables or OS page tables satisfy only subsets of these properties. This paper presents Calico to address these challenges. Calico is a DBMS-controlled buffer pool built on array-based translation, a decades-old, dismissed idea that is now viable on modern hardware. Calico decouples logical translation from OS page tables, allowing the DBMS to combine low-overhead array translation with huge-page-backed frames and fine-grained page management. To make array translation practical and performant for modern workloads and DBMSs with large, sparse page identifiers, Calico introduces three key techniques: multi-level translation with path caching to accelerate lookups while managing sparsity, hole punching to reclaim cold translation memory, and group prefetch to exploit parallelism. These techniques allow Calico to achieve a balance of high-performance and manageability. Our evaluation across OLTP-style B-tree accesses, vector search, and scans shows that Calico outperforms the state-of-the-art buffer pool designs while maintaining the desired properties. We also implement Calico as a drop-in replacement for PostgreSQL. Relative to PostgreSQL's hash table buffer manager, Calico delivers up to 3.95X in-memory and 6.57X larger-than-memory HNSW throughput, reduces IVFFlat median latency by up to 27.3%, and accelerates sequential scans and join queries, reaching 1.52--2.99X speedups.",
       "summary_status": "not_generated"
     },
     {
@@ -176,36 +177,6 @@
       "pdf_url": "https://www.vldb.org/pvldb/vol20/p692-xie.pdf",
       "doi": "10.14778/3860016.3860033",
       "abstract": "Modern recommendation systems increasingly rely on storing lifelong user behavior sequences (UBS) to capture long-term user interests, generating petabytes of data at an industrial scale. Because UBS retrieval sits directly on the critical path of online inference, the storage backend must simultaneously achieve high throughput, strict sub-millisecond latency, and low cost. We present Colossus, the first storage system purpose-built for lifelong user behavior sequences. Colossus keeps all data in memory to meet the high throughput and stringent latency requirements, and relies on compression to make this economically feasible at an industrial scale. To reconcile compression efficiency with performance, it introduces a Base-Delta decoupled architecture that decouples compressed, read-optimized historical data (Base) from mutable, write-optimized recent events (Delta). Base utilizes a column-oriented format driven by a budget-aware per-field compression optimizer, which maximizes the overall compression ratio while bounding decompression time in a given budget. Delta follows a row-oriented format and is merged into Base when triggered by reads. Colossus introduces skewed merge, which exploits the skewed size distribution between Delta and Base to accelerate the merge process. Experiments show that COLOSSUS improves latency-bounded throughput by 2.1–54.5× over competitors on production datasets, while achieving a 2.18× compression ratio. Colossus has been deployed in production on one of the world's largest short-video platforms, sustaining tens of millions of QPS daily.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "10-1145-3837125",
-      "title": "StaleFlow: Staleness-Aware Data Management for Mitigating Data Skewness in Fully Disaggregated RL Post-Training",
-      "authors": [
-        "Haoyang Li",
-        "Sheng Lin",
-        "Fangcheng Fu",
-        "Yuming Zhou",
-        "Xiaodong Ji",
-        "Yanfeng Zhao",
-        "Lefeng Wang",
-        "Jie Jiang",
-        "Bin Cui"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-09-24",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 20,
-      "importance_reason": "有系统实现，有实验评估，关注吞吐，涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3837125",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3837125",
-      "doi": "10.1145/3837125",
-      "abstract": "Reinforcement learning (RL) post-training has become pivotal for enhancing the capabilities of modern large models. A recent trend is to develop RL systems with a fully disaggregated architecture, which decouples the three RL phases (rollout, reward, and training) onto separate resources and executes them asynchronously. However, two critical data-level concerns arise: (1) asynchronous execution leads to data staleness in trajectories (the data generated by rollout) as the model parameters used in rollout may not be up to date, which impairs RL convergence; and (2) the length variation of trajectories introduces severe data skewness, leading to workload imbalance and degraded system performance. Existing systems fail to address these two concerns in a unified manner. Techniques that tightly control data staleness often constrain effective data skewness mitigation, while aggressive data skewness mitigation tends to exacerbate data staleness. As a result, systems are forced to trade off convergence for performance, or vice versa. To address this, we propose StaleFlow, an RL post-training system that jointly tackles data staleness and skewness. First, to control staleness, StaleFlow introduces a global consistency protocol that tracks the full lifecycle of each trajectory and constrains staleness. Second, to mitigate skewness, StaleFlow re-designs the RL system architecture by constructing data servers for trajectories and parameters to achieve flexible rollout coordination. Subsequently, we develop a suite of staleness-aware, throughput-oriented strategies to enhance system performance. Evaluations show that StaleFlow achieves up to 1.42-2.68× (1.18-1.91× on average) higher throughput than state-of-the-art systems, without compromising convergence. Our source code is available: https://github.com/psrl-project/psrl.",
       "summary_status": "not_generated"
     },
     {
@@ -336,6 +307,31 @@
       "pdf_url": "https://arxiv.org/pdf/2612.02918v1.pdf",
       "doi": "",
       "abstract": "Semantic database systems extend SQL with foundation-model inference over unstructured data, but scaling mixed relational-semantic queries remains bottlenecked by a massive time-scale gap: relational operators run in nanoseconds to microseconds, whereas frontier LLMs take seconds per call at high monetary cost. Existing engines apply over-parameterized generative models to discrete relational predicates (Booleans, Enums, and Scores) and optimize semantic operators in isolation without global quality control. We present UniBays, a scalable semantic database system that couples high-throughput, non-generative decision models with principled pruning and global optimization. Because decision models still lag relational operators and output uncalibrated raw scores, UniBays executes queries in three stages: (1) Yannakakis-inspired relational reduction over the query skeleton to eliminate unqualified tuples before semantic evaluation; (2) a reusable, proposition-based semantic index that derives record-level necessary conditions to screen candidates across queries and data snapshots; and (3) a quality-aware global optimizer over Boolean query lineage that uses online score-bin calibration, batched inference, and selective frontier-LLM escalation to jointly minimize cost and latency under query-level precision and recall targets. Evaluated on SemBench and two new workloads (Shelob-Maintenance and Shelob-Ops built on TPC-DS) against Palimpzest, LOTUS, and SEMA, UniBays achieves the lowest latency on all 21 SemBench queries (56.8x-82.4x faster, 3.2x-7.9x cheaper, and highest mean quality at 0.858). On Shelob--whose multi-join candidate spaces reach over a billion combinations and where baselines hit the 2,000 s timeout on most queries--UniBays completes all 27 query instances in 5.8-209.4 s with F1 scores of 0.77-1.00.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "10-1145-3856377",
+      "title": "TraHist: Fast and Accurate Cardinality Estimation for Trajectory Data",
+      "authors": [
+        "Yujeong Jo",
+        "Incheol Baek",
+        "Changbeom Shim",
+        "Yon Dohn Chung"
+      ],
+      "source": "PACMMOD",
+      "published": "2026-12-10",
+      "categories": [
+        "query optimization"
+      ],
+      "category_titles": [
+        "查询优化"
+      ],
+      "score": 20,
+      "importance_reason": "有系统实现，贴近真实场景，关注延迟，涉及基数估计",
+      "paper_url": "https://doi.org/10.1145/3856377",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856377",
+      "doi": "10.1145/3856377",
+      "abstract": "Cardinality estimation is fundamental for query optimization in database systems. Histogram-based estimators are widely used for their simplicity and efficiency but rely on point-centric partitioning that assumes record independence. This assumption breaks in trajectory data, where records from the same moving object show strong spatiotemporal dependencies. Conventional axis-aligned histograms therefore fragment trajectories across partition boundaries, leading to overestimation through duplicate counting. This error reflects a structural limitation of partition boundaries that are misaligned with trajectory-induced density patterns. To this end, we propose TraHist, a histogram-based estimator approximating density-aligned partitioning via efficient grid-based propagation. TraHist builds density-adaptive rectilinear buckets to preserve trajectory continuity and local density coherence while keeping histogram efficiency. Experiments on large-scale real-world datasets show that TraHist reduces estimation error by over 20× relative to the strongest competing estimator in query regimes where trajectory fragmentation is a dominant source of estimation error, while maintaining sub-millisecond query latency and competitive construction cost.",
       "summary_status": "not_generated"
     },
     {
@@ -478,27 +474,91 @@
       "summary_status": "not_generated"
     },
     {
-      "id": "10-1145-3837116",
-      "title": "InferQ: A Database-Oriented Benchmark for Quantum Circuits Simulation",
+      "id": "10-1145-3856327",
+      "title": "Don't Forget Range Delete! Enhancing LSM-based Key-Value Stores with More Compatible Lookups and Deletes",
       "authors": [
-        "Andrei Ilinescu",
-        "Aadi Patwardhan",
-        "Rihan Hai"
+        "Fan Wang",
+        "Dingheng Mo",
+        "Siqiang Luo"
       ],
       "source": "PACMMOD",
-      "published": "2026-09-24",
+      "published": "2026-12-10",
+      "categories": [
+        "storage engine"
+      ],
+      "category_titles": [
+        "存储引擎"
+      ],
+      "score": 19,
+      "importance_reason": "有系统实现，有实验评估，关注吞吐，关注延迟",
+      "paper_url": "https://doi.org/10.1145/3856327",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856327",
+      "doi": "10.1145/3856327",
+      "abstract": "LSM-trees are featured by out-of-place updates, where key deletion is handled by inserting a tombstone to mark its staleness instead of removing it in place. This defers actual removal to compactions with significantly reduced operational overhead. However, this classic strategy struggles with another fundamental operator--range delete--which removes all keys within a specified range. It requires the system to insert numerous tombstones causing severe performance issues. To address this, modern LSM-based systems introduce range tombstones to record a deleted range with its start and end keys to avoid per-key tombstones. Although this strategy achieves impressive range delete efficiency, we show that such de facto industrial range delete solution is incompatible with lookup operators. In particular, our experiments show that point lookup latency can increase by 30% even with just 1% range deletions in the workload. Further to our surprise is that this issue has not been raised before to the best of our knowledge, although the range tombstone solution has been employed for more than five years. To address this critical system performance issue, we propose GLORAN, an efficient range delete method that can be integrated into modern LSM-based systems and offers desirable range deletion performance without compromising point lookup efficiency. It introduces a global index to efficiently manage deleted ranges, which allows point lookups to quickly locate the relevant deleted ranges without retrieving many irrelevant elements, reducing the I/O complexity from O(N/λ) to O(log 2 N/λ), where N/λ is the number of range deletes. Furthermore, we design an entry validity estimator to further enhance expected I/O cost to O(1+? • log 2 =N/λ) for looking up existing keys, where ε is the FPR of entry validity estimator that is much smaller than 1. Extensive evaluations demonstrate that GLORAN consistently outperforms baseline approaches, while achieving 2.7x faster point lookups and 1.9x higher overall throughput on average compared to the prevalent LSM-based key-value store RocksDB.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "10-1145-3857757",
+      "title": "PLOP: Cost-Based Placement of Semantic Operators in Hybrid Query Plans",
+      "authors": [
+        "Qiuyang Mang",
+        "Yufan Xiang",
+        "Hangrui Zhou",
+        "Runyuan He",
+        "Jiaxiang Yu",
+        "Hanchen Li",
+        "Huanchen Zhang",
+        "Aditya Parameswaran",
+        "Alvin Cheung"
+      ],
+      "source": "PACMMOD",
+      "published": "2026-12-10",
       "categories": [
         "query optimization"
       ],
       "category_titles": [
         "查询优化"
       ],
-      "score": 18,
-      "importance_reason": "有系统实现，带基准测试，有实验评估，涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3837116",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3837116",
-      "doi": "10.1145/3837116",
-      "abstract": "Recent work suggests that relational database management systems (RDBMSs) can execute quantum circuit simulation by compiling the simulation into SQL workloads (primarily join-and-aggregate tensor contractions). While early results are promising, they largely focus on a narrow set of highly structured circuits and offer limited support for systematic database research, such as query optimization, physical design, and engine-level evaluation across a broad range of circuits. We present InferQ, a database-oriented benchmark for quantum circuit simulation. InferQ generates general, compositional circuits by assembling subcircuits from a set of circuit templates, emits each simulation task as an RDBMS-ready SQL workload, and extracts circuit and query features (static, graph, SQL, and dynamic) for workload characterization. InferQ also releases a large dataset of 202,975 circuits online, with a web-based viewer to support searching, filtering, and downloading circuits and feature records. In experiments across RDBMS engines (PostgreSQL, SQLite, DuckDB, and Umbra) and the widely used Qiskit Aer simulator, we find that RDBMSs achieve better peak memory usage than Qiskit Aer on more than 50% of the circuits generated by InferQ. Moreover, using InferQ features, lightweight machine learning models (linear and tree-based models) can accurately predict when SQL execution is preferable (with accuracy up to 95.6% for runtime and 97.4% for memory), enabling data-centric simulator selection and opening the door to principled optimization of SQL-based quantum circuit simulation.",
+      "score": 19,
+      "importance_reason": "有系统实现，带基准测试，涉及代价模型，涉及连接处理",
+      "paper_url": "https://doi.org/10.1145/3857757",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3857757",
+      "doi": "10.1145/3857757",
+      "abstract": "Recent database systems have introduced semantic operators that leverage large language models (LLMs) to filter, join, and project over structured data using natural language predicates. These operators are often combined with traditional relational operators to produce hybrid query plans whose execution cost depends on both expensive LLM calls and conventional database processing. A key optimization question is where to place each semantic operator relative to the relational operators in the plan: placing them early reduces the data that subsequent operators process, but requires more LLM calls; placing them late reduces LLM calls through deduplication, but forces relational operators to process larger intermediate data. Existing systems either ignore this placement question or apply simple heuristics without considering the full cost trade-off. We present PLOP, a plan-level optimizer for hybrid semantic-relational queries. PLOP performs post-optimization placement of semantic operators over a fixed relational plan. PLOP reduces hybrid query planning to semantic filter placement via two equivalence-preserving rewrites. We prove that deferring all semantic filters to the latest possible position minimizes LLM invocations under function caching, but this heuristic can cause relational processing cost to dominate on complex multi-table queries. To balance LLM cost against relational cost, PLOP uses a dynamic-programming-based cost model that finds the placement of semantic operators minimizing their weighted sum. On 44 semantic SQL queries across five schemas and two benchmarks, PLOP-Cost achieves a 1.5x average speedup and PLOP-Pullup achieves a 4.29x average cost reduction while maintaining an average F1 of 0.85 against an unoptimized baseline and 0.84 against human-annotated ground truth. Overall, PLOP achieves significant cost reduction while preserving the highest accuracy among six publicly available systems for semantic query processing.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "10-1145-3856362",
+      "title": "Product Costing in Data Pipelines",
+      "authors": [
+        "Li Peng",
+        "Jie You",
+        "Feng Shi",
+        "Yihang Wu",
+        "Jianxin Wang",
+        "Weiran Liu",
+        "Xinyu Peng",
+        "Junhua Wang",
+        "Lei Zhang",
+        "Lin Qu",
+        "Xiaohui Yu",
+        "Kui Ren",
+        "Jinfei Liu"
+      ],
+      "source": "PACMMOD",
+      "published": "2026-12-10",
+      "categories": [
+        "storage engine"
+      ],
+      "category_titles": [
+        "存储引擎"
+      ],
+      "score": 19,
+      "importance_reason": "有系统实现，贴近真实场景，带生产环境信号",
+      "paper_url": "https://doi.org/10.1145/3856362",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856362",
+      "doi": "10.1145/3856362",
+      "abstract": "Large data-intensive enterprises spend millions of dollars monthly running data pipelines. Apportioning this cost back to individual products, known as product costing, is a prerequisite for data pricing and cost recovery. However, this process is fundamentally more challenging than physical manufacturing costing due to the unique characteristics of data pipelines, including the non-rivalrous nature of data that complicates the costing formulation, the prevalence of cyclic dependencies that distort the accuracy of results, and the massive scale of pipelines that leads to computational intractability. In this paper, for the first time, we formalize the problem of product costing in data pipelines as a manufacturing cost of data products (MCDP) problem to overcome the non-rivalrous nature of data. To solve MCDP, we propose CostApp, a hybrid algorithm that achieves both exactness and scalability, even for cyclic and massive-scale pipelines. CostApp performs a dimensionality reduction by isolating cyclic dependencies via a feedback arc set (FAS). It aggregates costs onto a compact set of key vertices using a scalable iterative approach, transforming the intractable computational problem into a reduced linear system that can be solved exactly and efficiently by a basic matrix-based method. Experiments on both real-world data and synthetic data show that CostApp scales to process a production pipeline with over 28 million entities within an hour while preserving exactness, supporting pipelines up to 10 2 × larger than the direct matrix-based baseline.",
       "summary_status": "not_generated"
     },
     {
@@ -522,39 +582,6 @@
       "pdf_url": "https://www.vldb.org/pvldb/vol20/p636-khan.pdf",
       "doi": "10.14778/3860016.3860029",
       "abstract": "Relational Deep Learning (RDL) is an effective approach to machine learning over multi-table relational databases. In RDL, a database is modeled as a graph in which each row is a node and each foreign-key relation is an edge, and a graph neural network (GNN) is trained on this graph. Training a GNN requires sampling a subgraph around every seed node in the training set, and the cost of training is largely determined by the size of these subgraphs. This paper aims to reduce subgraph size by leveraging the join and aggregation capabilities of relational database systems. We observe that sampled subgraphs are obtained by following metapaths composed of foreign-key links, and that many of these metapaths can be pruned without loss of accuracy. We present MetaSieve, a metapath selection layer that determines which metapaths to retain and which to prune. For each candidate metapath extension, MetaSieve computes statistics via SQL join and aggregation queries and evaluates the extension based on a novel scoring function that prefers lightweight but informative candidates. Metapaths whose scores fall below a threshold are deemed uninformative and pruned. Metapath selection in MetaSieve is lightweight since it relies only on database statistics and task labels, and it is independent of GNN parameters, so it integrates with diverse GNN architectures for classification and regression. Our evaluation on the RelBench benchmark with multiple GNN backbones shows that MetaSieve consistently reduces per-epoch training time by large margins while maintaining and often improving accuracy.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "yigraph-enabling-autonomous-graph-data-analysis-with-algorithm-centric-agentic-workflow-construction",
-      "title": "YiGraph: Enabling Autonomous Graph Data Analysis with Algorithm-centric Agentic Workflow Construction",
-      "authors": [
-        "Chaoyi Chen",
-        "Qiange Wang",
-        "Zihan Wang",
-        "Jingqi Gao",
-        "Hao Yuan",
-        "Xiaofei Gao",
-        "Zhenbo Fu",
-        "Peizheng Li",
-        "Ge Yu",
-        "Yanfeng Zhang"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-12-01",
-      "categories": [
-        "storage engine",
-        "olap"
-      ],
-      "category_titles": [
-        "存储引擎",
-        "OLAP / 分析执行"
-      ],
-      "score": 18,
-      "importance_reason": "有系统实现，带基准测试，贴近真实场景",
-      "paper_url": "https://arxiv.org/abs/2612.01727v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.01727v1.pdf",
-      "doi": "",
-      "abstract": "Due to the semantic complexity of graph data and the diversity of graph analysis algorithms, non-expert users struggle to effectively translate high-level business requests into executable graph analysis workflows. In particular, solving real problems typically requires a multi-stage workflow involving multiple graph algorithms and graph queries. This hinders the broader adoption of graph analytics algorithms. To bridge the gap between end users and graph analytics techniques, we present YiGraph, an agentic system for autonomous graph data analytics. YiGraph employs the LLM as intelligent coordination hub and deterministic graph analytics algorithms as its core computational engine. Through an algorithm-centric unified orchestration framework, it bridges high-level intent and low-level execution, enabling automatic construction of multi-stage workflows over diverse graph algorithms, dependency-aware intermediate data transforming, and robust multi-step execution with effective failure recovery model. Experiments on both publicly available benchmarks and a complex problem benchmark derived from real-world business scenarios show that YiGraph achieves accuracy comparable to human experts, reduces end-to-end deployment and execution overhead by 75.62%-95.74%, and improves accuracy by 0.33%-86.00% over representative agentic baselines.",
       "summary_status": "not_generated"
     },
     {
@@ -609,54 +636,32 @@
       "summary_status": "not_generated"
     },
     {
-      "id": "10-1145-3837095",
-      "title": "Alignment-Guided Largest Table Overlap Size Estimation",
+      "id": "10-1145-3856350",
+      "title": "Hemu: A Scalable In-Memory Key-Value Cache for Modern Storages",
       "authors": [
-        "Ge Lee",
-        "Sicong Huang",
-        "Zhifeng Bao",
-        "Shazia Wasim Sadiq",
-        "Yanchang Zhao"
+        "Daokun Hu",
+        "Zhiwen Chen",
+        "Wenkui Che",
+        "Jianhua Sun",
+        "Hao Chen",
+        "Quanqing Xu",
+        "Chuanhui Yang",
+        "Gang Chen"
       ],
       "source": "PACMMOD",
-      "published": "2026-09-24",
+      "published": "2026-12-10",
       "categories": [
-        "query optimization"
+        "storage engine"
       ],
       "category_titles": [
-        "查询优化"
+        "存储引擎"
       ],
-      "score": 17,
-      "importance_reason": "带基准测试，贴近真实场景，涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3837095",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3837095",
-      "doi": "10.1145/3837095",
-      "abstract": "Fast estimation of the size of the largest overlap between tables enables blocking and query-by-table retrieval in large table repositories. The first and the state-of-the-art estimator Armadillo improves efficiency by embedding each table independently and approximating overlap ratio via embedding similarity. However, accurate estimation in heterogeneous repositories remains limited by three challenges: (C1) overlap depends on row-column structure, i.e., each matched cell must preserve both its row and column membership under a joint alignment of the two tables, but existing encodings leave this structure to be inferred indirectly; (C2) independent encoding provides no explicit channel for inter-table alignment signals, biasing prediction toward global similarity; (C3) naïve value encodings overfit to corpus-specific distributions, causing cross-domain degradation. Hence, we propose ALORE, a scalable and domain-robust overlap ratio estimator built on three principles: (P1) explicitly represent row-column structure; (P2) expose inter-table alignment signals during training without expensive alignment search; (P3) reduce sensitivity to corpus-specific value distributions. ALORE instantiates these principles with a Two-View Row-Column Hypergraph encoder, alignment-guided objectives with inexpensive interaction signals, and a domain-robust value mapping. Experiments on datasets spanning diverse domains and scales, including a large real-world corpus beyond prior benchmarks, show that ALORE outperforms the state of the art. ALORE reduces MAE by up to 55% overall and 69% in zero-shot transfer, while achieving up to 89x speedup. We further validate its effectiveness for query-by-table retrieval.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "10-1145-3837129",
-      "title": "Tree+DAG: An Efficient Index for Resistance Distance Computation on Core-Periphery Graphs",
-      "authors": [
-        "Meihao Liao",
-        "Bao Xing",
-        "Ronghua Li",
-        "Guoren Wang"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-09-24",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 17,
-      "importance_reason": "有实验评估，贴近真实场景，关注延迟",
-      "paper_url": "https://doi.org/10.1145/3837129",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3837129",
-      "doi": "10.1145/3837129",
-      "abstract": "Resistance distance computation is a fundamental problem in graph data management. To avoid the high latency of online evaluation, recent work builds offline indexes. Existing approaches, however, fall into two families with complementary weaknesses: loop-erased random-walk methods (e.g., LEIndex) are efficient on fast-mixing graphs but suffer high variance on sparse or tree-like topologies, whereas Cholesky-based methods (e.g., TreeIndex) perform well on small-treewidth graphs but are costly to construct for large, dense networks. In this work, we revisit the probabilistic structure of loop-erased random walks and reveal a previously unexplored connection between their distribution and the Cholesky decomposition of the inverse Laplacian. Building on this insight, we present Tree+DAG, an index that unifies deterministic matrix decomposition with loop-erased random walk sampling. We first apply a core–tree decomposition to split the graph into a tree-like periphery and a dense core. The periphery is isolated via TreeIndex—a compact hierarchical tree labelling that exploits the nonzero pattern of the Cholesky factors of the inverse Laplacian. In the core, random walks mix rapidly and thus erase few cycles; we propose CoreIndex, which stores the DAG encoding the erased cycle structure over the core. This design yields near-linear index size and build time, and low query latency in practice on graphs with a core–periphery structure. Extensive experiments on 10 real-world datasets—including road, social, and web graphs with up to hundreds of millions of edges—show that Tree+DAG delivers at least an order-of-magnitude faster query performance than LEIndex. For example, on Twitter with 21,297,772 nodes and 265,025,545 edges, Tree+DAG attains absolute error 10^-2 with a modest index (3.1 GB, 1.5× the graph) built in 48 minutes, delivering over 3 orders of magnitude faster queries—8×10 -5 seconds vs. 7×10 -1 seconds for LEIndex.",
+      "score": 18,
+      "importance_reason": "有系统实现，关注吞吐，关注延迟",
+      "paper_url": "https://doi.org/10.1145/3856350",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856350",
+      "doi": "10.1145/3856350",
+      "abstract": "In-memory key-value caching serves as a critical infrastructure component in modern data centers, enabling low-latency and high-throughput data access. With the emergence of CXL memory, industrial caching systems have begun integrating this technology into storage hierarchies. In this paper, we propose Hemu, a caching system designed for modern memory architectures that delivers high throughput, scalability, memory efficiency, and fast recovery. Hemu integrates several key components: a hash index combined with a log-structured storage layout, a tiered memory manager supporting DRAM and CXL memory, a dynamic DRAM balancer to alleviate bandwidth pressure on CXL memory, and an adaptive cache recycling strategy. Together, these features enable Hemu to outperform state-of-the-art designs across multiple metrics, including hit ratio, throughput, tail latency, and scalability. Furthermore, Hemu ensures crash consistency while supporting rapid system recovery that preserves prefailure cache hit ratios. This capability effectively eliminates the cold-start problem inherent in traditional volatile caches.",
       "summary_status": "not_generated"
     },
     {
@@ -799,6 +804,89 @@
       "summary_status": "not_generated"
     },
     {
+      "id": "10-1145-3856316",
+      "title": "All-in-one Graph-based Indexing for Hybrid Search on GPUs",
+      "authors": [
+        "Zhonggen Li",
+        "Yibo Li",
+        "Yifan Zhu",
+        "Congcong Ge",
+        "Guoteng Xu",
+        "Yunjun Gao"
+      ],
+      "source": "PACMMOD",
+      "published": "2026-12-10",
+      "categories": [
+        "query optimization"
+      ],
+      "category_titles": [
+        "查询优化"
+      ],
+      "score": 17,
+      "importance_reason": "贴近真实场景，关注吞吐，涉及连接处理",
+      "paper_url": "https://doi.org/10.1145/3856316",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856316",
+      "doi": "10.1145/3856316",
+      "abstract": "Hybrid search has emerged as a promising paradigm in vector databases that combines lexical and semantic retrieval, enhancing accuracy for applications such as recommendations, information retrieval, and Retrieval-Augmented Generation. However, existing methods are constrained by a trilemma: they sacrifice flexibility for efficiency, suffer from accuracy degradation, or incur prohibitive storage overhead for flexible combinations of retrieval paths. This paper introduces Allan-Poe, a novel All -in-one gr a ph i n dex accelerated by G P Us f o r e fficient hybrid search. We first analyze the limitations of existing retrieval paradigms and extract key design principles for an effective hybrid index. Guided by the principles, we architect a unified graph-based index that flexibly integrates three retrieval paths, dense vector, sparse vector, and full-text, within a single, cohesive structure. To enable efficient construction, we design a GPU-accelerated pipeline featuring a warp-level hybrid distance kernel, RNG-IP joint pruning, and keyword-aware neighbor recycling. For query processing, we introduce a dynamic fusion framework that supports any combination of retrieval paths and weights without index reconstruction, flexibly leveraging logical structures from the knowledge graph to resolve complex multi-hop queries. Extensive experiments on 6 real-world datasets demonstrate that Allan-Poe achieves superior end-to-end query accuracy and outperforms state-of-the-art methods by 1.5x-165.0x in throughput, while significantly reducing storage overhead.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "hestia-storage-centric-algorithm-hardware-co-design-for-efficient-query-processing-on-homomorphically-encrypted-databases",
+      "title": "HESTIA: Storage-Centric Algorithm-Hardware Co-Design for Efficient Query Processing on Homomorphically Encrypted Databases",
+      "authors": [
+        "Mayank Kabra",
+        "Harshita Gupta",
+        "Phillip Widdowson",
+        "Eirini Tzermpou",
+        "Rakesh Nadig",
+        "Ataberk Olgun",
+        "Rakesh Kumar",
+        "Onur Mutlu"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-12-10",
+      "categories": [
+        "query optimization",
+        "olap"
+      ],
+      "category_titles": [
+        "查询优化",
+        "OLAP / 分析执行"
+      ],
+      "score": 17,
+      "importance_reason": "有系统实现，有实验评估，涉及代价模型",
+      "paper_url": "https://arxiv.org/abs/2612.16627v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16627v1.pdf",
+      "doi": "",
+      "abstract": "Homomorphic encryption (HE) enables relational queries to run directly on an encrypted database without decryption, providing strong privacy for analytics over sensitive data. However, query processing on HE databases suffers from two key limitations. First, prior encrypted database systems fix the operand width of every column at encryption time, which forces a tradeoff between equality and range comparisons: 16-bit operands keep equality cheap but make range comparisons deep and slow, whereas small sliced digits do the opposite. Second, HE increases the database size by 100-1000x, so storage I/O dominates execution time for large encrypted scans. Processing inside a solid-state drive (SSD) avoids this transfer, but existing in-storage HE designs either cannot evaluate relational predicates or leave much of their logic idle. We propose HESTIA, a storage-centric algorithm-hardware co-designed system for high-performance and energy-efficient relational analytics on encrypted databases. First, HESTIA lays out each wide column as small fixed-width digits before encryption, replacing one deep homomorphic comparison with several shallow ones, and merges multiple equality tests at runtime into a single test whenever its cost model predicts a gain. Second, because shallow predicates keep ciphertexts and evaluation keys small, HESTIA fits its accelerator inside the power and thermal budget of a NAND-flash-based SSD, streaming ciphertexts directly from flash and holding the active evaluation keys in on-chip SRAM. On nine TPC-H and TPC-DS filter-aggregate queries, our software-only implementation outperforms state-of-the-art exact software by 5.9x on a CPU and 5.8x on a GPU (up to 28.7x and 57.5x). Our modeled in-SSD accelerator further outperforms the GPU by 152x and the best-performing prior ASIC with a 15.6 GB/s storage link by 1.5x on average, and reduces energy consumption by 23.6x.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "10-1145-3856962",
+      "title": "Query Performance Tuning with Optimal Exploration of Optimizer Cost Model Parameter Space",
+      "authors": [
+        "Wentao Wu",
+        "Xiaoying Wang",
+        "Vivek R. Narasayya",
+        "Surajit Chaudhuri"
+      ],
+      "source": "PACMMOD",
+      "published": "2026-12-10",
+      "categories": [
+        "query optimization"
+      ],
+      "category_titles": [
+        "查询优化"
+      ],
+      "score": 17,
+      "importance_reason": "有系统实现，有实验评估，涉及代价模型",
+      "paper_url": "https://doi.org/10.1145/3856962",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856962",
+      "doi": "10.1145/3856962",
+      "abstract": "Modern query optimizers use analytical cost models to estimate the cost of a given query plan. Such cost models are typically functions of a set of ''cost units'' that specify unit CPU cost when processing a row or unit IO cost when accessing a disk page. These cost units are traditionally viewed as platform-dependent constants, that is, they require a one-shot calibration when a database is deployed on a hardware/software platform, but are fixed afterward regardless of the query being optimized for. Some very recent work has taken a different perspective by viewing these cost units as tunable parameters that we call ''cost model parameters (CMPs)'' in this paper. However, so far there is no approach that offers any optimality guarantee for the tuning results. We present a new approach to systematically explore the query plan space spanned by the CMPs and find the best plan in terms of execution time. Compared to alternative exploration approaches that use random search (RS) or Bayesian optimization (BO), our new approach is deterministic and, therefore, avoids the undesirable instability that is inevitable when applying RS or BO. Moreover, it is guaranteed to find all candidate plans in the query plan space without suffering from the overhead of an exhaustive enumeration. We also present a set of optimization techniques to reduce the overall evaluation time spent on executing the candidate plans found, a factor that is often overlooked by previous work but is critical from a practical point of view. Experimental evaluation on top of PostgreSQL and Microsoft SQL Server demonstrates the efficacy of tuning the CMPs, which can find query plans that are orders of magnitude faster in execution time than the ones found by RS or BO.",
+      "summary_status": "not_generated"
+    },
+    {
       "id": "10-14778-3860016-3860032",
       "title": "QCFuse: Query-Aware Cache Fusion via Compressed View for Efficient RAG Serving",
       "authors": [
@@ -922,109 +1010,107 @@
       "summary_status": "not_generated"
     },
     {
-      "id": "10-1145-3837094",
-      "title": "Algebraic Subgraph Counting",
+      "id": "10-1145-3856317",
+      "title": "Amora: Communication-Efficient Private Approximate Nearest Neighbors Search",
       "authors": [
-        "Qiuyu Guo",
-        "Jianye Yang",
-        "Wenjie Zhang",
-        "Hanchen Wang",
-        "Ying Zhang",
-        "Xuemin Lin"
+        "Qiuhao Wang",
+        "Zuowei Chen",
+        "Xu Yang",
+        "Saiyu Qi",
+        "Yong Qi"
       ],
       "source": "PACMMOD",
-      "published": "2026-09-24",
-      "categories": [
-        "query optimization",
-        "olap"
-      ],
-      "category_titles": [
-        "查询优化",
-        "OLAP / 分析执行"
-      ],
-      "score": 15,
-      "importance_reason": "主题高度相关",
-      "paper_url": "https://doi.org/10.1145/3837094",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3837094",
-      "doi": "10.1145/3837094",
-      "abstract": "Subgraph isomorphism counting is a fundamental problem in graph analytics, which aims to find the number of subgraph isomorphisms of a query graph in a data graph. The candidate tree-based framework provides a promising foundation for subgraph counting tasks, offering a unified counting paradigm that can be extended beyond tree patterns. However, supporting subgraph isomorphism within this framework remains challenging, as it requires handling both the non-tree edge constraint and the injective mapping constraint. Although existing solutions employ sampling or learning techniques to address these constraints in this framework, they still either suffer from inherent sampling failures or rely heavily on supervision. In this paper, we propose ASC, an algebraic subgraph counting approach built on the candidate tree-based counting framework. In our method, the non-tree edge constraint is directly incorporated into the candidate tree-based counting process through a matrix-based computation method, enabling subgraph homomorphism counting with high accuracy in polynomial time. Based on the resulting subgraph homomorphism count, we further apply a local sampling method to address the injective mapping constraint, thereby obtaining the final subgraph isomorphism count. Extensive experiments show that ASC can achieve substantially better and more stable performance over the baselines across various datasets, while scaling to billion-edge graphs. Most impressively, as a non-learning method, ASC can even achieve more than an order of magnitude higher average accuracy than the state-of-the-art learning-based method FlowSC with similar efficiency.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "10-1145-3837100",
-      "title": "Budgeted Interactive Property Graph Repair with GNN",
-      "authors": [
-        "Amedeo Pachera",
-        "Angela Bonifati",
-        "Laks V. S. Lakshmanan",
-        "Andrea Mauri"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-09-24",
+      "published": "2026-12-10",
       "categories": [
         "query optimization"
       ],
       "category_titles": [
         "查询优化"
       ],
-      "score": 15,
-      "importance_reason": "有系统实现，涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3837100",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3837100",
-      "doi": "10.1145/3837100",
-      "abstract": "Property graphs are powerful data models, yet they often suffer from inconsistencies caused by violations of integrity constraints. Existing repair strategies are either fully automated—struggling with ambiguous cases that require domain expertise—or human-driven, which lack scalability and overlook budget and user heterogeneity. In this work, we propose a novel approach to property graph repair that integrates automatic inference with user expertise. We introduce a Graph Neural Network (GNN)-based difficulty estimator that jointly captures topological and semantic aspects of violations, enabling the system to distinguish between cases suitable for automatic repair and those requiring human input. Building on this, we design a budgeted, difficulty- and user-aware assignment algorithm that allocates violations to users based on their expertise and capacity while maximizing expected repair quality under resource constraints. We prove the NP-hardness of the problem and provide a Lagrangian relaxation. Extensive experiments demonstrate that our approach significantly improves repair accuracy compared to baselines and substantially reduces the number of involved users compared to both other interactive approaches.",
+      "score": 16,
+      "importance_reason": "有系统实现，涉及代价模型",
+      "paper_url": "https://doi.org/10.1145/3856317",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856317",
+      "doi": "10.1145/3856317",
+      "abstract": "Approximate nearest neighbors search (ANNS) over cloud-hosted vector databases raises a critical privacy concern: the query vector, which often encodes sensitive user intent, is exposed to the server. Private ANNS (PANNS) allows a client to retrieve nearest neighbors without revealing its query. The state-of-the-art single-server scheme, Pacmann (ICLR'25), achieves high accuracy via graph-based search with private information retrieval (PIR), but incurs substantial communication overhead because each PIR query retrieves only a single vertex. We present \\sysname, a communication-efficient PANNS system that applies SimplePIR to a partitioned graph index so that one PIR query is amortized over many vertices. To retrieve as much of the distance and neighbor information the search needs under a limited communication budget, \\sysname adopts a dual-PIR split layout with two heterogeneous PIR matrices that stay balanced in dimension: \\vecpir retrieves inner products for an entire partition of vertices as their distance at once, while \\nbrpir retrieves necessary neighbor lists at subgroup granularity for graph traversal. This layout shifts the cost model of PIR query from per-vertex to per-partition, which significantly reduces the communication overhead. To further improve efficiency by reducing the number of scans and query rounds in the PIR database, \\sysname introduces batch PIR to pack multiple queries into one matrix multiplication, centroid-based pruning to filter unpromising partitions, and TopCand exploration that seeds jump-style graph navigation with the closest vertices from each retrieved partition. We evaluate \\sysname on five datasets spanning 96 to 1024 dimensions and up to 10 million vectors. Compared to Pacmann, \\sysname reduces online communication by 93--99% while achieving higher search accuracy.",
       "summary_status": "not_generated"
     },
     {
-      "id": "10-1145-3837103",
-      "title": "CADENZA: Compiling Natural-Language Intent into Task-Specific Operator DAGs for Semantic Query Processing",
+      "id": "10-1145-3856320",
+      "title": "Cache Replacement in Direct-Access Cloud OLAP—An Experimental Comparison and Practical Guidance",
       "authors": [
-        "Jaehyun Ha",
-        "Y Park",
+        "Taejun Yoon",
+        "Taesung Lee",
+        "Joo Yeon Lee",
+        "Ki Hong Kim",
+        "Byungchul Tak",
         "Wook-Shin Han"
       ],
       "source": "PACMMOD",
-      "published": "2026-09-24",
+      "published": "2026-12-10",
+      "categories": [
+        "olap"
+      ],
+      "category_titles": [
+        "OLAP / 分析执行"
+      ],
+      "score": 16,
+      "importance_reason": "有系统实现，关注延迟",
+      "paper_url": "https://doi.org/10.1145/3856320",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856320",
+      "doi": "10.1145/3856320",
+      "abstract": "Direct-access cloud OLAP engines rely on local caches to hide remote object-store latency, yet the replacement design space remains poorly understood. Existing systems largely inherit recency- or Clock-oriented policies from DBMS buffer management, even though cloud misses combine a size-independent request overhead with a size-dependent transfer cost and cache objects vary widely in size. We present a broad experimental comparison of 22 cache-replacement algorithms and one semantic-caching baseline across seven analytical workloads and ten cache sizes. To compare them on a common basis, we formulate Unified Hit Ratio (UHR), a latency-weighted hit ratio that decomposes into a workload-specific weighted combination of object and byte hit ratios, and equivalently, the normalized fraction of aggregate remote-download latency saved by caching. Our results yield practitioner-oriented guidance. Classical size-aware policies developed outside the DBMS literature remain surprisingly strong, dominating object hit ratio on most workloads and staying near the UHR frontier. Byte efficiency depends primarily on aggressive filtering of zero-reuse objects, while under multi-tenant drift lightweight per-request adaptation is often more robust than retraining-heavy learned methods. We instantiate these lessons in LARA, a compact reference policy that validates the guidance through competitive UHR performance.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "10-1145-3856330",
+      "title": "Dynamic Graph Indexing for Label-Filtered Approximate Nearest Neighbor Search",
+      "authors": [
+        "Mengxu Jiang",
+        "Zhi Yang",
+        "Fangyuan Zhang",
+        "Yin Yang",
+        "Sibo Wang"
+      ],
+      "source": "PACMMOD",
+      "published": "2026-12-10",
+      "categories": [
+        "storage engine"
+      ],
+      "category_titles": [
+        "存储引擎"
+      ],
+      "score": 16,
+      "importance_reason": "有系统实现，关注吞吐",
+      "paper_url": "https://doi.org/10.1145/3856330",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856330",
+      "doi": "10.1145/3856330",
+      "abstract": "Approximate nearest neighbor search (ANNS) over high-dimensional vectors is a core primitive in modern retrieval systems. In practice, objects are often also associated with labels (e.g., attributes or keywords), and retrieval must combine vector similarity with explicit label-based filtering, giving rise to label-filtered ANNS. This task is challenging because label filtering and ANNS favor very different index structures, selective filters fragment the admissible search space, and updates complicate index maintenance. To address these challenges, we propose DYLAN, a dynamic composite index for label-filtered ANNS supporting containment, overlap, and their conjunctions and disjunctions. DYLAN organizes label sets by shared prefixes in a frequency-ordered trie and selectively shares HNSW-style graph indices across trie-induced subsets, so that each trie region has a constant-factor covering index while each object participates in only logarithmically many indices. To mitigate fragmentation, DYLAN performs a cross-region multi-graph search that exploits ancestor-level indices as bridges between otherwise isolated trie regions. To support insertions, it adopts a threshold-based maintenance scheme that rebuilds shared indices only when necessary, yielding low amortized update cost. Extensive experiments with real data show that DYLAN consistently improves query throughput at comparable recall, by up to two orders of magnitude on challenging label-rich datasets, while retaining competitive memory, construction, and update costs.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "10-1145-3858432",
+      "title": "The Stretto Execution Engine for Semantic Data Systems",
+      "authors": [
+        "Gabriele Sanmartino",
+        "Matthias Urban",
+        "Paolo Papotti",
+        "Carsten Binnig"
+      ],
+      "source": "PACMMOD",
+      "published": "2026-12-10",
       "categories": [
         "query optimization"
       ],
       "category_titles": [
         "查询优化"
       ],
-      "score": 15,
-      "importance_reason": "关注延迟，涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3837103",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3837103",
-      "doi": "10.1145/3837103",
-      "abstract": "Semantic query processing engines (SQPEs) extend relational query processing with semantic operators that are executed via model inference over unstructured data. Optimizing such queries is inherently multi-objective: model inference dominates latency and monetary cost, and outputs are stochastic and backend-dependent, so quality must be optimized alongside efficiency. Existing SQPE optimizers do not expose each semantic operator instance's intermediate task outputs as a relational optimization object, leaving optimization unable to filter, reorder, route, threshold, or jointly tune them. We present CADENZA, which compiles each semantic operator instance —a template bound to a natural-language intent —into an intent-specific plan space of typed task DAGs and selects an executable plan under user-specified quality–latency–cost trade-offs. CADENZA introduces task-extended relational algebra (TxRA), a conservative extension of relational algebra with task-specific operators. The logical planner synthesizes seed TxRA plans, applies structural rewrites whose safety conditions are checked from operator dependencies, and enumerates semantics-guided alternatives from alternative-generation templates. The physical planner compiles each task-specific operator into a router over heterogeneous backends and jointly tunes routing cutpoints, backend parameters, and relational thresholds with Bayesian optimization. On SemBench, CADENZA improves the scenario-level averages of quality, latency, and cost by up to +0.49, 165.7×, and 310.3×, respectively, relative to state-of-the-art.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "10-1145-3837110",
-      "title": "Efficient Querying of Maximum Connectivity-Based Quasi-Cliques in Large Graphs",
-      "authors": [
-        "Yang Liu",
-        "Hejiao Huang",
-        "Kaiqiang Yu",
-        "Shengxin Liu",
-        "Zhaoquan Gu"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-09-24",
-      "categories": [
-        "query optimization",
-        "olap"
-      ],
-      "category_titles": [
-        "查询优化",
-        "OLAP / 分析执行"
-      ],
-      "score": 15,
-      "importance_reason": "主题高度相关",
-      "paper_url": "https://doi.org/10.1145/3837110",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3837110",
-      "doi": "10.1145/3837110",
-      "abstract": "Structural graph queries involving connectivity constraints are fundamental primitives in modern data management and analytics. Compared with degree- and edge-based variants, connectivity-based γ-quasi-cliques (γ-CQCs) impose stronger structural constraints and fault tolerance, where robustness is measured by vertex connectivity, i.e., the minimum number of vertices whose removal disconnects the subgraph. However, processing such queries on large graphs remains computationally challenging. In this paper, we study the efficient execution of the Maximum Connectivity-based γ-Quasi-Clique (MCQC) query, which seeks the γ-CQC with the largest number of vertices. The problem is NP-hard, and the non-hereditary nature of vertex connectivity invalidates many traditional pruning techniques, posing significant challenges for exact query processing. Existing solutions rely on generic optimization formulations and exhibit poor scalability in practice. To address these challenges, we propose MCQC-TD, a specialized exact branch-and-bound framework for the MCQC query. MCQC-TD adopts a top-down search strategy and exploits a novel structural characterization of γ-CQCs to enable effective pruning and guided branching. These techniques substantially reduce the theoretical worst-case complexity compared to existing approaches. We further integrate practical query optimization techniques, including an optimized initialization strategy and a query decomposition framework, to enhance scalability on large graphs. Extensive experiments demonstrate that MCQC-TD consistently outperforms the state-of-the-art solution, achieving speedups of up to five orders of magnitude in query time.",
+      "score": 16,
+      "importance_reason": "有系统实现，涉及压缩，涉及连接处理",
+      "paper_url": "https://doi.org/10.1145/3858432",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3858432",
+      "doi": "10.1145/3858432",
+      "abstract": "Semantic data systems enable querying over both structured and unstructured data using LLMs, but a central challenge is navigating the performance--accuracy trade-off when selecting among alternative strategies for executing semantic operators. In this paper, we present Stretto, a new execution engine for semantic query processing that combines a novel optimizer with a rich set of physical execution strategies for semantic operators. Unlike prior work, Stretto provides global --- rather than per-operator --- accuracy guarantees while optimizing query performance. To this end, Stretto formulates query planning as a constrained optimization problem and employs a gradient-based optimizer to jointly select operator implementations and allocate error budgets across the full query plan. Furthermore, to enable diverse execution choices, Stretto introduces a new technique that builds on KV-cache compression to realize a spectrum of physical execution strategies for semantic operators with controllable runtime--accuracy trade-offs. Experimental results demonstrate that Stretto outperforms state-of-the-art systems while consistently satisfying quality guarantees.",
       "summary_status": "not_generated"
     },
     {
@@ -1133,30 +1219,6 @@
       "summary_status": "not_generated"
     },
     {
-      "id": "10-1145-3850140",
-      "title": "Listing Even Cycles Faster than the Submodular-Width Barrier",
-      "authors": [
-        "Vasileios Nakos",
-        "Hung Q. Ngo",
-        "Andreas Panayi"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-11-25",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 15,
-      "importance_reason": "有系统实现，涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3850140",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850140",
-      "doi": "10.1145/3850140",
-      "abstract": "A classic result of Alon, Yuster, and Zwick (AYZ, Algorithmica 1997) shows that all 2k-cycles in an m -edge (directed or undirected) graph can be listed in Õ (m 2-1/k + t) time, where t is the output size. This bound is a starting point for the notion of submodular width due to Marx (JACM, 2013), and then the PANDA framework by Abo Khamis, Ngo, and Suciu (PODS, 2017), which generalize the AYZ result to arbitrary conjunctive queries and input degree constraints. A central open question is whether combinatorial algorithms can beat the submodular-width barrier. Bringmann and Gorbachev (STOC 2025) gave lower-bound evidence that submodular width may be optimal for general conjunctive queries under combinatorial algorithms. The picture changes, however, for 2k-cycles on undirected graphs, whose corresponding queries have self-joins and symmetric input relations: recent works have improved on AYZ for even-cycle detection and listing. Pinning down the complexity of 2k-cycle detection and listing is thus a natural step toward overcoming the submodular-width barrier for queries with self-joins or symmetric input relations. With respect to the detection problem (a Boolean conjunctive query), Dahlgaard, Knudsen, and Stöckel (STOC 2017) showed that 2k-cycle detection can be solved in Õ (m 2k/(k+1)) time, improving on the AYZ bound. The even-cycle listing problem (a full conjunctive query) is more challenging. Recent works have made progress on small cycles. Jin and Xu (STOC 2023) (and independently Abboud, Khoury, Leibowitz, and Safier, FSTTCS 2023) showed that 4-cycles can be listed in Õ (m 4/3 +t) time, and Vassilevska Williams and Westover (ITCS 2025) showed that 6-cycles can be listed in Õ (m 8/5 +t) time; both results improve the corresponding AYZ bounds of Õ (m 3/2) and Õ (m 5/3), respectively. The general case, however, has remained open since the original AYZ paper some 30 years ago. In this paper, building on the works of Dahlgaard, Knudsen, and Stöckel, and of Vassilevska Williams and Westover, we prove that 2k-cycles can be listed in Õ (m (2k 2 -k+1)/(k 2 +1) +t) time, improving the AYZ bound for every k ≥ 3. The key technical ingredient is an asymmetric supersaturation result for even cycles. Additionally, our algorithms are expressed entirely in terms of explicit relational operators over multiple tree-decomposition query plans – which may facilitate their implementation in database systems. This is in contrast to the breadth-first search (BFS)-based approaches in the prior graph algorithms literature.",
-      "summary_status": "not_generated"
-    },
-    {
       "id": "e8q-near-optimal-low-bit-vector-quantization-leveraging-e8-lattice-geometry-for-fast-vector-search",
       "title": "E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search",
       "authors": [
@@ -1182,6 +1244,61 @@
       "pdf_url": "https://arxiv.org/pdf/2612.06162v2.pdf",
       "doi": "",
       "abstract": "Vector quantization is widely used in vector search systems to reduce storage and computation costs by encoding high-dimensional vectors into compact representations. However, existing quantizers fail to simultaneously provide (1) training-free joint multi-dimensional codebooks, (2) high quantization similarity with strong optimality guarantees, (3) unbiased and FastScan-friendly distance estimation with tight error bounds, and (4) native sub-bit compression. In particular, they are mainly designed for high-accuracy vector quantization using multiple bits per dimension (bpd) and generally cannot operate below 1 bpd. To address these limitations, we propose E8Q, a low-bit directional quantizer based on the roots of the E8 lattice that addresses all four aspects. For codebook design, it uses a geometrically well-distributed E8 root codebook to quantize each 8D subvector, enabling high-quality 1-bit quantization without training. For theoretical guarantees, we prove that its expected quantization similarity reaches 0.825, the highest known for 1-bit quantizers and at least 95.26% of the global optimum. For search performance, E8Q provides unbiased distance estimates with a provably tight error bound. We further develop E8Q-FS, a FastScan-friendly variant enabling parallel lookups on SIMD-register-resident tables. For compression, E8Q uses block-wise codeword selection to natively support bit rates as low as 0.5 bpd while limiting quantization-quality loss. Experiments show that E8Q can improve query throughput by up to 77.8% over the strongest baselines at 99.07% recall. At 0.5 bpd, E8Q improves the achievable recall by up to 10.83%.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "10-1145-3856354",
+      "title": "Joining Large String Collections with Jaro-Winkler Similarity",
+      "authors": [
+        "Manuel Lankes",
+        "Daniel Kocher",
+        "Daniel Schmitt",
+        "Willi Mann",
+        "Thomas Samy Dafir",
+        "Bin Shen",
+        "Yujian Xu",
+        "Nikolaus Augsten"
+      ],
+      "source": "PACMMOD",
+      "published": "2026-12-10",
+      "categories": [
+        "query optimization"
+      ],
+      "category_titles": [
+        "查询优化"
+      ],
+      "score": 15,
+      "importance_reason": "涉及代价模型，涉及连接处理",
+      "paper_url": "https://doi.org/10.1145/3856354",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856354",
+      "doi": "10.1145/3856354",
+      "abstract": "The Jaro-Winkler measure, originally developed for U.S. Census record linkage, captures similarities between strings and accounts for common typographical variations. Despite its widespread use, finding all string pairs that exceed a given Jaro-Winkler threshold remains challenging as the string collection grows large. Existing algorithms for computing the Jaro-Winkler similarity between two strings are either slow for short strings or require quadratic time and fail to scale to long strings. To reduce the number of string comparisons, state-of-the-art techniques perform an index-nested-loop join on trie-based indexes; however, they have only been evaluated on small datasets and high similarity thresholds. For lower similarity thresholds that are relevant in practice, these techniques incur an excessive number of costly Jaro-Winkler computations. We present a novel approach for efficient Jaro-Winkler similarity joins on large string collections. Our solution is based on three key techniques: (1) Jump is a fast algorithm for computing the Jaro-Winkler similarity between two strings that runs in linear time for bounded alphabets. (2) Dual-bound intersection bitmaps encode strings -- represented as character sets -- into fixed-size bitmaps, which are used to prune candidate string pairs by providing effective bounds on their character overlap; unlike prior bitmap techniques, our bitmaps are equipped with a cost model and adapt to the input data. (3) Our Puma framework groups strings by prefix to tighten filter conditions, thereby reducing the number of similarity computations. Extensive experiments on large string collections demonstrate that our approach consistently outperforms the state of the art, achieving speedups of up to three orders of magnitude.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "rwa-lens-web-provenance-and-reader-verification-for-address-roles-in-tokenized-real-world-asset-analytics",
+      "title": "rwa-lens: Web Provenance and Reader Verification for Address Roles in Tokenized Real-World Asset Analytics",
+      "authors": [
+        "Rischan Mafrur",
+        "Muhammad Syafrudin",
+        "Emre Atay Tümer"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-12-10",
+      "categories": [
+        "query optimization",
+        "olap"
+      ],
+      "category_titles": [
+        "查询优化",
+        "OLAP / 分析执行"
+      ],
+      "score": 15,
+      "importance_reason": "贴近真实场景，涉及连接处理",
+      "paper_url": "https://arxiv.org/abs/2612.15955v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15955v1.pdf",
+      "doi": "",
+      "abstract": "On-chain measurements of tokenized real-world assets, such as tokenized Treasury funds, depend on knowing which addresses belong to the issuer. That knowledge does not come from the chain. It comes from Web pages: the issuer's list of contracts, a block explorer's name tag, or an archived copy of a page that has since changed. Analyses cite such a page once, at the date someone looked at it, and the reader has no way to see what the page said during the months being measured or to recompute the published figures. We study this gap for a public panel of 16 tokens. We define an evidence record for every address role, with its Web source, its kind and the months for which Internet Archive captures attest it, and we collect the live and archived history of the four issuer pages behind the panel's 15 documented issuer roles: 97 distinct archived versions between February 2024 and November 2026. The pages change during the measurement window. Circle's documented USYC tellers changed twice, Ondo's current OUSG contracts first appear in June 2025, and the archive attests only 14 of the 43 asset-months in which issuer roles carry volume. The figures depend on this evidence unevenly: for August 2026, dropping one issuer role with no recorded source doubles one fund's residual turnover, from 43.9 to 89.7 percent of supply. We release rwa-lens, an open visualization tool that joins every figure to its classification rule, its Transfer events and the Web evidence for each role, and lets any reader download the event files and recompute every category count, volume and turnover in the browser. For all 15 measured tokens the recomputation matches the published panel exactly.",
       "summary_status": "not_generated"
     },
     {
@@ -1258,100 +1375,6 @@
       "pdf_url": "https://www.vldb.org/pvldb/vol20/p835-huang.pdf",
       "doi": "10.14778/3860016.3860044",
       "abstract": "Sparse general matrix-matrix multiplication (SpGEMM) has emerged as a key kernel in graph analytics, relational queries, and machine learning, yet skewed workloads expose two co-existing challenges. First, multi-dimensional skew: imbalance in computation cost, output density, and data locality cannot be captured by any single balancing metric. Second, cache contention: dense substructures induce severe on-chip interference. To address both challenges, we propose adaptive morsel scheduling (AMS), a dynamic scheduling framework that decouples skew dimensions via fixed-size output morsels and integrates contention-aware load balancing (CALB) and data-conscious simultaneous multithreading activator (SM-Tact), alongside hybrid accumulation mechanism (HYB) that selects the best accumulator per morsel. Across matrix squaring, relational queries, and graph analytics, AMS significantly outperforms the state of the art on skewed workloads and remains comparable on non-skewed ones, with gains and bandwidth improvements holding across hardware systems.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "10-1145-3850147",
-      "title": "Convolution Sum-Product Queries",
-      "authors": [
-        "Kyle Deeds",
-        "Timo Camillo Merkl",
-        "Dan Mircea Suciu"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-11-25",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 14,
-      "importance_reason": "有实验评估，涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3850147",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850147",
-      "doi": "10.1145/3850147",
-      "abstract": "We study query evaluation for an extension of sum-product queries (SPQ) that allows atoms with linear combinations of variables (e.g. A(2X+3Y-Z, Y+Z)), which we call convolution sum-product queries (CSPQs). These queries arise in both practical settings (e.g. image processing workloads) and theoretical ones (e.g. the (min,+)-convolution and k -SUM conjectures), and capture SPQs with added linear equality constraints. While prior work has considered the impact of linear in- and dis- equality constraints on query evaluation, the techniques developed in that setting are asymptotically sub-optimal for CSPQs. To address this, we describe several evaluation algorithms for CSPQs that leverage linear algebra techniques like rank analysis, quotient spaces, and variable substitution. First, we adapt Worst-Case Optimal Joins to CSPQs, achieving a runtime similar in spirit to that for conjunctive queries. Then, we extend the definition of tree decompositions (TDs) to CSPQs, and describe a factorized execution. In this extension, linear combinations are first-class citizens and play the same role as variables in traditional TDs. We define three width measures that bound the complexity of this execution with respect to the size of the domain values, of the active domain, and of the relation's support. Lastly, we show how these methods can be applied to arbitrary fields beyond the rationals.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "10-1145-3850141",
-      "title": "Guanaco: A Global-Uniformity Algorithm for Near-Submodular-Width Conjunctive Query Evaluation",
-      "authors": [
-        "Mahmoud Abo Khamis",
-        "Hubie Chen"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-11-25",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 14,
-      "importance_reason": "有实验评估，涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3850141",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850141",
-      "doi": "10.1145/3850141",
-      "abstract": "We present Guanaco, an algorithm for performing conjunctive query evaluation where, for each Boolean conjunctive query, and positive epsilon, the algorithm achieves polynomial time with exponent equal to the submodular width plus epsilon. The algorithm and its running time generalize smoothly to general conjunctive queries. We believe the algorithm and its analysis to be notably simple, indeed, together we believe they form a highly simple argument that conjunctive query evaluation can be performed in essentially submodular width time. In the case of Boolean conjunctive queries, the algorithm is based on interleaving three simple primitives: a subroutine for establishing a form of consistency; a subroutine for establishing global uniformity, which, briefly speaking, partitions relations as needed to control discrepancies between average degree and maximum degree; and, a simple step that joins pairs of existing relations to form new relations.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "10-1145-3850134",
-      "title": "How (and When) Can You Fit Examples to Logic-based Hypothesis Classes over Infinite Structures?",
-      "authors": [
-        "Michael Benedikt",
-        "Alessio Mansutti"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-11-25",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 14,
-      "importance_reason": "涉及基数估计",
-      "paper_url": "https://doi.org/10.1145/3850134",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850134",
-      "doi": "10.1145/3850134",
-      "abstract": "We study fitting problems, sometimes called ''training problems'', where given a finite sample of inputs and outputs, the goal is to determine whether a function in a certain class can produce those outputs, exactly or approximately, on the given inputs. We focus on the computational and descriptive complexity of fitting for logically-defined classes in common decidable structures, like the real ordered field and Presburger arithmetic. Our framework encompasses classes that arise in practice, including neural network classifiers. We also study fitting for classes indexed by distributions over structures, where we learn a distribution over elements from the statistics it induces on definable subsets; a framework that connects to learning-based cardinality estimation in databases. In both settings, we characterize the complexity of fitting and show how these problems can often be decided through encodings into natural query languages over the sample, while establishing broad structural theorems based on combinatorial and model-theoretic properties.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "10-1145-3850148",
-      "title": "Tight Width Minimisation of Self-Join-Free Quantified Conjunctive Queries",
-      "authors": [
-        "Hubie Chen",
-        "Fabio Mogavero",
-        "Sam M. Thompson"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-11-25",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 14,
-      "importance_reason": "有实验评估，涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3850148",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850148",
-      "doi": "10.1145/3850148",
-      "abstract": "Query minimisation is a classical problem in database theory and the width of a formula, defined as the maximum number of free variables over all subformulae, is a central measure for query evaluation. We study width minimisation for a subclass of quantified conjunctive queries (QCQ),s namely self-join-free QCQs. For this subclass, we show that rewriting optimality coincides with semantic optimality: given a query ?, the minimum-width query obtainable from ? by applying natural and established rewriting rules has minimum width among all first-order formulae logically equivalent to ?. As a consequence, the width of a self-join-free QCQ can be optimised by a logical-equivalence-preserving rewriting algorithm.",
       "summary_status": "not_generated"
     },
     {
@@ -1434,6 +1457,29 @@
       "summary_status": "not_generated"
     },
     {
+      "id": "10-1145-3856363",
+      "title": "ProvQML: Efficient Provenance Capture for Machine Learning as Recursive Aggregate SQL",
+      "authors": [
+        "Nkechi J. Akinwale",
+        "Seokki Lee"
+      ],
+      "source": "PACMMOD",
+      "published": "2026-12-10",
+      "categories": [
+        "olap"
+      ],
+      "category_titles": [
+        "OLAP / 分析执行"
+      ],
+      "score": 14,
+      "importance_reason": "有系统实现",
+      "paper_url": "https://doi.org/10.1145/3856363",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856363",
+      "doi": "10.1145/3856363",
+      "abstract": "Expressing ML algorithms as recursive aggregate SQL queries over distributed systems enables large-scale declarative data analytics, yet no existing system supports scalable provenance capture, necessary for ML explainability. We present ProvQML, a provenance-aware recursive aggregate SQL engine that efficiently captures fine-grained provenance while evaluating ML algorithms as recursive aggregate queries. We capture two types of provenance: (i) local provenance that records the contribution of each training instance to gradient computation at a specific model state, and (ii) global provenance that encodes the sequence of model parameter updates across the iterations. Extensive experiments on widely used ML datasets demonstrate that our approach efficiently captures both provenance for various ML models over widely used ML datasets.",
+      "summary_status": "not_generated"
+    },
+    {
       "id": "10-14778-3860016-3860017",
       "title": "In-Memory Multidimensional Indexing Using the skd-tree",
       "authors": [
@@ -1507,130 +1553,6 @@
       "pdf_url": "https://www.vldb.org/pvldb/vol20/p871-yang.pdf",
       "doi": "10.14778/3860016.3860047",
       "abstract": "Urban region representation learning encodes heterogeneous urban signals—such as mobility flows, points of interest, and land-use patterns—into unified embeddings for downstream tasks, including check-in prediction, crime forecasting, and service demand estimation. Existing approaches rely on globally shared fusion and joint optimization, implicitly assuming uniform modality importance and naturally balanced multi-objective training. However, urban data is inherently heterogeneous. Our empirical analysis reveals two structural issues: (i) modality utility varies markedly across regions, causing static fusion to overemphasize signals from certain modalities; and (ii) heterogeneous objectives exhibit persistent gradient imbalance, causing representational bias and unstable training. We present PRISM, a self-adjusting framework for adaptive multi-view learning. PRISM adapts sparse MoE routing to learn region-specific view allocations, while a PID (Proportional Integral Derivative)-inspired regulation mechanism mitigates gradient conflicts during optimization. Experiments on three large-scale urban datasets show that PRISM achieves more competitive performance than strong multi-view baselines, while providing more stable optimization behavior and more balanced region representations.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "10-1145-3850143",
-      "title": "Dichotomy for Axiomatising Inclusion Dependencies on K-Databases",
-      "authors": [
-        "Miika Hannula",
-        "Teymur Ismikhanov",
-        "Jonni Virtema"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-11-25",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 13,
-      "importance_reason": "涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3850143",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850143",
-      "doi": "10.1145/3850143",
-      "abstract": "A relation consisting of tuples annotated by an element of a monoid 𝕂 is called a 𝕂-relation. A 𝕂-database is a collection of 𝕂-relations. In this paper, we study entailment of inclusion dependencies over 𝕂-databases, where 𝕂 is a positive commutative monoid. We establish a dichotomy regarding the axiomatisation of the entailment of inclusion dependencies over 𝕂-databases, based on whether the monoid 𝕂 is weakly absorptive or weakly cancellative. We establish that, if the monoid is weakly absorptive then the standard rules of inclusion dependencies are sound and complete for the implication problem. If the monoid is not weakly absorptive, it is weakly cancellative and the standard rules of inclusion dependencies together with the Weak Symmetry axiom are sound and complete for the implication problem. In addition, we establish that the so-called Balance axiom is further required, if one stipulates that the joint weights of each 𝕂-relation of a 𝕂-database need to be the same; this generalises the notion of a 𝕂-relation being a distribution. In conjunction with the Balance axiom, Weak Symmetry axiom boils down to Symmetry. Finally, we consider the computational complexity of the implication problem for inclusion dependencies. Over weakly absorptive monoids we show that the implication problem is PSPACE-complete, and over weakly cancellative monoids we establish inclusion in PSPACE while leaving the precise complexity as an open problem.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "10-1145-3850136",
-      "title": "Fast Perfect L2 Sampling",
-      "authors": [
-        "David Paul Woodruff",
-        "Samson Zhou"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-11-25",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 13,
-      "importance_reason": "涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3850136",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850136",
-      "doi": "10.1145/3850136",
-      "abstract": "Perfect L 2 sampling is a powerful primitive for turnstile data streams, allowing algorithms to extract an index with probability proportional to its squared frequency, with applications to dynamic join size estimation, query optimization, heavy-hitters, sampling from self-joins, and real-time monitoring of evolving datasets. The setting p = 2 is also the largest p for which L p sampling can be achieved in polylogarithmic space. However, existing space-optimal perfect samplers rely on explicit polynomial duplication, requiring inefficient polynomial update times per stream arrival. Resolving a open question left by Swartworth, Woodruff, and Zhou [FOCS 2025], we present a perfect L 2 sampler that achieves an expected polylog (n) update time while maintaining an optimal Õ (log 3 n) bits of space.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "10-1145-3850149",
-      "title": "k -Join: Combining Vertex Covers for Parallel Joins",
-      "authors": [
-        "Simon Frisk",
-        "Austen Z. Fan",
-        "Paraschos Koutris"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-11-25",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 13,
-      "importance_reason": "涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3850149",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850149",
-      "doi": "10.1145/3850149",
-      "abstract": "Significant research effort has been devoted to improving the performance of join processing in the massively parallel computation model, where the goal is to evaluate a query with the minimum possible data transfer between machines. However, it is still an open question to determine the best possible parallel algorithm for any join query. In this paper, we present an algorithm that takes a step forward in this endeavor. Our new algorithm is simple and builds on two existing ideas: data partitioning and the HyperCube primitive. The novelty in our approach comes from a careful choice of the HyperCube shares, which is done as a linear combination of multiple vertex covers. The resulting load with input size n and p processors is characterized as n /p 1/k, where k is a new hypergraph theoretic measure we call the reduced quasi vertex-cover. The new measure matches or improves on the state-of-the-art and exhibits strong similarities to the edge quasi-packing that describes the worst-case optimal load in one-round algorithms.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "10-1145-3850135",
-      "title": "Neuro-Relational Programs: Unifying Queries and Neural Computation over Structured Data",
-      "authors": [
-        "A. Soeteman",
-        "Balder ten Cate",
-        "Maurice Funk",
-        "Benny Kimelfeld",
-        "Carsten Lutz",
-        "Moritz Schönherr"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-11-25",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 13,
-      "importance_reason": "涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3850135",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850135",
-      "doi": "10.1145/3850135",
-      "abstract": "The conventional approach to deep learning over relational databases applies neural models, such as Graph Neural Networks (GNNs), to a graph representation of the database. Recent approaches instead operate on databases directly, associating tuples with embeddings and extending query mechanisms to jointly process embeddings and relational content. Inspired by these developments, we introduce Neuro-Relational Programs (NRPs), a declarative query language for relational databases whose facts carry numeric vector embeddings. NRPs extend Datalog-style rules with operations that combine, aggregate, and transform embeddings, thereby interleaving relational reasoning and learnable neural components within a single formalism. This yields a general approach to neural computation over relational data: an NRP can be read both as a query with trainable components and as a neural architecture with relational structure built in. Natural syntactic fragments of NRPs recover existing architectures and query formalisms. Zero-ary NRPs correspond to non-adaptive query algorithms; monadic NRPs generalize GNN-style message-passing and precisely capture Deep Homomorphism Networks, a connection that we extend to frontier-guarded NRPs over databases with row-ids. We characterize the expressive power of unrestricted NRPs with ReLU-FFN transformations by FOCQ, an extension of first-order logic with counting interpreted over real-weighted structures, yielding a precise connection with uniform TC 0 over ordered databases. In particular, this resolves a recent question posed in the context of the more general Lara framework. Together, these results establish NRPs as a broad declarative framework for querying and neural computation over relational data.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "10-1145-3850131",
-      "title": "Property Testing for Recursive Query Languages",
-      "authors": [
-        "Isolde Adler",
-        "Carsten Lutz",
-        "Quentin Manière",
-        "Marcin Przybyłko",
-        "Lukas Schulze"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-11-25",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 13,
-      "importance_reason": "涉及连接处理",
-      "paper_url": "https://doi.org/10.1145/3850131",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850131",
-      "doi": "10.1145/3850131",
-      "abstract": "In the context of database querying, property testing provides a framework for testing query answers with high confidence while inspecting only a sublinear part of the database, through completion queries and size queries. A fundamental result of Chen and Yoshida (2019) states that non-satisfaction of a Boolean conjunctive query~ q is testable with a constant number of such queries and one-sided error if and only if q is equivalent to an ?-acyclic query. In this article, we initiate the study of property testing for recursive query languages, focusing on two-way regular path queries (2RPQs) and monadic Datalog. One of our main results is positive: non-answers to any 2RPQ are constant query testable with one-sided error. We extend this slightly to a certain class of monadic Datalog programs in which recursion is restricted to be linear and rule bodies must be α-acyclic. Turning towards unrestricted monadic Datalog, we next show that if a monadic Datalog program II is not equivalent to an α-acyclic program, then falsity of II is not constant query testable with one-sided error. This is under the assumption that all rule bodies are self-join free. We leave open the case of monadic Datalog programs with α-acyclic rule bodies that are not restricted to linear recursion, but observe as a first step that there exist ?-acyclic programs that are mildly non-linear and constant query testable with one-sided error.",
       "summary_status": "not_generated"
     },
     {
@@ -1764,67 +1686,6 @@
       "summary_status": "not_generated"
     },
     {
-      "id": "10-1145-3850137",
-      "title": "Popcorning: Repurposing Write-Optimization Buffers for Faster Queries",
-      "authors": [
-        "Peyman Afshani",
-        "Michael A. Bender",
-        "Philip Bille",
-        "Alex Conway",
-        "Martín Farach-Colton",
-        "Jeremy T. Fineman",
-        "Michael T. Goodrich",
-        "Inge Li Gørtz",
-        "John Iacono",
-        "Rob Johnson",
-        "Hanna Komlós",
-        "William Kuszmaul",
-        "Rose Silver",
-        "Robert Endre Tarjan",
-        "Simon Rumle Tarnow",
-        "Renfei Zhou"
-      ],
-      "source": "PACMMOD",
-      "published": "2026-11-25",
-      "categories": [
-        "storage engine"
-      ],
-      "category_titles": [
-        "存储引擎"
-      ],
-      "score": 12,
-      "importance_reason": "主题高度相关",
-      "paper_url": "https://doi.org/10.1145/3850137",
-      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3850137",
-      "doi": "10.1145/3850137",
-      "abstract": "B ε -trees accelerate insertions by storing recently inserted items in intermediate insertion buffers. Insertion buffers reduce the I/O cost of insertions by enabling the data structure to move items down the tree in batches. Insertion buffers do not asymptotically increase query costs because queries can simply search the intermediate buffers as they walk down the tree. This data structure, along with closely related structures such as log-structured merge (LSM) trees, have revolutionized database performance because they can offer orders-of-magnitude improvements in insertion performance while preserving the asymptotic query performance of B-trees, which is optimal. In this paper, we show that buffers can be repurposed to speed up queries too. We introduce popcorning, a read-optimization method that can be applied to indexes ranging from B ε -trees to LSMs to B-trees. Popcorning can accelerate skewed workloads that repeatedly query for the same items. With popcorning, each time a point query finds a particular item, the answer to that query is inserted into the query buffer at the root of the tree, enabling subsequent queries for the item to stop earlier in their walk down the tree. As query buffers fill, they are flushed down the tree, just as insertion buffers are in write-optimized indexes. Our main result is the POP algorithm, a simple implementation of popcorning, which we prove is statically optimal, i.e., POP is O (1)-competitive with a large class of offline algorithms that are allowed to move items between buffers at will with full knowledge of the future. We also extend this result to the fully dynamic setting, with both insertions and deletions, where we prove that POP is O (1)-competitive with a large class of weight-balanced search trees that, again, are allowed to make use of buffers in arbitrarily clever ways and with full knowledge of the future. Finally, we apply our results to analyze the performance of popcorning on arbitrary low-entropy ''key-independent'' query distributions, where we show that popcorning leads to asymptotically better query performance than one would get with a standard B ε -tree or B-tree. This means that, for skewed query distributions, which are quite common in practice, popcorning is a provably effective way to speed up queries.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "do-semantic-query-engines-need-llms-an-experimental-study-of-decision-models",
-      "title": "Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models",
-      "authors": [
-        "Oktie Hassanzadeh",
-        "Long Vu",
-        "Dharmashankar Subramanian"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-12-01",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 12,
-      "importance_reason": "带基准测试，涉及连接处理",
-      "paper_url": "https://arxiv.org/abs/2612.00949v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.00949v1.pdf",
-      "doi": "",
-      "abstract": "Semantic query processing engines (SQPEs) evaluate predicates written in natural language inside SQL by prompting large language models (LLMs), and many send the decisions a cheaper model is unsure of to a larger LLM. Yet a predicate often asks a question with a fixed set of answers, such as whether a review is positive, and a new kind of model targets such questions: decision models, small models that answer yes/no, choice and score questions with a probability for every answer. We present an experimental study of whether semantic query engines still need LLMs. Its key idea is to treat the reference as a variable. Every decision is scored against two references, the gold that people entered and what its text says, and every engine is calibrated with labels from the reference it is scored against. We run the study on SemBench and on DecideBench, a new benchmark whose answers combine many decisions through joins, quantifiers, negation and aggregates, in DecideSQL, a DuckDB-based engine in which decision models, LLMs, cascades and recorded decisions are interchangeable. Without labels, a 9B decision model matches or beats a 120B LLM on most of the SemBench queries it can answer, at a twelfth of the cost. With 200 labels per predicate, the best decision model answers DecideBench's queries more accurately than every open-weight LLM against the gold, and escalating its uncertain decisions to an LLM whose answers are taken as final mostly makes answers worse. Against the text, which engine wins depends on what a predicate is taken to mean.",
-      "summary_status": "not_generated"
-    },
-    {
       "id": "post-quantum-encrypted-databases-the-case-for-horizon-partitioned-secure-data-management",
       "title": "Post-Quantum Encrypted Databases: The Case for Horizon-Partitioned Secure Data Management",
       "authors": [
@@ -1850,6 +1711,59 @@
       "pdf_url": "https://arxiv.org/pdf/2612.09285v1.pdf",
       "doi": "",
       "abstract": "Quantum computers threaten encrypted databases long before they exist. Ciphertexts, transcripts, and backups harvested today become readable once factoring and discrete logarithms fall, and databases keep them for decades. Attacking a deployed private join-and-aggregate protocol designed to reveal one number, with the quantum steps simulated, we recover every record one hospital contributed. Measuring what post-quantum protection costs, we find that symmetric systems change little, that systems in which one party holds every key can compute faster but move more bytes, and that per-item public-key operations cost far more, while Diffie-Hellman private joins must be redesigned. Databases will therefore run mixed deployments for years, in which classically protected data reveals, across attributes and versions, what post-quantum schemes protect. We argue that databases must start migrating now. Owners declare how long each item must stay secret, and the system carries that horizon through derived data and versions and migrates protection at least cost. We formulate this as horizon-partitioned secure data management, define horizon security and cross-version security, and lay out the open questions of migration.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "10-1145-3856358",
+      "title": "NeurQO: Query Optimization as a Learnable Function",
+      "authors": [
+        "Naili Xing",
+        "Zhanhao Zhao",
+        "Peng Lu",
+        "Chuanhui Yang",
+        "Quanqing Xu",
+        "Beng Chin Ooi"
+      ],
+      "source": "PACMMOD",
+      "published": "2026-12-10",
+      "categories": [
+        "query optimization"
+      ],
+      "category_titles": [
+        "查询优化"
+      ],
+      "score": 12,
+      "importance_reason": "主题高度相关",
+      "paper_url": "https://doi.org/10.1145/3856358",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856358",
+      "doi": "10.1145/3856358",
+      "abstract": "Recent end-to-end learned query optimizers have shown promising performance compared with traditional optimizers. However, they are typically workload-dependent, which limits their performance and applicability under diverse workloads. In this paper, we present NeurQO, a workload-agnostic learned query optimizer. NeurQO abstracts diverse optimization decisions into a compact, composable action space that generalizes across different workloads. By framing optimization as a search over this fine-grained space, NeurQO enables the dynamic synthesis of strategies tailored to specific query topologies and data characteristics. Further, we introduce a learning framework that maps database states to optimal design choices, enabling efficient navigation of the complex search space. We implement NeurQO in PostgreSQL, and experiments against nine baselines in seven workload settings show that it achieves the highest workload speedup, with 1.05–1.79× end-to-end speedups over PostgreSQL.",
+      "summary_status": "not_generated"
+    },
+    {
+      "id": "tfa-adapting-tabular-foundation-models-for-query-execution-time-prediction",
+      "title": "TFA: Adapting Tabular Foundation Models for Query Execution Time Prediction",
+      "authors": [
+        "Dapeng Yin",
+        "Xinyi Zhang",
+        "Tao Li",
+        "Xiao Zhang",
+        "Wei Lu"
+      ],
+      "source": "arXiv cs.DB",
+      "published": "2026-12-10",
+      "categories": [
+        "query optimization"
+      ],
+      "category_titles": [
+        "查询优化"
+      ],
+      "score": 12,
+      "importance_reason": "有实验评估，关注延迟",
+      "paper_url": "https://arxiv.org/abs/2612.17238v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17238v1.pdf",
+      "doi": "",
+      "abstract": "Accurate query execution time prediction is important for effective database management. However, we identify three limitations in existing methods: insufficient operator dependency modeling, overlooked configuration effects, and limited adaptability to changing database environments. To overcome these limitations, we propose TFA, which adapts a pretrained tabular foundation model (PTFM) for query execution time prediction by incorporating query-specific execution modeling. It employs lightweight tree-based models to predict operator execution behaviors and explicitly captures their dependencies through top-down propagation rules. It also encodes database configurations and their interactions with query plans to capture configuration-dependent costs. TFA integrates these database-specific features with a frozen PTFM, leveraging in-context learning (ICL) and residual correction for execution time prediction. To adapt to new environments, TFA incorporates labeled target queries into the PTFM's context without updating any model parameters. Extensive experiments show that TFA achieves the best prediction accuracy among representative baselines while maintaining competitive inference latency. Cross-environment evaluations further demonstrate its effective adaptation across data scales, hardware instances and database schemas without model fine-tuning.",
       "summary_status": "not_generated"
     },
     {
@@ -2088,8 +2002,8 @@
       ],
       "score": 10,
       "importance_reason": "涉及连接处理",
-      "paper_url": "https://arxiv.org/abs/2612.09179v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.09179v1.pdf",
+      "paper_url": "https://arxiv.org/abs/2612.09179v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.09179v2.pdf",
       "doi": "",
       "abstract": "Continuous queries run for months, yet stream processors plan each one once, before any data arrive. The plan must therefore retain state for any possible input, in a generic keyed state backend behind generic operators. A job specialized to one query and the invariants of its data, such as unique keys or bounded out-of-order arrival, could keep far less state and run faster operators written for it. Yet such jobs have been too costly to build, one query at a time. We present SLIM, a synthesis pipeline in which an LLM agent writes such specialized jobs, which use an order of magnitude less CPU than the original plans. Its key idea is to ground the agent in lower bounds on the state an exact job must keep under the data's invariants: each of five stages produces one object of this analysis, and an orchestrator outside the agent's control checks every one. Each invariant is a contract, like the watermark delay that already lets stream processors free window state. The job checks it on every record and sets aside and reports any record that breaks it, so its answer is exact on the input it admits. It was on every fault-injected stream, each breaking an invariant of the data, with no false alarm. SLIM synthesizes a job for a median $3.01 of LLM cost; the job is an ordinary program on an unmodified stream processor and keeps its exactly-once checkpointing and rescaling. On the 15 stateful Nexmark queries, SLIM's jobs use 25x less CPU than stock Apache Flink in geometric mean, from state reduction and operator specialization together, and 7.8x less on the seven stateless ones; on a real NYC taxi trace, they use 56-59x less CPU on join queries. Code, prompts, generated jobs, agent transcripts and all measurements will be released upon acceptance.",
       "summary_status": "not_generated"
@@ -2114,29 +2028,6 @@
       "pdf_url": "https://arxiv.org/pdf/2612.10929v1.pdf",
       "doi": "",
       "abstract": "While first-order logic has a well-established declarative semantics that aligns with relational algebra under set interpretation, semantics under the common bag-based model of database relations is usually given via algebraic operations. We ask whether it is possible to extend declarative semantics of first-order formulas to the bag setting. Our results indicate that this is impossible. We show that no Tarskian-style declarative bag semantics can be consistent with basic Boolean operations, nor can it reconcile bag-join with bag-intersection. We look at alternative semantics of first-order and show that they do not help either. Bag semantics therefore exists only in the realm of procedural languages, making it a fundamental mismatch for declarative querying.",
-      "summary_status": "not_generated"
-    },
-    {
-      "id": "beyond-global-top-k-certified-soft-aggregation-over-semantic-facets",
-      "title": "Beyond Global Top-k: Certified Soft Aggregation over Semantic Facets",
-      "authors": [
-        "Jiacheng Ding",
-        "Xiaofei Zhang"
-      ],
-      "source": "arXiv cs.DB",
-      "published": "2026-11-30",
-      "categories": [
-        "query optimization"
-      ],
-      "category_titles": [
-        "查询优化"
-      ],
-      "score": 9,
-      "importance_reason": "主题高度相关",
-      "paper_url": "https://arxiv.org/abs/2612.00507v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.00507v1.pdf",
-      "doi": "",
-      "abstract": "Search, recommendation and RAG applications increasingly ask aggregate questions of semantically retrieved content, such as the average rating of reviews about battery life per category. The standard pipeline answers them with one global top-k vector search followed by aggregation. We show that a single global ranked list is a poor plan for this query shape: it guarantees neither facet coverage nor bounded omitted weight. On a 1.35M-review catalogue with 33 categories, a top-100 retrieval answers only ten, because semantically similar items concentrate in few facets, not because the budget is small. Per-facet (grouped) retrieval repairs coverage and is our strongest baseline, but it still reports no error bound. We treat grouped relevance-weighted (softmax) aggregation as a database operator: per group a Nadaraya-Watson kernel regression estimator, evaluated with the max-shifted online softmax accumulator under exact predicates. We contribute (i) an overflow-safe mergeable execution with 40 bytes of state per facet, where plain SQL fails differently in two engines and PostgreSQL aborts on underflow even in the textbook max-shifted rewrite; (ii) incremental maintenance in which insertion and ordinary deletion are constant-time state updates, four to five orders of magnitude cheaper than recomputation, while deleting a facet's anchor costs one pass over that facet; and (iii) a deterministic per-facet error bound, the omitted softmax weight times the group's value range, with a plan that proposes a truncation from a sketch, verifies it against the true omitted mass, and repairs any facet that misses. Measured in our engine on three corpora (Amazon Reviews, StackExchange, IMDb), every delivered answer met its declared error budget. A row-count analysis assuming a score-ordered per-facet candidate generator shows the same bound could certify answers while reading 0.6-9.3% of the rows.",
       "summary_status": "not_generated"
     },
     {

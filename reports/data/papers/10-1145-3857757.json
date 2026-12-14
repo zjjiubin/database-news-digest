@@ -1,0 +1,30 @@
+{
+  "id": "10-1145-3857757",
+  "title": "PLOP: Cost-Based Placement of Semantic Operators in Hybrid Query Plans",
+  "authors": [
+    "Qiuyang Mang",
+    "Yufan Xiang",
+    "Hangrui Zhou",
+    "Runyuan He",
+    "Jiaxiang Yu",
+    "Hanchen Li",
+    "Huanchen Zhang",
+    "Aditya Parameswaran",
+    "Alvin Cheung"
+  ],
+  "source": "PACMMOD",
+  "published": "2026-12-10",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 19,
+  "importance_reason": "有系统实现，带基准测试，涉及代价模型，涉及连接处理",
+  "paper_url": "https://doi.org/10.1145/3857757",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3857757",
+  "doi": "10.1145/3857757",
+  "abstract": "Recent database systems have introduced semantic operators that leverage large language models (LLMs) to filter, join, and project over structured data using natural language predicates. These operators are often combined with traditional relational operators to produce hybrid query plans whose execution cost depends on both expensive LLM calls and conventional database processing. A key optimization question is where to place each semantic operator relative to the relational operators in the plan: placing them early reduces the data that subsequent operators process, but requires more LLM calls; placing them late reduces LLM calls through deduplication, but forces relational operators to process larger intermediate data. Existing systems either ignore this placement question or apply simple heuristics without considering the full cost trade-off. We present PLOP, a plan-level optimizer for hybrid semantic-relational queries. PLOP performs post-optimization placement of semantic operators over a fixed relational plan. PLOP reduces hybrid query planning to semantic filter placement via two equivalence-preserving rewrites. We prove that deferring all semantic filters to the latest possible position minimizes LLM invocations under function caching, but this heuristic can cause relational processing cost to dominate on complex multi-table queries. To balance LLM cost against relational cost, PLOP uses a dynamic-programming-based cost model that finds the placement of semantic operators minimizing their weighted sum. On 44 semantic SQL queries across five schemas and two benchmarks, PLOP-Cost achieves a 1.5x average speedup and PLOP-Pullup achieves a 4.29x average cost reduction while maintaining an average F1 of 0.85 against an unoptimized baseline and 0.84 against human-annotated ground truth. Overall, PLOP achieves significant cost reduction while preserving the highest accuracy among six publicly available systems for semantic query processing.",
+  "summary_status": "not_generated"
+}

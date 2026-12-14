@@ -1,0 +1,25 @@
+{
+  "id": "10-1145-3856377",
+  "title": "TraHist: Fast and Accurate Cardinality Estimation for Trajectory Data",
+  "authors": [
+    "Yujeong Jo",
+    "Incheol Baek",
+    "Changbeom Shim",
+    "Yon Dohn Chung"
+  ],
+  "source": "PACMMOD",
+  "published": "2026-12-10",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 20,
+  "importance_reason": "有系统实现，贴近真实场景，关注延迟，涉及基数估计",
+  "paper_url": "https://doi.org/10.1145/3856377",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856377",
+  "doi": "10.1145/3856377",
+  "abstract": "Cardinality estimation is fundamental for query optimization in database systems. Histogram-based estimators are widely used for their simplicity and efficiency but rely on point-centric partitioning that assumes record independence. This assumption breaks in trajectory data, where records from the same moving object show strong spatiotemporal dependencies. Conventional axis-aligned histograms therefore fragment trajectories across partition boundaries, leading to overestimation through duplicate counting. This error reflects a structural limitation of partition boundaries that are misaligned with trajectory-induced density patterns. To this end, we propose TraHist, a histogram-based estimator approximating density-aligned partitioning via efficient grid-based propagation. TraHist builds density-adaptive rectilinear buckets to preserve trajectory continuity and local density coherence while keeping histogram efficiency. Experiments on large-scale real-world datasets show that TraHist reduces estimation error by over 20× relative to the strongest competing estimator in query regimes where trajectory fragmentation is a dominant source of estimation error, while maintaining sub-millisecond query latency and competitive construction cost.",
+  "summary_status": "not_generated"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "10-1145-3856350",
+  "title": "Hemu: A Scalable In-Memory Key-Value Cache for Modern Storages",
+  "authors": [
+    "Daokun Hu",
+    "Zhiwen Chen",
+    "Wenkui Che",
+    "Jianhua Sun",
+    "Hao Chen",
+    "Quanqing Xu",
+    "Chuanhui Yang",
+    "Gang Chen"
+  ],
+  "source": "PACMMOD",
+  "published": "2026-12-10",
+  "categories": [
+    "storage engine"
+  ],
+  "category_titles": [
+    "存储引擎"
+  ],
+  "score": 18,
+  "importance_reason": "有系统实现，关注吞吐，关注延迟",
+  "paper_url": "https://doi.org/10.1145/3856350",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856350",
+  "doi": "10.1145/3856350",
+  "abstract": "In-memory key-value caching serves as a critical infrastructure component in modern data centers, enabling low-latency and high-throughput data access. With the emergence of CXL memory, industrial caching systems have begun integrating this technology into storage hierarchies. In this paper, we propose Hemu, a caching system designed for modern memory architectures that delivers high throughput, scalability, memory efficiency, and fast recovery. Hemu integrates several key components: a hash index combined with a log-structured storage layout, a tiered memory manager supporting DRAM and CXL memory, a dynamic DRAM balancer to alleviate bandwidth pressure on CXL memory, and an adaptive cache recycling strategy. Together, these features enable Hemu to outperform state-of-the-art designs across multiple metrics, including hit ratio, throughput, tail latency, and scalability. Furthermore, Hemu ensures crash consistency while supporting rapid system recovery that preserves prefailure cache hit ratios. This capability effectively eliminates the cold-start problem inherent in traditional volatile caches.",
+  "summary_status": "not_generated"
+}
