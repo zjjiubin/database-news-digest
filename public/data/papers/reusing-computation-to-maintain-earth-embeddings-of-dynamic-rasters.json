@@ -1,0 +1,23 @@
+{
+  "id": "reusing-computation-to-maintain-earth-embeddings-of-dynamic-rasters",
+  "title": "Reusing Computation to Maintain Earth Embeddings of Dynamic Rasters",
+  "authors": [
+    "Adam Nelson-Archer",
+    "Carlos Ordonez"
+  ],
+  "source": "arXiv cs.DB",
+  "published": "2026-12-15",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 11,
+  "importance_reason": "涉及代价模型",
+  "paper_url": "https://arxiv.org/abs/2612.24011v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.24011v1.pdf",
+  "doi": "",
+  "abstract": "Earth embeddings are dense vector layers that a neural network, the encoder, computes over satellite images, elevation models and other rasters. Keeping them current is hard because these rasters are large, high-resolution and refreshed often. A national elevation collection holds more than a hundred billion cells and is re-issued tile by tile, and satellite images of a place are refreshed every few days. Today the layer over a re-issued tile is recomputed in full, at a cost set by its area and resolution, however small the change. With an update every few minutes, recomputation would redo almost all of its work hundreds of times a day. A convolutional encoder computes each output from the input cells near it, so a change can reach only nearby outputs, known in advance. Although the encoder is not linear, the Gamma summaries of the layer can be corrected exactly from the old and new values of these outputs. We propose an I/O-efficient algorithm that finds the changed blocks by comparing the compressed files and recomputes only the parts of the layer that the change can reach. Its result equals a full recomputation, and a cost model predicts which of the two is faster. Reuse pays off for local changes, and more so for costly encoders and frequent updates, but not when a change covers most of the tile. On the 2012-2025 history of a USGS elevation tile, maintenance is exact, and faster for the re-issues that are local and keep the block layout.",
+  "summary_status": "not_generated"
+}

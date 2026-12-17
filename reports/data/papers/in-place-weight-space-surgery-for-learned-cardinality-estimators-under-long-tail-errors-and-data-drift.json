@@ -1,0 +1,28 @@
+{
+  "id": "in-place-weight-space-surgery-for-learned-cardinality-estimators-under-long-tail-errors-and-data-drift",
+  "title": "In-Place Weight-Space Surgery for Learned Cardinality Estimators Under Long-Tail Errors and Data Drift",
+  "authors": [
+    "Kaixin Zhang",
+    "Songyang Xu",
+    "Jiejun Sheng",
+    "Yingze Li",
+    "Yu Yan",
+    "Qiushi Zhang",
+    "Hongzhi Wang"
+  ],
+  "source": "arXiv cs.DB",
+  "published": "2026-12-12",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 12,
+  "importance_reason": "涉及基数估计，涉及连接处理",
+  "paper_url": "https://arxiv.org/abs/2612.19953v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.19953v1.pdf",
+  "doi": "",
+  "abstract": "Deployed learned cardinality estimators suffer from severe static long-tail Q-errors and distribution shift under data updates. Gradient-based continual learning perturbs shared representations and triggers costly join-order regressions, whereas full retraining is slow and language-model editors break causal masks and multi-table joins. We propose an in-place weight-space surgery framework that repairs query-driven (QD) and star-join autoregressive data-driven (DD) estimators with zero gradient-descent iterations, zero added parameters, and no inference overhead. The framework combines automatic computational-graph introspection with a memory-bounded differentiable star-join contraction (1.44 GiB vs. over 73.1 GiB for naive autograd), solves mask-preserving multi-layer updates in the dual tangent space via re-linearized functional Schur-complement generalized cross-validation, and enforces physical plan safety through a four-gate sandbox with validation ray calibration. Across 7 architectures and 23 static and multi-ratio drift snapshots on STATS and 36.2M-row IMDB, our method wins or ties on 93.5% of tasks against warm baselines (89.5% to 98.0% against continual-learning and model-editing baselines), achieves the fastest DuckDB 2.0.1 SQL execution time, and runs 15.4x to 49.5x faster than QD retraining (17.9x warm and 10.7x cold-start faster than IMDB DD retraining) while supporting zero-API cached replay.",
+  "summary_status": "not_generated"
+}

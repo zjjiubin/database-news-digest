@@ -1,0 +1,22 @@
+{
+  "id": "exact-minimum-fractional-cover-separator-is-fpt",
+  "title": "Exact Minimum Fractional-Cover Separator is FPT",
+  "authors": [
+    "Batya Kenig"
+  ],
+  "source": "arXiv cs.DB",
+  "published": "2026-12-13",
+  "categories": [
+    "query optimization"
+  ],
+  "category_titles": [
+    "查询优化"
+  ],
+  "score": 12,
+  "importance_reason": "涉及基数估计，涉及连接处理",
+  "paper_url": "https://arxiv.org/abs/2612.20689v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.20689v1.pdf",
+  "doi": "",
+  "abstract": "Let $Q$ be a join query, and suppose that each input relation has at most $M$ tuples. In evaluating $Q$ using a tree decomposition, each child passes its parent a table of distinct tuples on the variables $S$ common to both bags. For a fixed query, the worst-case size of this table is $Θ(M^{ρ_H^*(S)})$, where $ρ_H^*(S)$ is the fractional edge-cover cost of $S$ in the query hypergraph $H$. We study the problem of finding a separator of minimum fractional edge-cover cost subject to a bound $k$ on its cardinality. The problem is NP-hard even for binary relations. Given two vertices of a hypergraph of incidence-list size $N$, we find a separator between them of minimum fractional edge-cover cost, together with an optimal fractional cover, or determine that no such separator exists, in $2^{O(k^2\\log(k+2))}N^2\\log^2 N$ bit operations. For unspecified terminals the bound increases by a factor of $N$. Both algorithms are deterministic and allow arbitrary rank and degree. To our knowledge, these are the first algorithms for the two variants that run in $k^{O(k^2)}N^{O(1)}$ time. We use our separator algorithm to speed up Razgon's algorithm for approximating fractional hypertree width. For a fixed bound on this width, Razgon's running time depends doubly exponentially on the maximum number of variables in an atom. We reduce this dependence to a single exponential with a nearly quadratic exponent. We also improve the width bound by one.",
+  "summary_status": "not_generated"
+}

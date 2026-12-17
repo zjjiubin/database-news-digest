@@ -16,8 +16,8 @@
   ],
   "score": 9,
   "importance_reason": "主题高度相关",
-  "paper_url": "https://arxiv.org/abs/2612.12964v1",
-  "pdf_url": "https://arxiv.org/pdf/2612.12964v1.pdf",
+  "paper_url": "https://arxiv.org/abs/2612.12964v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.12964v2.pdf",
   "doi": "",
   "abstract": "Graph-structured data provide a powerful representation of entities and their relationships, but collecting, analysing, and releasing them raises significant privacy concerns. Differential Privacy (DP) is a framework for addressing these concerns and is typically instantiated on graphs as Edge-DP, which protects edges, or Node-DP, which protects vertices and all incident edges. While utility preservation is often manageable under Edge-DP, it remains challenging under Node-DP. At the same time, many graph analytics applications require protecting vertices while preserving as much structural information as possible. In this work, we introduce an incidence-based perspective on graph privacy and show that incidences form a fundamental structural unit from which existing graph DP notions can be recovered by managing incidence groups and cardinalities. Using this framework, we propose Vertex Participation Privacy (VPP), a privacy notion that protects vertices without necessarily treating all incident edges as private. We establish sensitivity bounds for several queries, design a VPP release mechanism, and evaluate it against state-of-the-art Node-DP methods. Results show substantial utility improvements while preserving intended privacy guarantees. Our findings establish incidences as a useful unifying primitive for graph DP, and position VPP as a practical alternative for vertex privacy-preserving graph analytics.",
   "summary_status": "not_generated"
